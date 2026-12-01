@@ -1,0 +1,5780 @@
+{
+  "nombre_archivo_original": "P9_oferta_LAV.pdf",
+  "secciones": [
+    {
+      "id": "S1",
+      "titulos": [
+        "Introducción"
+      ],
+      "fragmentos": [],
+      "candidatos": null,
+      "clasificacion_crag": null
+    },
+    {
+      "id": "S2",
+      "titulos": [
+        "1. Presentación y alcance de la propuesta",
+        "1.1 Objeto de la oferta",
+        "1.2 Alcance contractual",
+        "1.3 Exclusiones e interfaces",
+        "1.4 Organización del proyecto"
+      ],
+      "fragmentos": [
+        {
+          "norma": "NORM_04",
+          "articulo": "0.1",
+          "score": 0.29443463683128357,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "1.2",
+          "score": 0.159768745303154,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "1.1",
+          "score": 0.15789130330085754,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "1.2",
+          "score": 0.13416796922683716,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "0.2",
+          "score": 0.0556243471801281,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.19",
+          "score": 0.05479602515697479,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "0.3",
+          "score": 0.046966858208179474,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "1.6",
+          "score": 0.037427227944135666,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "0.8",
+          "score": 0.03335810452699661,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.1",
+          "score": 0.027897056192159653,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "1.17",
+          "score": 0.014885840937495232,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "1.1",
+          "score": 0.014582207426428795,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.2",
+          "score": 0.013573522679507732,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "0.9",
+          "score": 0.011824731715023518,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "1.2",
+          "score": 0.007917026989161968,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.4",
+          "score": 0.006423179991543293,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "1.14",
+          "score": 0.005462599918246269,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "1.14",
+          "score": 0.004343792330473661,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.3",
+          "score": 0.0033486406318843365,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "1.13",
+          "score": 0.0031705256551504135,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "8.1",
+          "score": 0.0030486565083265305,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.3",
+          "score": 0.0024756500497460365,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "5.12",
+          "score": 0.002227591583505273,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.20",
+          "score": 0.001992518315091729,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.8",
+          "score": 0.001807546243071556,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.6",
+          "score": 0.0015444197924807668,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.8",
+          "score": 0.0013484264491125941,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "9.3",
+          "score": 0.0012842053547501564,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.5",
+          "score": 0.0012202401412650943,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "5.8",
+          "score": 0.0008670676033943892,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.2",
+          "score": 0.00023049135052133352,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "5.1",
+          "score": null,
+          "parte": 2
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "4.9",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "5.2",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "6.4",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "1.9",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "7.4",
+          "score": null,
+          "parte": 3
+        }
+      ],
+      "candidatos": [
+        {
+          "norma": "NORM_05",
+          "articulo": "3.4"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "1.1"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "0.2"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.1"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "1.2"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "1.1"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.3"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "1.2"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "0.3"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.5"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "1.13"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.3"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.8"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "8.1"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "5.8"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "1.2"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "1.14"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "0.1"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.8"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "5.12"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "0.8"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.19"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "1.17"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "1.6"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "9.3"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "0.9"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.2"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.6"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.2"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.20"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "1.14"
+        }
+      ],
+      "clasificacion_crag": null
+    },
+    {
+      "id": "S3",
+      "titulos": [
+        "2. Descripción funcional y arquitectura de la instalación",
+        "2.1 Proceso de lavado",
+        "2.2 Implantación general",
+        "2.3 Equipos principales",
+        "2.4 Automatización y modos de operación"
+      ],
+      "fragmentos": [
+        {
+          "norma": "NORM_05",
+          "articulo": "3.4",
+          "score": 0.20377545058727264,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.3",
+          "score": 0.19261910021305084,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.8",
+          "score": 0.16258873045444489,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.9",
+          "score": 0.143992617726326,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "8.4",
+          "score": 0.09959389269351959,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "0.3",
+          "score": 0.09030798077583313,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.16",
+          "score": 0.07926593720912933,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.8",
+          "score": 0.0485394112765789,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "1.2",
+          "score": 0.04282742366194725,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.19",
+          "score": 0.040133457630872726,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.17",
+          "score": 0.029263930395245552,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.14",
+          "score": 0.02535870298743248,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.6",
+          "score": 0.023770522326231003,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "5.6",
+          "score": 0.023736806586384773,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.8",
+          "score": 0.020679209381341934,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.18",
+          "score": 0.020344482734799385,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "4.11",
+          "score": 0.020070189610123634,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.1",
+          "score": 0.018278490751981735,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "1.8",
+          "score": 0.015062480233609676,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.5",
+          "score": 0.012671444565057755,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "1.10",
+          "score": 0.011359021067619324,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.1",
+          "score": 0.011218104511499405,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.5",
+          "score": 0.008697238750755787,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "3.5",
+          "score": 0.006655050441622734,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "1.13",
+          "score": 0.006620564963668585,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "6.4",
+          "score": 0.005005014594644308,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "6.2",
+          "score": 0.0046009947545826435,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "6.3",
+          "score": 0.002453757217153907,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "6.1",
+          "score": 0.001451379037462175,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "6.5",
+          "score": 0.0013781065354123712,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "2.13",
+          "score": 0.0013747552875429392,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "2.6",
+          "score": 0.0007479025516659021,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "4.9",
+          "score": 0.00042407127330079675,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "2.20",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "5.4",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "1.3",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.10",
+          "score": null,
+          "parte": 2
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "5.4",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "1.11",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "2.8",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "7.4",
+          "score": null,
+          "parte": 3
+        }
+      ],
+      "candidatos": [
+        {
+          "norma": "NORM_01",
+          "articulo": "8.4"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.4"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.17"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "1.10"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.16"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.3"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "0.3"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.8"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.9"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.18"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "6.4"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "1.8"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "6.3"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "6.2"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "4.9"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "2.13"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "2.6"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "6.1"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "6.5"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.8"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.6"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "5.6"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.1"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "1.13"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.14"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "1.2"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "4.11"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.1"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.5"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.5"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.8"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "3.5"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.19"
+        }
+      ],
+      "clasificacion_crag": null
+    },
+    {
+      "id": "S4",
+      "titulos": [
+        "2.5 Servicios y fluidos"
+      ],
+      "fragmentos": [
+        {
+          "norma": "NORM_05",
+          "articulo": "3.4",
+          "score": 0.0371214784681797,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.5",
+          "score": 0.018774554133415222,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.11",
+          "score": 0.01783100888133049,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.1",
+          "score": 0.009215419180691242,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "2.13",
+          "score": 0.007555803284049034,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.3",
+          "score": 0.006039937026798725,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.10",
+          "score": 0.00599268451333046,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.2",
+          "score": 0.005277357529848814,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.12",
+          "score": 0.005234427284449339,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.8",
+          "score": 0.002277124673128128,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "5.4",
+          "score": null,
+          "parte": 1
+        }
+      ],
+      "candidatos": [
+        {
+          "norma": "NORM_05",
+          "articulo": "3.1"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.11"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.12"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.4"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "2.13"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.2"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.8"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.10"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.5"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.3"
+        }
+      ],
+      "clasificacion_crag": null
+    },
+    {
+      "id": "S5",
+      "titulos": [
+        "3. Obra civil, excavaciones y fundaciones",
+        "3.1 Relevamiento y preparación",
+        "3.2 Excavación de fosa",
+        "3.3 Hormigón y armaduras",
+        "3.4 Achique automático de fosa de lavado",
+        "3.5 Bancadas y anclajes",
+        "3.6 Cálculo de bancadas de cepillos y ventiladores"
+      ],
+      "fragmentos": [
+        {
+          "norma": "NORM_01",
+          "articulo": "6.4",
+          "score": 0.9387216567993164,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.4",
+          "score": 0.9242676496505737,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "7.5",
+          "score": 0.9170022010803223,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.3",
+          "score": 0.8985421657562256,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "9.1",
+          "score": 0.8875372409820557,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.16",
+          "score": 0.8826298713684082,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "2.6",
+          "score": 0.8589762449264526,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "3.4",
+          "score": 0.8520902395248413,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.6",
+          "score": 0.8452654480934143,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "2.6",
+          "score": 0.7979404330253601,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "3.5",
+          "score": 0.739341139793396,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.3",
+          "score": 0.7355927228927612,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "1.12",
+          "score": 0.6294947266578674,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "6.3",
+          "score": 0.5876721739768982,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "4.3",
+          "score": 0.511535108089447,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "3.1",
+          "score": 0.5065953135490417,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "8.3",
+          "score": 0.4167633652687073,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "6.1",
+          "score": 0.400906503200531,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "2.10",
+          "score": 0.3972637951374054,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "2.5",
+          "score": 0.3312617838382721,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.14",
+          "score": 0.3303639888763428,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "5.3",
+          "score": 0.3196280598640442,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "6.2",
+          "score": 0.25983449816703796,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.5",
+          "score": 0.23800316452980042,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "10.1",
+          "score": 0.1785486787557602,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "1.8",
+          "score": 0.17301863431930542,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "4.1",
+          "score": 0.1565897911787033,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "8.2",
+          "score": 0.14701789617538452,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "2.10",
+          "score": 0.1307491958141327,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.7",
+          "score": 0.1077064573764801,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "2.7",
+          "score": 0.10590068995952606,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "4.9",
+          "score": 0.10363805294036865,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "1.4",
+          "score": 0.10076182335615158,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "5.1",
+          "score": 0.09530854970216751,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "4.1",
+          "score": 0.08215922117233276,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.10",
+          "score": 0.0687142014503479,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.4",
+          "score": 0.05073536932468414,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.13",
+          "score": 0.04971590265631676,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "2.8",
+          "score": 0.04935003072023392,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "7.1",
+          "score": null,
+          "parte": 3
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "7.4",
+          "score": null,
+          "parte": 3
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "2.2",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "3.2",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "1.11",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.9",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.8",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "3.3",
+          "score": null,
+          "parte": 1
+        }
+      ],
+      "candidatos": [
+        {
+          "norma": "NORM_01",
+          "articulo": "5.1"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.13"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "4.9"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "4.1"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "2.2"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.8"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "6.1"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.9"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.5"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "1.15"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "6.3"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "6.2"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "8.2"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "6.4"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.7"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.9"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "1.8"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "5.5"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "3.1"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.4"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "3.5"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "4.1"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "6.5"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "4.5"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "1.4"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "8.3"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "10.1"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "3.4"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.4"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.13"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.3"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.5"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.10"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "2.10"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "2.8"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "2.6"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "4.3"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.8"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "2.7"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "5.3"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "2.5"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.3"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "1.12"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "9.1"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.16"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.6"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "2.6"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.14"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "7.5"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "2.10"
+        }
+      ],
+      "clasificacion_crag": null
+    },
+    {
+      "id": "S6",
+      "titulos": [
+        "3.7 Impermeabilización y terminaciones",
+        "3.8 Control de calidad civil",
+        "3.9 Implantación respecto de la vía"
+      ],
+      "fragmentos": [
+        {
+          "norma": "NORM_01",
+          "articulo": "3.7",
+          "score": 0.5778689384460449,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "6.5",
+          "score": 0.5289803743362427,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "3.5",
+          "score": 0.28803443908691406,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "8.2",
+          "score": 0.17768235504627228,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.13",
+          "score": 0.08920402824878693,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.3",
+          "score": 0.06452465057373047,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "6.3",
+          "score": 0.05373460426926613,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "6.2",
+          "score": 0.05077355355024338,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.4",
+          "score": 0.03667066991329193,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "1.8",
+          "score": 0.031193507835268974,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "10.3",
+          "score": 0.024043792858719826,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "1.4",
+          "score": 0.021075090393424034,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "0.8",
+          "score": 0.02075585536658764,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "4.4",
+          "score": 0.019822480157017708,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "0.2",
+          "score": 0.018652155995368958,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.1",
+          "score": 0.01123010739684105,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "8.1",
+          "score": 0.010247798636555672,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.1",
+          "score": 0.009135814383625984,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.4",
+          "score": 0.007122700102627277,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "2.4",
+          "score": 0.006754477508366108,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "1.9",
+          "score": 0.006259100511670113,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.2",
+          "score": 0.005362662486732006,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.5",
+          "score": 0.004685330204665661,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "1.6",
+          "score": 0.004340024199336767,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.3",
+          "score": 0.004124552011489868,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "4.9",
+          "score": 0.0014118655817583203,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.22",
+          "score": 0.0006231028819456697,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "7.4",
+          "score": null,
+          "parte": 5
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.10",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.7",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "3.3",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.6",
+          "score": null,
+          "parte": 1
+        }
+      ],
+      "candidatos": [
+        {
+          "norma": "NORM_01",
+          "articulo": "6.5"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.4"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "3.5"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.3"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "6.2"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.4"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "6.3"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "1.9"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "4.4"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "2.4"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "3.7"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.5"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "8.1"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.13"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "10.3"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "8.2"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.2"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "0.8"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.3"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "1.4"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "1.8"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "4.9"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.1"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "0.2"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "1.6"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.22"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.1"
+        }
+      ],
+      "clasificacion_crag": null
+    },
+    {
+      "id": "S7",
+      "titulos": [
+        "4. Instalaciones eléctricas y control",
+        "4.1 Alimentación y distribución",
+        "4.2 Tendido de cables de potencia",
+        "4.3 Tableros y componentes",
+        "4.4 Puesta a tierra y equipotencialidad",
+        "4.5 Diferenciales de circuitos de bombas",
+        "4.6 Iluminación y tomas de servicio",
+        "4.7 Automatización y comunicaciones"
+      ],
+      "fragmentos": [
+        {
+          "norma": "NORM_02",
+          "articulo": "4.3",
+          "score": 0.9372537136077881,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.15",
+          "score": 0.8415938019752502,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "1.11",
+          "score": 0.840645968914032,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "4.9",
+          "score": 0.7884860634803772,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "5.1",
+          "score": 0.7793306112289429,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.16",
+          "score": 0.7354660630226135,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "5.4",
+          "score": 0.582533061504364,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.8",
+          "score": 0.5194231867790222,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.9",
+          "score": 0.4765940308570862,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.20",
+          "score": 0.3915213346481323,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.5",
+          "score": 0.3574005961418152,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "5.6",
+          "score": 0.3500726819038391,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.14",
+          "score": 0.31396931409835815,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "5.14",
+          "score": 0.29040881991386414,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "5.12",
+          "score": 0.2834620773792267,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "5.19",
+          "score": 0.2679382562637329,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.5",
+          "score": 0.225770503282547,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "3.11",
+          "score": 0.20158933103084564,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "4.8",
+          "score": 0.18500706553459167,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.17",
+          "score": 0.16797369718551636,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "2.12",
+          "score": 0.15475834906101227,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "3.15",
+          "score": 0.15403854846954346,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.19",
+          "score": 0.1486150622367859,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.2",
+          "score": 0.1327858865261078,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "2.16",
+          "score": 0.12928397953510284,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "2.19",
+          "score": 0.1185450479388237,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.18",
+          "score": 0.10430430620908737,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "2.4",
+          "score": 0.0892280787229538,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "2.15",
+          "score": 0.07468550652265549,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "2.25",
+          "score": 0.06993620842695236,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "1.10",
+          "score": 0.06035132333636284,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "1.9",
+          "score": 0.04699071869254112,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "2.5",
+          "score": 0.03842555359005928,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.3",
+          "score": 0.02944389171898365,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "4.9",
+          "score": 0.026239316910505295,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.10",
+          "score": 0.019291523844003677,
+          "parte": 2
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "2.24",
+          "score": 0.017708979547023773,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "5.15",
+          "score": 0.013361955061554909,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "2.18",
+          "score": 0.013160656206309795,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "7.4",
+          "score": null,
+          "parte": 3
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.21",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.1",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.7",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.11",
+          "score": null,
+          "parte": 2
+        }
+      ],
+      "candidatos": [
+        {
+          "norma": "NORM_02",
+          "articulo": "2.16"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "2.19"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "1.10"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "2.5"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "2.18"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "3.14"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.10"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "3.6"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "1.11"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "5.5"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "2.12"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "2.25"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "2.23"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.19"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "2.6"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "4.8"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "2.4"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.14"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "2.24"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.16"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.5"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.3"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.9"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.2"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.20"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.8"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "5.19"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "5.4"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "1.11"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "5.6"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "5.12"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "5.1"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "4.9"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.15"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "2.15"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "5.15"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.15"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "3.15"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "3.11"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "5.14"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.18"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.17"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.5"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.3"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.13"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.4"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "1.9"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "2.13"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "4.9"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.2"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "1.13"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.6"
+        }
+      ],
+      "clasificacion_crag": null
+    },
+    {
+      "id": "S8",
+      "titulos": [
+        "4.8 Cambio de motor de extracción",
+        "4.9 Ensayos eléctricos"
+      ],
+      "fragmentos": [
+        {
+          "norma": "NORM_02",
+          "articulo": "6.4",
+          "score": 0.625844419002533,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "5.18",
+          "score": 0.40291011333465576,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "5.8",
+          "score": 0.24345262348651886,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.3",
+          "score": 0.22779570519924164,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.7",
+          "score": 0.16692742705345154,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "5.6",
+          "score": 0.14807285368442535,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.18",
+          "score": 0.06352457404136658,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "8.4",
+          "score": 0.06345503777265549,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "3.5",
+          "score": 0.05482112243771553,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "4.11",
+          "score": 0.02108020707964897,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "9.1",
+          "score": 0.01902240514755249,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "3.15",
+          "score": 0.018055791035294533,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "3.8",
+          "score": 0.01116668339818716,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "2.19",
+          "score": 0.008249320089817047,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.14",
+          "score": 0.0064137596637010574,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.5",
+          "score": 0.005816712975502014,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.12",
+          "score": 0.001883136574178934,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "3.20",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.24",
+          "score": null,
+          "parte": 1
+        }
+      ],
+      "candidatos": [
+        {
+          "norma": "NORM_02",
+          "articulo": "6.7"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.14"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "9.1"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.18"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "3.15"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "2.19"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.3"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.5"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "8.4"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.12"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.4"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "5.18"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "5.8"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "3.5"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "5.6"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "4.11"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "3.8"
+        }
+      ],
+      "clasificacion_crag": null
+    },
+    {
+      "id": "S9",
+      "titulos": [
+        "5. Maniobras, izaje y seguridad operacional",
+        "5.1 Posicionamiento de autogrúa junto a la fosa",
+        "5.2 Implantación de grúa junto a excavación",
+        "5.3 Plan de izaje",
+        "5.4 Roles y comunicaciones",
+        "5.5 Condiciones ambientales y preparación",
+        "5.6 Registro de desviaciones de maniobra"
+      ],
+      "fragmentos": [
+        {
+          "norma": "NORM_03",
+          "articulo": "5.3",
+          "score": 0.9741865992546082,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "1.6",
+          "score": 0.8342189788818359,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "0.7",
+          "score": 0.7397193908691406,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "5.2",
+          "score": 0.6267009377479553,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.7",
+          "score": 0.5734766125679016,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "2.9",
+          "score": 0.5671361684799194,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "4.6",
+          "score": 0.4511643648147583,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.12",
+          "score": 0.4456186592578888,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "10.4",
+          "score": 0.39015206694602966,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "2.8",
+          "score": 0.3643324077129364,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "6.4",
+          "score": 0.3593214452266693,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "2.1",
+          "score": 0.35843998193740845,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "1.1",
+          "score": 0.34591513872146606,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.1",
+          "score": 0.32804322242736816,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "1.14",
+          "score": 0.2690722346305847,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "4.8",
+          "score": 0.22242118418216705,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.10",
+          "score": 0.19151826202869415,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "9.1",
+          "score": 0.183660089969635,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "5.13",
+          "score": 0.1501259207725525,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "5.9",
+          "score": 0.14907903969287872,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "7.4",
+          "score": 0.12955902516841888,
+          "parte": 2
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "4.9",
+          "score": 0.1125907152891159,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.6",
+          "score": 0.11046426743268967,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "3.5",
+          "score": 0.10827110707759857,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.5",
+          "score": 0.10600821673870087,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "6.2",
+          "score": 0.07281865179538727,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.11",
+          "score": 0.05874074622988701,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.13",
+          "score": 0.05446499586105347,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "4.10",
+          "score": 0.04138753563165665,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "8.4",
+          "score": 0.040275149047374725,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.22",
+          "score": 0.0339035838842392,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.12",
+          "score": 0.03130784630775452,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "2.10",
+          "score": 0.023342745378613472,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.2",
+          "score": 0.020371951162815094,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "4.3",
+          "score": 0.01655011810362339,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "1.3",
+          "score": 0.015393689274787903,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.8",
+          "score": 0.01169771607965231,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "9.3",
+          "score": 0.009941434487700462,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.9",
+          "score": 0.008765272796154022,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "1.8",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.2",
+          "score": null,
+          "parte": 1
+        }
+      ],
+      "candidatos": [
+        {
+          "norma": "NORM_03",
+          "articulo": "4.6"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "4.8"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.22"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "4.9"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "7.4"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "4.3"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "6.2"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.11"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "1.3"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.13"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "1.6"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "2.8"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.3"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "4.10"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "5.13"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.1"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "2.6"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.7"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "1.1"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "5.2"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "2.1"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "2.9"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "1.14"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.6"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.5"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "2.10"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "9.3"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.8"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "3.1"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.5"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "9.4"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.9"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.2"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.12"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "0.7"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "10.4"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "8.4"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "5.9"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "6.4"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "9.1"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "3.5"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.12"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.10"
+        }
+      ],
+      "clasificacion_crag": null
+    },
+    {
+      "id": "S10",
+      "titulos": [
+        "6. Montaje mecánico e hidráulico",
+        "6.1 Recepción y almacenamiento",
+        "6.2 Montaje de pórticos y cepillos",
+        "6.3 Cañerías, válvulas y soportes",
+        "6.4 Prueba hidráulica del circuito de lavado",
+        "6.5 Limpieza y puesta a punto",
+        "6.6 Nivelación y geometría final de módulos",
+        "6.7 Lubricación y protecciones"
+      ],
+      "fragmentos": [
+        {
+          "norma": "NORM_04",
+          "articulo": "4.6",
+          "score": 0.9268094301223755,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "2.11",
+          "score": 0.916689395904541,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "8.3",
+          "score": 0.7547894716262817,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "4.8",
+          "score": 0.7288197875022888,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "3.5",
+          "score": 0.7144349813461304,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "4.4",
+          "score": 0.6903606057167053,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "2.8",
+          "score": 0.6719688177108765,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.13",
+          "score": 0.6450960040092468,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.5",
+          "score": 0.5116960406303406,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.4",
+          "score": 0.4929085075855255,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.19",
+          "score": 0.49070316553115845,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.8",
+          "score": 0.4830014109611511,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.5",
+          "score": 0.45310595631599426,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.2",
+          "score": 0.38773518800735474,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.1",
+          "score": 0.3731682002544403,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.4",
+          "score": 0.30285897850990295,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.17",
+          "score": 0.22420407831668854,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "8.4",
+          "score": 0.20080912113189697,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "2.13",
+          "score": 0.1779652237892151,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.11",
+          "score": 0.17042505741119385,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "4.5",
+          "score": 0.11825770139694214,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.16",
+          "score": 0.10311797261238098,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "1.9",
+          "score": 0.0972854420542717,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "3.15",
+          "score": 0.09638902544975281,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.12",
+          "score": 0.08532217144966125,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.14",
+          "score": 0.08247695863246918,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.3",
+          "score": 0.07395961880683899,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "5.19",
+          "score": 0.05727476626634598,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "3.4",
+          "score": 0.05246565863490105,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.8",
+          "score": 0.04482194036245346,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "2.12",
+          "score": 0.04283304139971733,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "1.11",
+          "score": 0.03977753594517708,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.12",
+          "score": 0.03549351543188095,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "1.5",
+          "score": 0.03433521091938019,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "3.14",
+          "score": 0.03350247070193291,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "2.9",
+          "score": 0.03339680656790733,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.5",
+          "score": 0.03210766986012459,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.22",
+          "score": 0.03170246630907059,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "4.6",
+          "score": 0.02835257165133953,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.10",
+          "score": null,
+          "parte": 2
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "5.6",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "1.2",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "1.13",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "5.4",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "7.4",
+          "score": null,
+          "parte": 3
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "5.3",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "7.1",
+          "score": null,
+          "parte": 2
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "1.12",
+          "score": null,
+          "parte": 1
+        }
+      ],
+      "candidatos": [
+        {
+          "norma": "NORM_05",
+          "articulo": "1.5"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.22"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.7"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "1.12"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "8.3"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.14"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "1.11"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "8.4"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.17"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.5"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "4.5"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "2.9"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "4.4"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.13"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "2.8"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.5"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.6"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.15"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "4.8"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.2"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "2.13"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.4"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.1"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "2.12"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "4.6"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.12"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.11"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.3"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.8"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "3.5"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "3.4"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.8"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.5"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.12"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.4"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.18"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.16"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.10"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "2.11"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.19"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.14"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "5.19"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "1.9"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.20"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.9"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "3.14"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "3.15"
+        }
+      ],
+      "clasificacion_crag": null
+    },
+    {
+      "id": "S11",
+      "titulos": [
+        "6.8 Inspección mecánica"
+      ],
+      "fragmentos": [
+        {
+          "norma": "NORM_04",
+          "articulo": "2.8",
+          "score": 0.3634343147277832,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "9.1",
+          "score": 0.2739674746990204,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.5",
+          "score": 0.16654202342033386,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "3.6",
+          "score": 0.10530911386013031,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.18",
+          "score": 0.0966525673866272,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.17",
+          "score": 0.06971633434295654,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "4.1",
+          "score": 0.04894841089844704,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "2.8",
+          "score": 0.04516421630978584,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.16",
+          "score": 0.021884460002183914,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.5",
+          "score": 0.010662193410098553,
+          "parte": 1
+        }
+      ],
+      "candidatos": [
+        {
+          "norma": "NORM_02",
+          "articulo": "6.5"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "9.1"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.18"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "4.1"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.8"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "2.8"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.16"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.5"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "3.6"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.17"
+        }
+      ],
+      "clasificacion_crag": null
+    },
+    {
+      "id": "S12",
+      "titulos": [
+        "7. Pruebas, SAT y puesta en servicio",
+        "7.1 Estrategia de comisionamiento",
+        "7.2 Pruebas de automatización",
+        "7.3 SAT de drenaje y bombeo",
+        "7.4 SAT de lavado",
+        "7.5 SAT eléctrico y mecánico",
+        "7.6 Gestión de resultados"
+      ],
+      "fragmentos": [
+        {
+          "norma": "NORM_04",
+          "articulo": "3.13",
+          "score": 0.3890529274940491,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.1",
+          "score": 0.34973832964897156,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.7",
+          "score": 0.3477493226528168,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "6.4",
+          "score": 0.2991010546684265,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.17",
+          "score": 0.2781137228012085,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.16",
+          "score": 0.2642432451248169,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.18",
+          "score": 0.26248472929000854,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.4",
+          "score": 0.22515226900577545,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.5",
+          "score": 0.18501755595207214,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.3",
+          "score": 0.1791307032108307,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.21",
+          "score": 0.1487409621477127,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.13",
+          "score": 0.11248644441366196,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "4.11",
+          "score": 0.07476899027824402,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.12",
+          "score": 0.0743897557258606,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "5.6",
+          "score": 0.04982290789484978,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.3",
+          "score": 0.04823487997055054,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "3.5",
+          "score": 0.042290106415748596,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.8",
+          "score": 0.04127125442028046,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "5.16",
+          "score": 0.039311911910772324,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "8.4",
+          "score": 0.03930460289120674,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.4",
+          "score": 0.03693719580769539,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "0.7",
+          "score": 0.029450567439198494,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.15",
+          "score": 0.029206344857811928,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.18",
+          "score": 0.014095424674451351,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.2",
+          "score": 0.004605395253747702,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.14",
+          "score": 0.003379545174539089,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "5.9",
+          "score": 0.003162207081913948,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.12",
+          "score": 0.002721945522353053,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.20",
+          "score": 0.0021601368207484484,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.5",
+          "score": 0.0020712593104690313,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.2",
+          "score": 0.0011473660124465823,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "7.4",
+          "score": null,
+          "parte": 3
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "7.2",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "6.7",
+          "score": null,
+          "parte": 1
+        }
+      ],
+      "candidatos": [
+        {
+          "norma": "NORM_04",
+          "articulo": "3.4"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.12"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.20"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.3"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "8.4"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "3.5"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.17"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.3"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.16"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.5"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "4.11"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.5"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.18"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.1"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.8"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.21"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "6.4"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "5.16"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.18"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "5.6"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.13"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.15"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.4"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.7"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.14"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.13"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "0.7"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.2"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.12"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "5.9"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.2"
+        }
+      ],
+      "clasificacion_crag": null
+    },
+    {
+      "id": "S13",
+      "titulos": [
+        "7.7 Capacitación y transferencia",
+        "7.8 Liberación de puesta en servicio",
+        "7.9 Aceptación geométrica de la vía de servicio"
+      ],
+      "fragmentos": [
+        {
+          "norma": "NORM_04",
+          "articulo": "2.16",
+          "score": 0.8176678419113159,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "8.3",
+          "score": 0.683771014213562,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "2.11",
+          "score": 0.531300961971283,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.17",
+          "score": 0.3992019593715668,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.4",
+          "score": 0.36971473693847656,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.2",
+          "score": 0.35377416014671326,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.3",
+          "score": 0.3457516133785248,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.5",
+          "score": 0.2515192925930023,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "10.3",
+          "score": 0.20776577293872833,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.11",
+          "score": 0.14018847048282623,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.15",
+          "score": 0.07924871146678925,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.12",
+          "score": 0.047866277396678925,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.18",
+          "score": 0.04178819805383682,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.21",
+          "score": 0.03774005547165871,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.7",
+          "score": 0.01530560664832592,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "1.1",
+          "score": 0.010192540474236012,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.4",
+          "score": 0.009246059693396091,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.5",
+          "score": 0.006996383424848318,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "8.4",
+          "score": 0.006956528406590223,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "1.14",
+          "score": 0.005404515657573938,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "3.5",
+          "score": 0.0036238664761185646,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "0.3",
+          "score": 0.0034737016540020704,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.5",
+          "score": 0.00292838248424232,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "6.4",
+          "score": 0.0024599814787507057,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.16",
+          "score": 0.0022566928528249264,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.12",
+          "score": 0.002023190027102828,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.22",
+          "score": 0.0017944196006283164,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "3.19",
+          "score": 0.0006458914140239358,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "7.2",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "7.4",
+          "score": null,
+          "parte": 3
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "5.6",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.6",
+          "score": null,
+          "parte": 1
+        }
+      ],
+      "candidatos": [
+        {
+          "norma": "NORM_03",
+          "articulo": "1.14"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.5"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.16"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.7"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.12"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "3.19"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "4.21"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "8.4"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "1.1"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "0.3"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "10.3"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.18"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.4"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.5"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.12"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "3.5"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.22"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "6.4"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.16"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.2"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.4"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "2.11"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "8.3"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.3"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.15"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.5"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.11"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.17"
+        }
+      ],
+      "clasificacion_crag": null
+    },
+    {
+      "id": "S14",
+      "titulos": [
+        "8. Calidad, documentación y trazabilidad",
+        "8.1 Plan de calidad",
+        "8.2 Trazabilidad de materiales",
+        "8.3 Hojas de torque y trazabilidad de herramientas",
+        "8.4 Gestión de no conformidades",
+        "8.5 Dossier final",
+        "8.6 Acta y cierre de no conformidades SAT"
+      ],
+      "fragmentos": [
+        {
+          "norma": "NORM_01",
+          "articulo": "8.5",
+          "score": 0.9302297234535217,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "5.8",
+          "score": 0.9258442521095276,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "4.1",
+          "score": 0.8661695718765259,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.19",
+          "score": 0.8610720634460449,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "5.6",
+          "score": 0.8510174751281738,
+          "parte": 2
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.8",
+          "score": 0.837435245513916,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "10.4",
+          "score": 0.7792662382125854,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.12",
+          "score": 0.7286169528961182,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "7.3",
+          "score": 0.6257647275924683,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "0.7",
+          "score": 0.571711540222168,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "4.3",
+          "score": 0.5474784970283508,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "3.7",
+          "score": 0.417716920375824,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "5.9",
+          "score": 0.3087655007839203,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "3.7",
+          "score": 0.2769688665866852,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "2.5",
+          "score": 0.2752474546432495,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "4.12",
+          "score": 0.22036445140838623,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.6",
+          "score": 0.1985674500465393,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.22",
+          "score": 0.17936758697032928,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "4.5",
+          "score": 0.16530945897102356,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.12",
+          "score": 0.15903706848621368,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.17",
+          "score": 0.1555842161178589,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.4",
+          "score": 0.1195908859372139,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.21",
+          "score": 0.10527317970991135,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "1.12",
+          "score": 0.10388476401567459,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.8",
+          "score": 0.08593752235174179,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.12",
+          "score": 0.08198705315589905,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.20",
+          "score": 0.04654470086097717,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "8.1",
+          "score": 0.03912578895688057,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "0.8",
+          "score": 0.03646659851074219,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.19",
+          "score": 0.015473349019885063,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "1.9",
+          "score": 0.01449842844158411,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.3",
+          "score": 0.013360376469790936,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.3",
+          "score": 0.010279952548444271,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.5",
+          "score": 0.009614177979528904,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.2",
+          "score": 0.007874482311308384,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "2.24",
+          "score": 0.005873980466276407,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "1.14",
+          "score": 0.005555019713938236,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.16",
+          "score": 0.005390896927565336,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.17",
+          "score": 0.004104195162653923,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "7.4",
+          "score": null,
+          "parte": 3
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "5.19",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "9.2",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "7.1",
+          "score": null,
+          "parte": 2
+        }
+      ],
+      "candidatos": [
+        {
+          "norma": "NORM_04",
+          "articulo": "3.4"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.3"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.19"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "0.8"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "3.7"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.15"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.21"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.16"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.22"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.8"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "10.4"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "2.24"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "3.7"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.20"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.5"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.2"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "5.18"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "4.1"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "4.1"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "4.12"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "4.3"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "4.5"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "2.5"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.8"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.12"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.12"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.6"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "0.7"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.12"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "5.9"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "1.12"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "1.9"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "8.5"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "7.3"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.10"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "5.8"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "2.17"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.19"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "8.1"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "1.14"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.3"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "5.6"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.17"
+        }
+      ],
+      "clasificacion_crag": null
+    },
+    {
+      "id": "S15",
+      "titulos": [
+        "8.7 Gestión de cambios"
+      ],
+      "fragmentos": [
+        {
+          "norma": "NORM_04",
+          "articulo": "0.7",
+          "score": 0.23202067613601685,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.7",
+          "score": 0.21732093393802643,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.1",
+          "score": 0.03366455063223839,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.24",
+          "score": 0.024586549028754234,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "0.8",
+          "score": 0.02011001482605934,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "8.4",
+          "score": 0.009401742368936539,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "9.4",
+          "score": 0.008654395118355751,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.2",
+          "score": 0.004412238951772451,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.21",
+          "score": 0.004125668667256832,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "1.12",
+          "score": 0.0039199721068143845,
+          "parte": 1
+        }
+      ],
+      "candidatos": [
+        {
+          "norma": "NORM_02",
+          "articulo": "6.7"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.2"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "0.7"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.24"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "1.12"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "0.8"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "8.4"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.1"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.21"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "9.4"
+        }
+      ],
+      "clasificacion_crag": null
+    },
+    {
+      "id": "S16",
+      "titulos": [
+        "9. Planificación, recursos y logística",
+        "9.1 Secuencia y plazo",
+        "9.2 Recursos humanos",
+        "9.3 Equipos y herramientas",
+        "9.4 Logística y acopios",
+        "9.5 Coordinación de ventanas"
+      ],
+      "fragmentos": [
+        {
+          "norma": "NORM_03",
+          "articulo": "1.3",
+          "score": 0.36851710081100464,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.9",
+          "score": 0.339985191822052,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "1.2",
+          "score": 0.29504239559173584,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.1",
+          "score": 0.14622366428375244,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "0.2",
+          "score": 0.11805358529090881,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.3",
+          "score": 0.07321412861347198,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.8",
+          "score": 0.045397184789180756,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "9.1",
+          "score": 0.02693408913910389,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "4.1",
+          "score": 0.025733962655067444,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.5",
+          "score": 0.01887877658009529,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "4.12",
+          "score": 0.015069854445755482,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.1",
+          "score": 0.012856350280344486,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "0.3",
+          "score": 0.009844542481005192,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "1.6",
+          "score": 0.009118009358644485,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.5",
+          "score": 0.007982585579156876,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.7",
+          "score": 0.007871365174651146,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "9.4",
+          "score": 0.007278120145201683,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.2",
+          "score": 0.005897844210267067,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "10.1",
+          "score": 0.00498534832149744,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "1.14",
+          "score": 0.0041049751453101635,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "2.4",
+          "score": 0.004104698076844215,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "1.5",
+          "score": 0.003946990706026554,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.8",
+          "score": 0.0036174070555716753,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "4.3",
+          "score": 0.0032647219486534595,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "1.1",
+          "score": 0.0031579381320625544,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "0.9",
+          "score": 0.0031149745918810368,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "1.13",
+          "score": 0.002927896799519658,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "1.11",
+          "score": 0.0024983149487525225,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "9.3",
+          "score": 0.0024965901393443346,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "2.9",
+          "score": 0.002092532580718398,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.12",
+          "score": 0.0015877874102443457,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "6.4",
+          "score": 0.0014221903402358294,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.10",
+          "score": 0.0011899439850822091,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.3",
+          "score": 0.0009281336679123342,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "4.8",
+          "score": 0.0006123788771219552,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "1.10",
+          "score": 0.0006059636943973601,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.8",
+          "score": 0.0004600212268996984,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "8.1",
+          "score": 0.00040523408097214997,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "1.2",
+          "score": 0.00027378456434234977,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "7.1",
+          "score": null,
+          "parte": 3
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "3.16",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "7.4",
+          "score": null,
+          "parte": 3
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "3.17",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "9.2",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "1.8",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "6.4",
+          "score": null,
+          "parte": 1
+        }
+      ],
+      "candidatos": [
+        {
+          "norma": "NORM_03",
+          "articulo": "5.1"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "9.4"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.2"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "6.4"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.9"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "2.4"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.10"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "10.1"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.3"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.8"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "1.13"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "1.6"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "0.9"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.7"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "8.1"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.8"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "9.3"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "1.14"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "1.1"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "1.2"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "1.3"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "0.2"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.5"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "4.1"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "4.12"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.5"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "1.2"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "4.3"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "1.11"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "1.5"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.8"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "4.8"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.15"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.8"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.1"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "1.10"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "2.9"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "0.3"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.16"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.3"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.12"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "9.1"
+        }
+      ],
+      "clasificacion_crag": null
+    },
+    {
+      "id": "S17",
+      "titulos": [
+        "10. Garantía, mantenimiento y compromisos",
+        "10.1 Garantía",
+        "10.2 Mantenimiento preventivo",
+        "10.3 Repuestos y soporte"
+      ],
+      "fragmentos": [
+        {
+          "norma": "NORM_05",
+          "articulo": "3.12",
+          "score": 0.10104668140411377,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "9.1",
+          "score": 0.09002996236085892,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "10.4",
+          "score": 0.03743338584899902,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "3.8",
+          "score": 0.02811111882328987,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.22",
+          "score": 0.026282181963324547,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "5.5",
+          "score": 0.02326584979891777,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.5",
+          "score": 0.020479168742895126,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "1.12",
+          "score": 0.018783653154969215,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "3.6",
+          "score": 0.015197345986962318,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.3",
+          "score": 0.013313103467226028,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.8",
+          "score": 0.009824102744460106,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "0.8",
+          "score": 0.007782038301229477,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.16",
+          "score": 0.0071968878619372845,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.8",
+          "score": 0.005427689757198095,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "8.5",
+          "score": 0.004567052237689495,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "1.9",
+          "score": 0.003994857892394066,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "3.15",
+          "score": 0.003822699887678027,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.15",
+          "score": 0.002388420281931758,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "5.9",
+          "score": 0.0022479745093733072,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "7.3",
+          "score": 0.0018988412339240313,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "1.13",
+          "score": 0.0016699081752449274,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "5.17",
+          "score": 0.0011952371569350362,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "0.7",
+          "score": 0.0010368376970291138,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.18",
+          "score": 0.0010026289382949471,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "10.1",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "7.1",
+          "score": null,
+          "parte": 3
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "7.4",
+          "score": null,
+          "parte": 3
+        }
+      ],
+      "candidatos": [
+        {
+          "norma": "NORM_02",
+          "articulo": "1.9"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.22"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "10.4"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "0.7"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "1.12"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "7.3"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.18"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "1.13"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "8.5"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "3.8"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.5"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "3.6"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "9.1"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "0.8"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.16"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.3"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "3.15"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.8"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.12"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "5.5"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "5.17"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "5.9"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.15"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.8"
+        }
+      ],
+      "clasificacion_crag": null
+    },
+    {
+      "id": "S18",
+      "titulos": [
+        "10.4 Compromisos de ejecución (parte 1)"
+      ],
+      "fragmentos": [
+        {
+          "norma": "NORM_03",
+          "articulo": "5.9",
+          "score": 0.07197028398513794,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "10.4",
+          "score": 0.02732977084815502,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.1",
+          "score": 0.021133653819561005,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "1.5",
+          "score": 0.017529500648379326,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "3.4",
+          "score": 0.009429450146853924,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "8.1",
+          "score": 0.007985402829945087,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "1.1",
+          "score": 0.005852173548191786,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "3.12",
+          "score": 0.0055274032056331635,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.2",
+          "score": 0.00490195769816637,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "5.9",
+          "score": 0.001831775181926787,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.10",
+          "score": null,
+          "parte": 4
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "5.14",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "7.2",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "6.4",
+          "score": null,
+          "parte": 1
+        }
+      ],
+      "candidatos": [
+        {
+          "norma": "NORM_05",
+          "articulo": "3.12"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "1.5"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "1.1"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.9"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "8.1"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.2"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "5.9"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "3.4"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "10.4"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "4.1"
+        }
+      ],
+      "clasificacion_crag": null
+    },
+    {
+      "id": "S19",
+      "titulos": [
+        "10.4 Compromisos de ejecución (parte 2)"
+      ],
+      "fragmentos": [
+        {
+          "norma": "NORM_03",
+          "articulo": "7.2",
+          "score": 0.03638555854558945,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.3",
+          "score": 0.017527546733617783,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "5.5",
+          "score": 0.0148925194516778,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "5.1",
+          "score": 0.014099362306296825,
+          "parte": 2
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "4.12",
+          "score": 0.00946938805282116,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "5.9",
+          "score": 0.00867409911006689,
+          "parte": 2
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.8",
+          "score": 0.00844674464315176,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.10",
+          "score": 0.0071979304775595665,
+          "parte": 2
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.4",
+          "score": 0.006089320406317711,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "6.4",
+          "score": 0.0025595289189368486,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "7.4",
+          "score": null,
+          "parte": 3
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.16",
+          "score": null,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.6",
+          "score": null,
+          "parte": 1
+        }
+      ],
+      "candidatos": [
+        {
+          "norma": "NORM_05",
+          "articulo": "4.12"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.8"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "5.1"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.10"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "5.5"
+        },
+        {
+          "norma": "NORM_04",
+          "articulo": "3.4"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "5.9"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "7.2"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.3"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "6.4"
+        }
+      ],
+      "clasificacion_crag": null
+    },
+    {
+      "id": "S20",
+      "titulos": [
+        "10.4 Compromisos de ejecución (parte 3)"
+      ],
+      "fragmentos": [
+        {
+          "norma": "NORM_05",
+          "articulo": "5.8",
+          "score": 0.4614543616771698,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "6.8",
+          "score": 0.4157232344150543,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "7.2",
+          "score": 0.04483144357800484,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.3",
+          "score": 0.020622577518224716,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "1.13",
+          "score": 0.004307176452130079,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "4.12",
+          "score": 0.0024960841983556747,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "1.1",
+          "score": 0.0022324316669255495,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "1.14",
+          "score": 0.001605339115485549,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.12",
+          "score": 0.0015679141506552696,
+          "parte": 1
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "8.1",
+          "score": 0.0006861331639811397,
+          "parte": 1
+        }
+      ],
+      "candidatos": [
+        {
+          "norma": "NORM_02",
+          "articulo": "6.8"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "5.8"
+        },
+        {
+          "norma": "NORM_01",
+          "articulo": "8.1"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "7.2"
+        },
+        {
+          "norma": "NORM_02",
+          "articulo": "1.13"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.3"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "4.12"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "1.14"
+        },
+        {
+          "norma": "NORM_03",
+          "articulo": "5.12"
+        },
+        {
+          "norma": "NORM_05",
+          "articulo": "1.1"
+        }
+      ],
+      "clasificacion_crag": null
+    }
+  ],
+  "configuracion_analisis": {
+    "modo": "solo_recuperacion",
+    "condicion": "rag_verificacion",
+    "perfil_recuperacion": "elegido",
+    "parametros_recuperacion": {
+      "EMBEDDING_BACKEND": "bge-m3",
+      "K_SUBSECCION": 10,
+      "TOP_DENSA_SUBSECCION": 10,
+      "TOP_N_SUBSECCION": 0,
+      "VERIFICAR_TOPE": 39,
+      "ORACIONES_CIFRAS": true,
+      "ORACIONES_N": 2,
+      "ORACIONES_CUPO": 15
+    },
+    "huella_recuperacion": "f38b4ca59784842d87602566962e1fa8357738c91e79d052d52d99ff6c8c356a",
+    "n_secciones": 20,
+    "use_reranker": true,
+    "recuperacion": "densa",
+    "k_subseccion": 10,
+    "top_n_subseccion": 0,
+    "top_densa_subseccion": 10,
+    "oraciones_cifras": {
+      "n": 2,
+      "cupo": 15
+    },
+    "tope_fragmentos_por_seccion": 39,
+    "recuperacion_por_subseccion": true,
+    "reranker": "BAAI/bge-reranker-v2-m3",
+    "embeddings": "C:\\Users\\adrie\\Documents\\tesismma2026\\modelos_locales\\bge-m3",
+    "embedding_backend": "bge-m3",
+    "huella_pares": "a58b8a1fe73fad9c82e7fc3282ed0898932b285fa45d7978354364aa32f65495"
+  }
+}

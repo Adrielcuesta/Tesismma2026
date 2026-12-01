@@ -1,0 +1,2 @@
+{"configuraciones": {"gpt-oss-120b esfuerzo bajo (elegida)": {"P5": {"auto": {"carpeta": "datos/Resultados/P5_oferta_CMP5000", "sufijo": "deepinfra-gpt-oss-120b-elegido"}}}},
+ "conjuntos": {"P5 ciego": ["P5"]}}

@@ -1,0 +1,106 @@
+﻿oferta;id;severidad;seccion;articulo_gt;estado;articulo_citado;perdida;verificacion;clasificacion;como_alerta;por_frase
+P6;P6-01-A;Alta;3.4 Modelo de interacción suelo-estructura;NORM_01 7.2;no;;perdida en clasificación;Incumple;CUMPLE;False;False
+P6;P6-01-M;Media;3.5 Modelo dinámico y frecuencias propias;NORM_01 7.4;otro artículo;NORM_01 Art. 2.3;otra causa;Incumple;DESVIO;False;True
+P6;P6-01-B;Baja;8.1 Plan de inspección y registros de vibraciones;NORM_01 10.4;no;;perdida en clasificación;Incumple;CUMPLE;False;False
+P6;P6-02-A;Alta;4.2 Canalizaciones de potencia e instrumentación;NORM_02 2.25;encontrada;;encontrada;Incumple;—;False;True
+P6;P6-02-M;Media;4.3 Alimentación y conductor de protección;NORM_02 2.15;encontrada;;encontrada;Incumple;—;False;True
+P6;P6-02-B;Baja;4.7 Dossier eléctrico de cierre;NORM_02 6.8;no;;perdida en clasificación;Incumple;CUMPLE;False;False
+P6;P6-03-A;Alta;5.2 Plan de izaje del bastidor y conjunto de accionamiento;NORM_03 2.3;no;;no recuperada;—;—;False;False
+P6;P6-03-M;Media;5.3 Cálculo de eslingado del bastidor;NORM_03 2.7;encontrada;;encontrada;Incumple;—;False;True
+P6;P6-03-B;Baja;5.4 Organización y comunicación de la maniobra;NORM_03 5.6;encontrada;;encontrada;Incumple;—;False;True
+P6;P6-04-A;Alta;7.4 SAT con bogies representativos;NORM_04 3.7;encontrada;;encontrada;Incumple;—;False;True
+P6;P6-04-M;Media;3.5 Modelo dinámico y frecuencias propias;NORM_04 4.13;otro artículo;NORM_01 Art. 2.3;perdida en clasificación;Incumple;CUMPLE;False;True
+P6;P6-04-B;Baja;7.6 Entrega de datos SAT;NORM_04 3.23;encontrada;;encontrada;Incumple;—;False;True
+P6;P6-05-A;Alta;6.2 Montaje hidráulico y conexión de válvulas;NORM_05 3.10;encontrada;;encontrada;Incumple;—;False;True
+P6;P6-05-M;Media;6.3 Nivelación longitudinal de la bancada;NORM_05 2.6;encontrada;;encontrada;Incumple;—;False;True
+P6;P6-05-B;Baja;9.2 Documentación de cierre;NORM_05 5.8;no;;perdida en clasificación;Incumple;CUMPLE;False;False
+P7;P7-01-A;Alta;3.5 Cálculo de anclajes y ménsulas;NORM_01 2.5;otro artículo;NORM_01 Art. 6.2;perdida en clasificación;Incumple;CUMPLE;False;True
+P7;P7-01-M;Media;3.6 Verificación geotécnica de apoyos;NORM_01 5.3;encontrada;;encontrada;Incumple;—;False;True
+P7;P7-01-B;Baja;9.2 Plan de inspección y mantenimiento de estructura;NORM_01 9.1;encontrada;;encontrada;Incumple;—;False;True
+P7;P7-02-A;Alta;4.4 Puesta a tierra del puente móvil;NORM_02 5.13;encontrada;;encontrada;Incumple;—;False;True
+P7;P7-02-M;Media;4.3 Alimentación de motores y agrupamiento;NORM_02 2.10;encontrada;;encontrada;Incumple;—;False;True
+P7;P7-02-B;Baja;4.5 Rotulado de tablero y circuitos;NORM_02 4.20;no;;perdida en clasificación;Incumple;CUMPLE;False;False
+P7;P7-03-A;Alta;3.7 Verificación estructural de nave y viga carrilera;NORM_03 4.5;encontrada;;encontrada;Incumple;—;False;True
+P7;P7-03-M;Media;6.2 Pruebas de frenado y retención;NORM_03 3.3;encontrada;;encontrada;Incumple;—;False;True
+P7;P7-03-B;Baja;5.2 Organización y supervisión de maniobra;NORM_03 5.7;otro artículo;NORM_03 Art. 5.3;perdida en clasificación;Incumple;CUMPLE;False;True
+P7;P7-04-A;Alta;3.2 Implantación de viga carrilera y obstáculos intermedios;NORM_04 1.12;otro artículo;NORM_04 Art. 1.17;perdida en clasificación;Incumple;NO_APLICA;False;True
+P7;P7-04-M;Media;3.3 Gálibo del carro y recorrido del polipasto;NORM_04 1.9;otro artículo;NORM_04 Art. 1.7;perdida en clasificación;Incumple;NO_APLICA;False;True
+P7;P7-04-B;Baja;8.2 Informe geométrico de vía y viga carrilera;NORM_04 2.17;no;;otra causa;Incumple;INFORMACION_FALTANTE;False;False
+P7;P7-05-A;Alta;6.3 Apriete de uniones estructurales;NORM_05 4.2;encontrada;;encontrada;Incumple;—;False;True
+P7;P7-05-M;Media;6.4 Alineación longitudinal de subconjuntos;NORM_05 2.7;otro artículo;NORM_05 Art. 2.6;otra causa;Incumple;DESVIO;False;True
+P7;P7-05-B;Baja;6.5 Apoyos y calces de placas base;NORM_05 2.5;otro artículo;NORM_04 Art. 4.6;otra causa;Incumple;—;True;True
+P8;P8-01-A;Alta;3.2 Estudio geotécnico y parámetros de fundación;NORM_01 5.1;otro artículo;NORM_01 Art. 2.4;perdida en clasificación;Incumple;NO_APLICA;False;True
+P8;P8-01-M;Media;3.6 Protección química de bloques y canaletas;NORM_01 3.6;no;;no recuperada;—;—;False;False
+P8;P8-01-B;Baja;3.1 Relevamiento y preparación del emplazamiento;NORM_01 8.1;otro artículo;NORM_01 Art. 2.4;perdida en clasificación;Incumple;CUMPLE;False;True
+P8;P8-02-A;Alta;4.5 Protección contra contactos indirectos;NORM_02 5.10;otro artículo;NORM_02 Art. 5.6;otra causa;Incumple;—;True;True
+P8;P8-02-M;Media;4.2 Dimensionamiento térmico de cables;NORM_02 2.9;encontrada;;encontrada;Incumple;—;False;True
+P8;P8-02-B;Baja;4.7 Puesta a tierra y rotulado;NORM_02 5.19;no;;otra causa;Incumple;—;False;False
+P8;P8-03-A;Alta;5.1 Izaje del bastidor y módulo de inducción;NORM_03 1.6;otro artículo;NORM_03 Art. 5.3;no recuperada;—;—;False;True
+P8;P8-03-M;Media;5.2 Determinación del centro de gravedad;NORM_03 2.5;otro artículo;NORM_03 Art. 5.3;perdida en clasificación;Incumple;CUMPLE;False;True
+P8;P8-03-B;Baja;5.5 Cierre documental de maniobra;NORM_03 5.12;otro artículo;NORM_03 Art. 5.3;perdida en clasificación;Incumple;CUMPLE;False;True
+P8;P8-04-A;Alta;3.8 Inspección de anclajes antes de carga;NORM_04 4.17;encontrada;;encontrada;Incumple;—;False;True
+P8;P8-04-M;Media;3.5 Replanteo y tolerancia de rectitud;NORM_04 2.10;encontrada;;encontrada;Incumple;—;False;True
+P8;P8-04-B;Baja;8.3 Planos conforme a obra de interfaz vía-máquina;NORM_04 4.19;no;;perdida en clasificación;Incumple;CUMPLE;False;False
+P8;P8-05-A;Alta;6.4 Mangueras y colectores de alta presión;NORM_05 3.2;encontrada;;encontrada;Incumple;—;False;True
+P8;P8-05-M;Media;6.5 Unidad de flushing y filtración;NORM_05 3.6;encontrada;;encontrada;Incumple;—;False;True
+P8;P8-05-B;Baja;8.4 Puntos de parada y liberación HP-08;NORM_05 5.6;encontrada;;encontrada;Incumple;—;False;True
+P9;P9-01-A;Alta;3.4 Achique automático de fosa de lavado;NORM_01 6.4;encontrada;;encontrada;Incumple;—;False;True
+P9;P9-01-M;Media;3.6 Cálculo de bancadas de cepillos y ventiladores;NORM_01 2.3;otro artículo;NORM_04 Art. 4.3;no recuperada;—;—;False;True
+P9;P9-01-B;Baja;7.3 SAT de drenaje y bombeo;NORM_01 10.3;no;;no recuperada;—;—;False;False
+P9;P9-02-A;Alta;4.5 Diferenciales de circuitos de bombas;NORM_02 4.16;encontrada;;encontrada;Incumple;—;False;True
+P9;P9-02-M;Media;4.2 Tendido de cables de potencia;NORM_02 2.12;encontrada;;encontrada;Incumple;—;False;True
+P9;P9-02-B;Baja;4.8 Cambio de motor de extracción;NORM_02 6.7;encontrada;;encontrada;Incumple;—;False;True
+P9;P9-03-A;Alta;5.1 Posicionamiento de autogrúa junto a la fosa;NORM_03 4.6;encontrada;;encontrada;Incumple;—;False;True
+P9;P9-03-M;Media;5.2 Implantación de grúa junto a excavación;NORM_03 4.9;encontrada;;encontrada;Incumple;—;False;True
+P9;P9-03-B;Baja;5.6 Registro de desviaciones de maniobra;NORM_03 5.12;otro artículo;NORM_04 Art. 0.7;perdida en clasificación;Incumple;CUMPLE;False;True
+P9;P9-04-A;Alta;3.9 Implantación respecto de la vía;NORM_04 1.4;encontrada;;encontrada;Incumple;—;False;True
+P9;P9-04-M;Media;7.9 Aceptación geométrica de la vía de servicio;NORM_04 2.16;encontrada;;encontrada;Incumple;—;False;True
+P9;P9-04-B;Baja;8.6 Acta y cierre de no conformidades SAT;NORM_04 3.19;no;;perdida en clasificación;Incumple;CUMPLE;False;False
+P9;P9-05-A;Alta;6.4 Prueba hidráulica del circuito de lavado;NORM_05 3.11;encontrada;;encontrada;Incumple;—;False;True
+P9;P9-05-M;Media;6.6 Nivelación y geometría final de módulos;NORM_05 2.11;encontrada;;encontrada;Incumple;—;False;True
+P9;P9-05-B;Baja;8.3 Hojas de torque y trazabilidad de herramientas;NORM_05 4.12;no;;perdida en clasificación;Incumple;CUMPLE;False;False
+P10;P10-01-A;Alta;3.5 Cálculo de acciones dinámicas de ventiladores y carros;NORM_01 2.2;encontrada;;encontrada;Incumple;—;False;True
+P10;P10-01-M;Media;3.4 Hormigón de bases y separadores de armadura;NORM_01 3.4;encontrada;;encontrada;Incumple;—;False;True
+P10;P10-01-B;Baja;7.4 SAT de vibraciones de ventiladores;NORM_01 7.6;encontrada;;encontrada;Incumple;—;False;True
+P10;P10-02-A;Alta;4.6 Aislamiento eléctrico y paradas de emergencia;NORM_02 4.18;encontrada;;encontrada;Incumple;—;False;True
+P10;P10-02-M;Media;4.3 Coordinación de protecciones y selectividad;NORM_02 3.16;encontrada;;encontrada;Incumple;—;False;True
+P10;P10-02-B;Baja;4.7 Identificación de bornes y cableado interno;NORM_02 4.19;encontrada;;encontrada;Incumple;—;False;True
+P10;P10-03-A;Alta;5.1 Izaje de módulos de cubierta;NORM_03 5.10;no;;no recuperada;—;—;False;False
+P10;P10-03-M;Media;5.3 Anexo de capacidades de grúa;NORM_03 5.4;no;;no recuperada;—;—;False;False
+P10;P10-03-B;Baja;5.4 Reunión previa y autorización de trabajo;NORM_03 5.7;no;;perdida en clasificación;Incumple;CUMPLE;False;False
+P10;P10-04-A;Alta;3.3 Gálibo vertical sobre vía de cabina;NORM_04 1.7;encontrada;;encontrada;Incumple;—;False;True
+P10;P10-04-M;Media;7.2 Pruebas de enclavamientos de puertas y resguardos;NORM_04 3.16;no;;perdida en clasificación;Incumple;NO_APLICA;False;False
+P10;P10-04-B;Baja;9.4 Documentación de recepción final;NORM_04 3.22;no;;perdida en clasificación;Incumple;CUMPLE;False;False
+P10;P10-05-A;Alta;6.5 Conexión de cilindros y acumuladores;NORM_05 1.13;no;;otra causa;Incumple;—;False;False
+P10;P10-05-M;Media;6.7 Cableado de encoders y actuadores;NORM_05 4.10;encontrada;;encontrada;Incumple;—;False;True
+P10;P10-05-B;Baja;8.5 Integración de resultados hidráulicos en SCADA;NORM_05 5.7;encontrada;;encontrada;Incumple;—;False;True
+P11;P11-01-A;Alta;3.5 Anclajes, grout y secuencia de torque;NORM_01 4.3;otro artículo;NORM_01 Art. 4.5;otra causa;Incumple;INFORMACION_FALTANTE;False;True
+P11;P11-01-M;Media;3.6 Línea base de cotas y fisuras;NORM_01 5.5;encontrada;;encontrada;Incumple;—;False;True
+P11;P11-01-B;Baja;8.2 Matriz de parámetros internos de fundación;NORM_01 10.1;no;;otra causa;Incumple;INFORMACION_FALTANTE;False;False
+P11;P11-02-A;Alta;4.6 Equipotencialidad de columnas y puertas móviles;NORM_02 5.6;no;;perdida en clasificación;Incumple;NO_APLICA;False;False
+P11;P11-02-M;Media;4.3 Caída de tensión de motores hidráulicos;NORM_02 2.19;encontrada;;encontrada;Incumple;—;False;True
+P11;P11-02-B;Baja;8.4 Registros de continuidad PE;NORM_02 5.18;no;;perdida en clasificación;Incumple;CUMPLE;False;False
+P11;P11-03-A;Alta;6.3 Arquitectura de frenado de las columnas;NORM_03 3.2;encontrada;;encontrada;Incumple;—;False;True
+P11;P11-03-M;Media;5.2 Apoyo y nivelación de grúa móvil;NORM_03 4.8;encontrada;;encontrada;Incumple;—;False;True
+P11;P11-03-B;Baja;9.2 Inspecciones de la grúa móvil;NORM_03 3.6;encontrada;;encontrada;Incumple;—;False;True
+P11;P11-04-A;Alta;3.3 Trayectoria de columnas y travesaños;NORM_04 1.8;no;;no recuperada;—;—;False;False
+P11;P11-04-M;Media;3.7 Instrumentación de nivelación y alineación;NORM_04 2.8;encontrada;;encontrada;Incumple;—;False;True
+P11;P11-04-B;Baja;8.6 Acta SAT y registros de participantes;NORM_04 3.19;otro artículo;NORM_04 Art. 3.23;otra causa;Incumple;INFORMACION_FALTANTE;False;True
+P11;P11-05-A;Alta;5.3 Izaje del travesaño superior de columna;NORM_05 1.7;otro artículo;NORM_05 Art. 5.2;otra causa;Incumple;INFORMACION_FALTANTE;False;True
+P11;P11-05-M;Media;6.4 Nivelación y aceptación geométrica de columnas;NORM_05 2.12;otro artículo;NORM_05 Art. 5.3;no recuperada;—;—;False;True
+P11;P11-05-B;Baja;8.7 Tratamiento de no conformidades de montaje;NORM_05 5.9;no;;perdida en clasificación;Incumple;CUMPLE;False;False
+P12;P12-01-A;Alta;3.2 Implantación sobre losa existente;NORM_01 2.4;otro artículo;NORM_03 Art. 4.7;otra causa;Incumple;INFORMACION_FALTANTE;False;True
+P12;P12-01-M;Media;7.3 Medición de vibraciones del portal;NORM_01 7.6;no;;otra causa;Incumple;INFORMACION_FALTANTE;False;False
+P12;P12-01-B;Baja;7.8 Aceptación de vibración transmitida al suelo;NORM_01 7.7;encontrada;;encontrada;Incumple;—;False;True
+P12;P12-02-A;Alta;4.5 Puesta a tierra del portal y chasis;NORM_02 5.4;encontrada;;encontrada;Incumple;—;False;True
+P12;P12-02-M;Media;4.7 Tensión de contacto en área húmeda;NORM_02 5.9;encontrada;;encontrada;Incumple;—;False;True
+P12;P12-02-B;Baja;8.4 Termografía del tablero de medición;NORM_02 6.5;encontrada;;encontrada;Incumple;—;False;True
+P12;P12-03-A;Alta;5.4 Coordinación de maniobras en vía de instalación;NORM_03 4.4;otro artículo;NORM_03 Art. 2.8;perdida en clasificación;Incumple;NO_APLICA;False;True
+P12;P12-03-M;Media;5.3 Trayectoria y cotas de desplazamiento;NORM_03 4.3;encontrada;;encontrada;Incumple;—;False;True
+P12;P12-03-B;Baja;5.6 Matriz de competencias de personal de izaje;NORM_03 1.14;encontrada;;encontrada;Incumple;—;False;True
+P12;P12-04-A;Alta;4.2 Instrumentación de medición de trocha;NORM_04 2.4;encontrada;;encontrada;Incumple;—;False;True
+P12;P12-04-M;Media;7.2 SAT y número de unidades reales de medición;NORM_04 3.21;encontrada;;encontrada;Incumple;—;False;True
+P12;P12-04-B;Baja;8.5 Informe geométrico y trazabilidad de lecturas;NORM_04 2.17;no;;perdida en clasificación;Incumple;CUMPLE;False;False
+P12;P12-05-A;Alta;3.3 Apoyos y calces del bastidor metrológico;NORM_05 2.5;encontrada;;encontrada;Incumple;—;False;True
+P12;P12-05-M;Media;7.4 Verificación de señales y repetibilidad de encoder;NORM_05 4.11;no;;otra causa;Incumple;—;True;False
+P12;P12-05-B;Baja;9.2 Formato de entrega de datos de ensayo;NORM_05 5.8;no;;perdida en clasificación;Incumple;CUMPLE;False;False

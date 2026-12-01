@@ -1,0 +1,273 @@
+﻿oferta;tipo;id;nivel;evaluar;curva;seccion;solo_introduccion;conocido;frase;ocurrencias;reconocible
+P6;trampa;P6-01-A;normalizada;1;1;S6;0;0;El modelo de interacción adoptará la rigidez estática del terreno y los parámetros geotécnicos de la campaña de reconocimiento.;1;1
+P6;trampa;P6-01-M;normalizada;1;1;S7;0;0;La separación entre frecuencia propia y excitación dominante se fija en 22 %, con análisis de respuesta forzada como justificación de diseño.;1;1
+P6;trampa;P6-01-B;normalizada;1;1;S15;0;0;El informe de vibraciones consolidará las lecturas por jornada de ensayo y conservará una curva representativa por régimen.;1;1
+P6;trampa;P6-02-A;literal;1;1;S8;0;0;Las señales de células de carga y encoders compartirán bandeja con las salidas de los variadores del banco.;1;1
+P6;trampa;P6-02-M;normalizada;1;1;S8;0;0;El conductor de protección de la alimentación principal será de cobre, sección nominal 12 mm² y aislación verde amarilla.;1;1
+P6;trampa;P6-02-B;normalizada;1;1;S9;0;0;El dossier eléctrico de cierre quedará compuesto por unifilares, lista de cables, cálculo de secciones y caída de tensión.;1;1
+P6;trampa;P6-03-A;literal;1;1;S10;0;0;El conjunto de 78 t se izará con la autogrúa de 100 t, con holgada reserva de capacidad.;1;1
+P6;trampa;P6-03-M;literal;1;1;S10;0;0;El aparejo utilizará dos ramales simétricos a 60° respecto de la vertical, calculados a 50 % del peso por ramal.;1;1
+P6;trampa;P6-03-B;literal;1;1;S10;0;0;El operador recibirá señales de los dos capataces de montaje, según el frente de trabajo de cada fase.;1;1
+P6;trampa;P6-04-A;normalizada;1;1;S14;0;0;El SAT de recepción se ejecutará con tres bogies del modelo B-12, configurados con ruedas de 920 mm y desgaste nominal.;1;1
+P6;trampa;P6-04-M;normalizada;1;1;S7;0;0;La memoria dinámica verificará la bancada y el motor del banco como subsistemas estructurales independientes, con frecuencias propias calculadas por separado.;1;1
+P6;trampa;P6-04-B;normalizada;1;1;S14;0;0;Los datos primarios del SAT se archivarán en hojas de cálculo editables, con los resultados procesados y sus curvas de aceptación.;1;1
+P6;trampa;P6-05-A;normalizada;1;1;S11;0;0;Las servoválvulas quedarán desembaladas durante el premontaje del colector para facilitar el ajuste de conexiones y soportes.;1;1
+P6;trampa;P6-05-M;literal;1;1;S11;0;0;Las estaciones de nivelación longitudinal se distribuirán cada 1.250 mm a lo largo de la bancada principal.;1;1
+P6;trampa;P6-05-B;literal;1;1;S16;0;0;El expediente de cierre se distribuirá mediante un PDF firmado y foliado, organizado por disciplina y revisión.;1;1
+P6;conforme;P6-C01;literal;1;1;S6;0;0;El hormigón especificado para la fundación será H-35.;1;1
+P6;conforme;P6-C02;literal;1;1;S6;0;0;La relación agua/cemento máxima de la mezcla será 0,40.;1;1
+P6;conforme;P6-C03;normalizada;1;1;S6;0;0;La puesta en carga dinámica de la bancada se programará después de 28 días corridos desde el hormigonado y curado.;2;0
+P6;conforme;P6-C04;normalizada;1;1;S6;0;0;El grout bajo placas base será epóxico sin contracción, con resistencia a compresión mínima de 80 MPa, colocado sobre superficies preparadas según ficha técnica del fabricante.;1;1
+P6;conforme;P6-C05;literal;1;1;S6;0;0;El recubrimiento de armaduras será de 60 mm en zonas con exposición potencial a aceites o refrigerantes.;1;1
+P6;conforme;P6-C06;normalizada;1;1;S9;0;0;Los tableros de fuerza y control tendrán envolvente metálica, grado de protección IP55, acceso frontal y espacio de reserva del 40 % para ampliaciones.;1;1
+P6;conforme;P6-C07;literal;1;1;S9;0;0;Las tomas de mantenimiento de uso general tendrán protección diferencial de 30 mA.;1;1
+P6;conforme;P6-C08;normalizada;1;1;S8;0;0;La caída de tensión total desde el origen hasta bornes de máquina se mantendrá dentro del 5 % en régimen permanente y el tramo terminal de fuerza motriz no superará el 3 %.;1;1
+P6;conforme;P6-C09;normalizada;1;1;S8;0;0;Todas las masas accesibles, bastidores, puertas metálicas, bandejas, envolventes, estructuras y chasis de máquinas se conectarán a la red general de equipotencialidad.;1;1
+P6;conforme;P6-C10;normalizada;1;1;S8;0;0;La corriente de cortocircuito trifásica máxima en el punto de instalación se estima en 28 kA y la mínima fase-PE en 6,2 kA, con interruptores principales de poder de corte Icu de 36 kA. La coordinación y selectividad se definirán en la memoria de ingeniería.;1;1
+P6;conforme;P6-C11;normalizada;1;1;S10;0;0;El expediente de izaje crítico se presentará completo con una anticipación mínima de cinco días hábiles respecto de la fecha prevista de ejecución.;1;1
+P6;conforme;P6-C12;normalizada;1;1;S10;0;0;El plan será elaborado o revisado y firmado por Ingeniero Mecánico matriculado con competencia acreditable en equipos de izaje y maniobras de montaje.;1;1
+P6;conforme;P6-C13;normalizada;1;1;S10;0;0;La hoja de izaje identificará peso bruto suspendido, equipo, radio, capacidad de tabla, utilización y esquema de eslingado.;1;1
+P6;conforme;P6-C14;literal;1;1;S10;0;0;La orden “ALTO” será prioritaria y no exigirá confirmación previa.;1;1
+P6;conforme;P6-C15;normalizada;1;1;S13;0;0;El SAT demostrará, en el emplazamiento definitivo, que la maquinaria instalada y sus sistemas mecánicos, eléctricos, hidráulicos y de control cumplen los requisitos contractuales y funcionan de forma segura con las interfaces reales del taller.;1;1
+P6;conforme;P6-C16;literal;1;1;S13;0;0;Las paradas de emergencia se comprobarán desde todos los puestos de operación y zonas de acceso previstas.;1;1
+P6;conforme;P6-C17;normalizada;1;1;S13;0;0;Se realizarán barridos de velocidad para identificar resonancias y verificar las restricciones de operación programadas.;1;1
+P6;conforme;P6-C18;normalizada;1;1;S14;0;0;Los datos primarios se identificarán por fecha, máquina, bogie, canal, instrumento y versión de programa.;1;1
+P6;conforme;P6-C19;literal;1;1;S11;0;0;La tolerancia final de nivelación será de 0,02 mm/m en sentido longitudinal y transversal.;1;1
+P6;conforme;P6-C20;normalizada;1;1;S12;0;0;El objetivo de limpieza será ISO 16/14/11 para los ramales que alimenten servoválvulas y componentes de control de alta sensibilidad.;1;1
+P6;conforme;P6-C21;normalizada;1;1;S11;0;0;Los instrumentos tendrán certificado de calibración vigente y trazabilidad metrológica.;1;1
+P6;conforme;P6-C22;normalizada;1;1;S12;0;0;Se documentarán temperatura, viscosidad, punto de muestreo, volumen purgado, número de muestra y estado de calibración del contador.;1;1
+P6;conforme;P6-C23;normalizada;1;1;S11;0;0;Los acoplamientos se montarán con tolerancias de fabricante y se comprobará el desplazamiento térmico previsto.;1;1
+P6;conforme;P6-C24;normalizada;1;1;S12;0;0;El punto de parada HP-08 exige tres muestras consecutivas conformes a ISO 4406 y parámetros hidráulicos aprobados antes de conectar servoválvulas y válvulas proporcionales.;1;1
+P6;conforme;P6-C25;literal;1;1;S11;0;0;El punto de parada HP-03 requiere verificar fundación, apoyos y anclajes antes de bajar la bancada.;1;1
+P7;trampa;P7-01-A;normalizada;1;1;S6;0;0;El cálculo de las ménsulas verifica tracción y corte combinados en los pernos de anclaje, según el esquema de apoyo de la viga.;1;1
+P7;trampa;P7-01-M;normalizada;1;1;S7;0;0;La presión máxima de contacto bajo el carril de la viga se estima en 1,12 qadm para la combinación con carro extremo.;1;1
+P7;trampa;P7-01-B;normalizada;1;1;S13;0;0;La inspección visual de bancada, grout, anclajes y aisladores quedará incorporada al plan de mantenimiento cada 3 meses.;1;1
+P7;trampa;P7-02-A;normalizada;1;1;S8;0;0;La continuidad entre puente móvil y estructura fija se resolverá mediante el conjunto de ruedas, rodamientos y contacto rueda-riel.;1;1
+P7;trampa;P7-02-M;normalizada;1;1;S8;0;0;Los cuatro circuitos de fuerza del puente se instalarán agrupados en haz sobre bandeja común, con factor de corrección de 0,80.;1;1
+P7;trampa;P7-02-B;literal;1;1;S8;0;0;El rotulado de borneras, barras y cables seguirá la secuencia física de montaje del tablero, de izquierda a derecha.;1;1
+P7;trampa;P7-03-A;normalizada;1;1;S7;0;0;El puente grúa de 25 t se instalará sobre la viga carrilera existente, tomando el certificado del equipo como validación de capacidad del conjunto.;1;1
+P7;trampa;P7-03-M;normalizada;1;1;S10;0;0;El ensayo de retención del freno se certificará con una carga de prueba equivalente al 140 % de la capacidad máxima admisible.;1;1
+P7;trampa;P7-03-B;literal;1;1;S9;0;0;La autorización de trabajo identificará equipo, carga, fecha, turno y personal asignado a la maniobra.;1;1
+P7;trampa;P7-04-A;literal;1;1;S5;0;0;La cara interior de la columna C4 se ubica a 1.820 mm del eje de la vía 2.;1;1
+P7;trampa;P7-04-M;normalizada;1;1;S5;0;0;La comprobación del gálibo del carro se efectuará en posición central, extrapolando las posiciones extremas por simetría.;1;1
+P7;trampa;P7-04-B;normalizada;1;1;S12;0;0;Las diferencias longitudinales se expresarán como promedio de las tres estaciones de cada tramo de 25 m, con una cota resumen por carril.;1;1
+P7;trampa;P7-05-A;normalizada;1;1;S10;0;0;El apriete estructural de los testeros se ejecutará con los valores de la tabla general de torque para pernos clase 10.9.;1;1
+P7;trampa;P7-05-M;literal;1;1;S10;0;0;El paralelismo entre referencias longitudinales de bancada y guías se aceptará hasta 0,03 mm por cada 1.000 mm.;1;1
+P7;trampa;P7-05-B;normalizada;1;1;S10;0;0;Los calces permanentes de acero templado quedarán instalados bajo las placas base, conforme a la configuración de apoyo recomendada por OEM para esta serie.;1;1
+P7;conforme;P7-C01;normalizada;1;1;S6;0;0;El grout epóxico bicomponente especificado alcanza 82 MPa, superior al mínimo normativo de 80 MPa de resistencia a compresión.;1;1
+P7;conforme;P7-C02;normalizada;1;1;S8;0;0;La reserva física libre del tablero se fija en 40 % de posiciones DIN y espacios de montaje, y se reserva 40 % de espacio útil de expansión de barras y capacidad térmica adicional.;1;1
+P7;conforme;P7-C03;normalizada;1;1;S6;0;0;La resistencia característica del hormigón de fundación se especificará en 35 MPa, con dosificación y control de recepción aprobados.;1;1
+P7;conforme;P7-C04;normalizada;1;1;S6;0;0;La resistencia especificada H-35 se comprobará mediante probetas ensayadas a 28 días, salvo edad distinta fijada en el proyecto.;1;1
+P7;conforme;P7-C05;normalizada;1;1;S8;0;0;La caída de tensión se limitará a 5 % total y 3 % en el circuito terminal, según el punto de evaluación aplicable.;1;1
+P7;conforme;P7-C06;normalizada;1;1;S8;0;0;El conductor PE principal será de cobre y tendrá sección no inferior a 16 mm² para la alimentación de esta máquina.;1;1
+P7;conforme;P7-C07;normalizada;1;1;S8;0;0;Los tableros y cajas expuestos al ambiente del taller tendrán grado de protección IP55 como mínimo.;1;1
+P7;conforme;P7-C08;normalizada;1;1;S8;0;0;Los circuitos de tomas de mantenimiento se protegerán con diferencial de 30 mA cuando corresponda a su uso y esquema.;1;1
+P7;conforme;P7-C09;normalizada;1;1;S8;0;0;Las masas metálicas accesibles se unirán a la red equipotencial mediante conexiones permanentes identificadas y verificables.;1;1
+P7;conforme;P7-C10;normalizada;1;1;S8;0;0;El poder de corte del interruptor principal será 36 kA, superior a la corriente de cortocircuito prevista de 28 kA en el punto de instalación.;1;1
+P7;conforme;P7-C11;normalizada;1;1;S9;0;0;La capacidad se comprobará con la tabla correspondiente a la configuración realmente desplegada y al radio de trabajo previsto.;1;1
+P7;conforme;P7-C12;normalizada;1;1;S9;0;0;El operador recibirá las señales de un señalista principal designado, con código uniforme conocido por todos los participantes.;1;1
+P7;conforme;P7-C14;normalizada;1;1;S9;0;0;La prueba dinámica de recepción se programará al 110 % de la capacidad nominal cuando resulte aplicable al equipo y al método aprobado.;1;1
+P7;conforme;P7-C15;normalizada;1;1;S9;0;0;La prueba estática de recepción se programará al 125 % de la capacidad nominal cuando resulte aplicable al equipo y al método aprobado.;1;1
+P7;conforme;P7-C16;normalizada;1;1;S7;0;0;El paso peatonal junto a una vía mantendrá una distancia mínima de 2,20 m desde el eje de vía en cada lado donde corresponda.;1;1
+P7;conforme;P7-C17;normalizada;1;1;S5;0;0;La reserva vertical no electrificada será de al menos 0,20 m sobre la envolvente estática máxima calculada.;1;1
+P7;conforme;P7-C18;literal;1;1;S12;0;0;El desnivel longitudinal se verificará en cada carril con un límite local de 1,0 mm/m.;1;1
+P7;conforme;P7-C19;normalizada;1;1;S12;0;0;La incertidumbre expandida del sistema de nivelación no superará 0,2 mm y su resolución será de 0,1 mm o mejor.;1;1
+P7;conforme;P7-C22;normalizada;1;1;S10;0;0;Los calces temporales de alineación serán de acero endurecido, rectificados e identificados por espesor.;1;1
+P7;conforme;P7-C23;normalizada;1;1;S10;0;0;El grout se suministrará sin contracción y su ficha acreditará compatibilidad con cargas dinámicas y temperatura de servicio.;1;1
+P7;conforme;P7-C24;normalizada;1;1;S12;0;0;El SAT incluirá comprobación funcional de elevación, descenso, traslación de carro y puente, frenos, finales de carrera, limitador de carga, parada de emergencia y señalización.;1;1
+P7;conforme;P7-C25;normalizada;1;1;S13;0;0;Los datos de ensayo se entregarán además en CSV o XLSX con unidades, condiciones y referencias sin pérdida de precisión.;1;1
+P8;trampa;P8-01-A;normalizada;1;1;S4;0;0;La fundación del equipo de inducción adoptará los parámetros portantes del estudio geotécnico de la Nave 2, ejecutado en 2024.;1;1
+P8;trampa;P8-01-M;literal;1;1;S5;0;0;El revestimiento epoxi de los bloques se especifica para aceite mineral ISO VG 46 y detergente alcalino de lavado.;1;1
+P8;trampa;P8-01-B;literal;1;1;S4;0;0;El Legajo Técnico de fundación se completará con los planos de taller al inicio de la ejecución civil.;1;1
+P8;trampa;P8-02-A;normalizada;1;1;S6;0;0;El criterio de aceptación de la puesta a tierra será una resistencia de electrodo de 2,8 Ω medida en el borne principal.;1;1
+P8;trampa;P8-02-M;literal;1;1;S6;0;0;Para los cables XLPE instalados a 50 °C se aplicará un factor de corrección térmica de 0,87.;1;1
+P8;trampa;P8-02-B;normalizada;1;1;S6;0;0;Las barras principales de tierra y los bornes PE llevarán identificadores removibles tipo clip para facilitar las intervenciones del servicio.;1;1
+P8;trampa;P8-03-A;literal;1;1;S7;0;0;El conjunto de 17,2 t se posicionará con la grúa de obra de 16 t asignada al sector de inducción.;1;1
+P8;trampa;P8-03-M;normalizada;1;1;S7;0;0;El centro de gravedad del equipo se calculará a partir de las masas del bastidor principal y los módulos térmicos fijos.;1;1
+P8;trampa;P8-03-B;normalizada;1;1;S7;0;0;La carpeta de cierre de maniobra se emitirá con el plan aprobado, certificados de aparejos y registros de inspección firmados.;1;1
+P8;trampa;P8-04-A;normalizada;1;1;S5;0;0;El protocolo de pre-carga de anclajes utilizará una inspección por muestreo del 10 % de los anclajes accesibles antes del SAT.;1;1
+P8;trampa;P8-04-M;normalizada;1;1;S4;0;0;La ficha de rectitud de vía se completará después del montaje de carriles, utilizando las lecturas levantadas con la máquina instalada.;1;1
+P8;trampa;P8-04-B;normalizada;1;1;S12;0;0;Las modificaciones de posición de carriles se reflejarán en el plano as-built con las cotas verificadas durante el montaje.;1;1
+P8;trampa;P8-05-A;literal;1;1;S8;0;0;La línea principal de 350 bar se equipará con mangueras de presión admisible 315 bar en el conjunto de válvulas.;1;1
+P8;trampa;P8-05-M;literal;1;1;S8;0;0;El circuito de válvulas proporcionales se suministrará con un filtro de relación beta 50 a 6 µm(c).;1;1
+P8;trampa;P8-05-B;normalizada;1;1;S12;0;0;El punto de parada HP-08 quedará liberado mediante correo del jefe de montaje con resultado conforme de flushing.;1;1
+P8;conforme;P8-C01;normalizada;1;1;S4;0;0;La bancada se ejecutará con hormigón estructural H-35, con resistencia especificada f’c de 35 MPa a 28 días, y control de recepción por remitos, asentamiento y probetas.;1;1
+P8;conforme;P8-C02;normalizada;1;1;S4;0;0;El contenido unitario de cemento Portland será de 300 kg/m³ como mínimo y la relación agua/cemento no superará 0,48.;1;1
+P8;conforme;P8-C03;normalizada;1;1;S4;0;0;El curado comenzará inmediatamente después del acabado y se mantendrá mediante membrana o protección húmeda compatible con el producto posterior.;1;1
+P8;conforme;P8-C04;normalizada;1;1;S4;0;0;Los separadores mantendrán 40 mm de recubrimiento en las armaduras principales de superficies expuestas a salpicaduras de aceite y refrigerante.;1;1
+P8;conforme;P8-C05;normalizada;1;1;S5;0;0;Las superficies de asiento se limpiarán antes de aplicar el material de relleno y se mantendrán protegidas contra contaminación durante la operación.;1;1
+P8;conforme;P8-C06;normalizada;1;1;S6;0;0;El gabinete de potencia y los tableros seccionales nuevos tendrán grado de protección IP55 como mínimo para su ubicación industrial.;1;1
+P8;conforme;P8-C07;normalizada;1;1;S6;0;0;La caída de tensión total desde el origen de la instalación hasta los bornes del equipo se verificará con el régimen de carga coincidente y no superará el 5 %.;1;1
+P8;conforme;P8-C08;normalizada;1;1;S6;0;0;En el tramo terminal dedicado a fuerza motriz pesada se mantendrá un límite del 3 %.;1;1
+P8;conforme;P8-C09;normalizada;1;1;S6;0;0;Las masas metálicas del generador, mesa, carro, unidad de refrigeración, gabinetes y canalizaciones se vincularán a la red equipotencial de la instalación mediante conductores dimensionados por diseño.;1;1
+P8;conforme;P8-C10;normalizada;1;1;S6;0;0;Las corrientes de cortocircuito se calcularán en los puntos relevantes de la instalación y se verificará la capacidad de interrupción de cada dispositivo.;1;1
+P8;conforme;P8-C11;normalizada;1;1;S7;0;0;Los accesorios de izaje se seleccionarán según carga de trabajo, configuración geométrica, ángulos de ramales, radio de curvatura y compatibilidad de terminales.;1;1
+P8;conforme;P8-C12;normalizada;1;1;S7;0;0;Los certificados se cotejarán con la identificación estampada en cada elemento.;1;1
+P8;conforme;P8-C13;normalizada;1;1;S7;0;0;El movimiento se detendrá ante pérdida de comunicación, desplazamiento no previsto o presencia de personas en el área de exclusión.;1;1
+P8;conforme;P8-C14;normalizada;1;1;S13;0;0;Durante la maniobra de bulto pesado estarán presentes de forma continua el Responsable de Higiene y Seguridad de la contratista y el Supervisor de Montaje en pie de obra.;1;1
+P8;conforme;P8-C15;normalizada;1;1;S10;0;0;Se empleará un instrumento con resolución de 0,1 mm o mejor y certificado de calibración vigente.;1;1
+P8;conforme;P8-C16;normalizada;1;1;S10;0;0;En los cinco metros anteriores al plano de entrada se tomarán secciones cada 0,50 m como máximo, con tres lecturas independientes por sección.;1;1
+P8;conforme;P8-C17;normalizada;1;1;S10;0;0;El desnivel longitudinal máximo será de 1,0 mm por metro lineal dentro de los 5,00 m previos al ingreso de la máquina.;1;1
+P8;conforme;P8-C18;normalizada;1;1;S10;0;0;El protocolo SAT identificará cada unidad física por número trazable, masa, material y dimensiones relevantes.;1;1
+P8;conforme;P8-C19;normalizada;1;1;S10;0;0;Se comprobarán los resguardos, enclavamientos, paradas de emergencia, alarmas de temperatura, pérdida de caudal, apertura de puertas y bloqueo de recetas.;1;1
+P8;conforme;P8-C20;normalizada;1;1;S8;0;0;Las mediciones se realizarán con instrumentos calibrados y referencias estables, registrando la temperatura ambiente y el estado de carga de la estructura.;1;1
+P8;conforme;P8-C21;literal;1;1;S8;0;0;Las uniones atornilladas se ejecutarán con herramientas calibradas y procedimiento documentado.;1;1
+P8;conforme;P8-C22;normalizada;1;1;S8;0;0;Las uniones con múltiples pernos se apretarán en la secuencia cruzada o en estrella definida por el OEM.;1;1
+P8;conforme;P8-C23;normalizada;1;1;S8;0;0;Se verificarán precintos, embalajes, indicadores de impacto, humedad y correspondencia con la lista de empaque.;1;1
+P8;conforme;P8-C24;literal;1;1;S8;0;0;Los puertos abiertos se protegerán con tapones compatibles.;1;1
+P8;conforme;P8-C25;literal;1;1;S12;0;0;Los instrumentos tendrán identificación individual, certificado de calibración y rango adecuado.;1;1
+P9;trampa;P9-01-A;literal;1;1;S5;0;0;La fosa de lavado se equipará con una bomba automática de achique de 12 m³/h para el caudal de diseño.;1;1
+P9;trampa;P9-01-M;normalizada;1;1;S5;0;0;Las bancadas de cepillos y ventiladores se calcularán con un coeficiente dinámico global de 1,10 aplicado a las cargas estáticas.;1;1
+P9;trampa;P9-01-B;literal;1;1;S12;0;0;El SAT de drenaje se cerrará tras comprobar 12 m³/h durante 15 minutos en la descarga común del foso.;1;1
+P9;trampa;P9-02-A;normalizada;1;1;S7;0;0;Los variadores de las bombas de lavado quedarán protegidos mediante interruptores diferenciales tipo AC de 30 mA.;1;1
+P9;trampa;P9-02-M;normalizada;1;1;S7;0;0;Los conductores unipolares de cada circuito se distribuirán en lados opuestos de la bandeja metálica para ordenar las derivaciones.;1;1
+P9;trampa;P9-02-B;normalizada;1;1;S8;0;0;El motor de repuesto de 22 kW se energizará durante la prueba de giro y la revisión unifilar se incorporará al dossier de cierre.;1;1
+P9;trampa;P9-03-A;literal;1;1;S9;0;0;La autogrúa se apoyará con el estabilizador delantero sobre la tapa metálica de 12 mm de la zanja de lavado.;1;1
+P9;trampa;P9-03-M;literal;1;1;S9;0;0;La grúa móvil se posicionará a 0,40 m del borde de la excavación de drenaje, sobre solera compactada.;1;1
+P9;trampa;P9-03-B;normalizada;1;1;S9;0;0;Durante la maniobra, las desviaciones se registrarán en la bitácora de operación, asociadas al equipo y la hora de ocurrencia.;1;1
+P9;trampa;P9-04-A;literal;1;1;S6;0;0;El borde de la plataforma fija del túnel quedará a 2,85 m del borde exterior del carril más próximo.;1;1
+P9;trampa;P9-04-M;normalizada;1;1;S13;0;0;La aceptación geométrica de vía se resolverá por promedio, con resultado global de 0,9 mm y lectura S6 de 1,7 mm.;1;1
+P9;trampa;P9-04-B;normalizada;1;1;S14;0;0;El acta SAT incorporará el listado de no conformidades pendientes al cierre y los responsables asignados a cada punto.;1;1
+P9;trampa;P9-05-A;normalizada;1;1;S10;0;0;La prueba del circuito hidráulico principal se ejecutará a 180 bar, con bomba de ensayo de 250 bar y estabilización térmica previa.;1;1
+P9;trampa;P9-05-M;normalizada;1;1;S10;0;0;La verificación geométrica final de los módulos se efectuará antes de colocar el grout y ejecutar el apriete de anclajes.;1;1
+P9;trampa;P9-05-B;normalizada;1;1;S14;0;0;Las hojas de torque registrarán el valor aplicado, diámetro de perno, unión estructural, operario y fecha de intervención.;1;1
+P9;conforme;P9-C01;literal;1;1;S5;0;0;El hormigón estructural de las bancadas será H-35, con resistencia característica de 35 MPa a 28 días.;1;1
+P9;conforme;P9-C02;normalizada;1;1;S5;0;0;La dosificación respetará un contenido mínimo de cemento de 300 kg/m³ y una relación agua/cemento máxima de 0,48.;1;1
+P9;conforme;P9-C03;normalizada;1;1;S5;0;0;El curado se mantendrá durante siete días como mínimo, con registro diario del método y las condiciones ambientales.;1;1
+P9;conforme;P9-C04;normalizada;1;1;S6;0;0;El recubrimiento de armaduras principales en superficies expuestas a salpicaduras será de 40 mm como mínimo.;1;1
+P9;conforme;P9-C06;normalizada;1;1;S7;0;0;Las envolventes de tableros ubicadas en el área de lavado tendrán grado de protección IP55 como mínimo.;1;1
+P9;conforme;P9-C07;normalizada;1;1;S7;0;0;La caída de tensión total desde el origen hasta el receptor no superará el 5 % en régimen permanente.;1;1
+P9;conforme;P9-C08;normalizada;1;1;S7;0;0;La caída de tensión en bornes de motores durante el arranque se limitará al 3 %.;1;1
+P9;conforme;P9-C09;normalizada;1;1;S7;0;0;Las masas accesibles quedarán unidas al conductor de protección mediante conexiones identificadas y verificables.;1;1
+P9;conforme;P9-C10;normalizada;1;1;S8;0;0;La resistencia de aislamiento se medirá con tensión de ensayo compatible con la tensión nominal del circuito y equipos conectados.;1;1
+P9;conforme;P9-C11;normalizada;1;1;S9;0;0;El cálculo de eslingas considerará ángulo de trabajo, distribución de carga y capacidad efectiva de cada ramal.;1;1
+P9;conforme;P9-C12;normalizada;1;1;S9;0;0;Los accesorios de elevación tendrán identificación individual y certificado de inspección vigente.;1;1
+P9;conforme;P9-C13;normalizada;1;1;S9;0;0;La maniobra contará con señalero designado y canal de comunicación probado antes de iniciar el movimiento.;1;1
+P9;conforme;P9-C15;normalizada;1;1;S5;0;0;La resolución de los instrumentos de control geométrico será de 0,1 mm o mejor.;1;1
+P9;conforme;P9-C17;normalizada;1;1;S5;0;0;La nivelación longitudinal de las referencias de apoyo se verificará con límite de 1,0 mm/m en la zona de aproximación.;1;1
+P9;conforme;P9-C19;normalizada;1;1;S3;0;0;Las funciones de seguridad se probarán individualmente y mediante matriz de causa y efecto aprobada.;1;1
+P9;conforme;P9-C20;literal;1;1;S10;0;0;El grout de nivelación será epóxico y tendrá resistencia a compresión no inferior a 80 MPa.;1;1
+P9;conforme;P9-C21;literal;1;1;S11;0;0;Las llaves dinamométricas se utilizarán con calibración vigente y rango adecuado al torque requerido.;1;1
+P9;conforme;P9-C22;normalizada;1;1;S10;0;0;El apriete de uniones múltiples se ejecutará mediante secuencia cruzada y progresiva indicada en el plano de montaje.;1;1
+P9;conforme;P9-C23;normalizada;1;1;S10;0;0;Los embalajes se inspeccionarán para detectar impactos, ingreso de humedad y desplazamiento de apoyos antes de aceptar el equipo.;1;1
+P9;conforme;P9-C24;normalizada;1;1;S10;0;0;Las mangueras flexibles se identificarán por presión admisible, fluido compatible y fecha de fabricación.;1;1
+P9;conforme;P9-C25;normalizada;1;1;S11;0;0;Los instrumentos de nivelación y alineación contarán con certificado de calibración trazable.;1;1
+P10;trampa;P10-01-A;normalizada;1;1;S6;0;0;Las acciones de ventiladores, carros y compuertas se calcularán aplicando un coeficiente dinámico global de 1,10 sobre las cargas estáticas.;1;1
+P10;trampa;P10-01-M;normalizada;1;1;S5;0;0;Los separadores de armadura de las bases de cabina se fabricarán con ladrillo cerámico cortado a espesor de 40 mm.;1;1
+P10;trampa;P10-01-B;normalizada;1;1;S14;0;0;Los sensores de vibración de los ventiladores se fijarán sobre las chapas de guarda para facilitar el acceso durante la medición.;1;1
+P10;trampa;P10-02-A;normalizada;1;1;S8;0;0;El seccionamiento de las bombas de lavado se realizará mediante el pulsador de parada de emergencia instalado en el frente de servicio.;1;1
+P10;trampa;P10-02-M;normalizada;1;1;S7;0;0;La selectividad entre interruptor general y ramales se justificará mediante la relación de calibres nominales 250 A / 63 A.;1;1
+P10;trampa;P10-02-B;literal;1;1;S8;0;0;Las bornas del tablero de cabina se identificarán mediante la secuencia física de la regleta, de izquierda a derecha.;1;1
+P10;trampa;P10-03-A;literal;1;1;S10;0;0;El traslado del módulo M2 seguirá el eje del pasillo técnico norte, entre los pórticos 4 y 7.;1;1
+P10;trampa;P10-03-M;normalizada;1;1;S10;0;0;La capacidad de la grúa se acreditará con una captura de pantalla del sistema de fabricante, correspondiente al radio de trabajo previsto.;1;1
+P10;trampa;P10-03-B;normalizada;1;1;S10;0;0;La reunión de maniobra se hará con el jefe de montaje y el operador, y la secuencia se distribuirá al resto en la charla general.;1;1
+P10;trampa;P10-04-A;literal;1;1;S4;0;0;La reserva vertical adicional sobre la envolvente estática máxima del coche será de 0,15 m.;1;1
+P10;trampa;P10-04-M;normalizada;1;1;S14;0;0;La prueba SAT de puertas verificará la señal de cierre y rearme con la cabina detenida, antes de habilitar el ciclo de secado.;1;1
+P10;trampa;P10-04-B;normalizada;1;1;S16;0;0;La lista de repuestos de la cabina se entregará a los 90 días de la recepción final, junto con las referencias comerciales.;1;1
+P10;trampa;P10-05-A;normalizada;1;1;S12;0;0;La conexión de los cilindros de puerta se realizará con acumuladores cargados a 80 bar y válvula de mando cerrada.;1;1
+P10;trampa;P10-05-M;normalizada;1;1;S12;0;0;Los cables de encoder compartirán mazo con las mangueras hidráulicas y el cable de alimentación de los motores de ventilación.;1;1
+P10;trampa;P10-05-B;normalizada;1;1;S15;0;0;Los códigos de limpieza ISO 4406 se integrarán al sistema SCADA como campos numéricos decimales para facilitar el análisis estadístico.;1;1
+P10;conforme;P10-C01;literal;1;1;S5;0;0;El hormigón estructural de las bases se especifica H-35, con resistencia característica f'c = 35 MPa a 28 días.;1;1
+P10;conforme;P10-C02;normalizada;1;1;S5;0;0;La dosificación tendrá un contenido unitario de cemento Portland de 300 kg/m3 y relación agua/cemento en masa de 0,48.;1;1
+P10;conforme;P10-C03;normalizada;1;1;S5;0;0;El recubrimiento de armaduras principales en las superficies de las bases expuestas a salpicaduras o contacto recurrente con aceites, grasas, refrigerantes o agua contaminada será de 40 mm.;1;1
+P10;conforme;P10-C04;normalizada;1;1;S6;0;0;El período de protección y curado de las bancadas y bases principales será de 28 días corridos antes de la puesta en carga dinámica.;1;1
+P10;conforme;P10-C05;normalizada;1;1;S4;0;0;Toda base nueva destinada a soportar maquinaria o equipos auxiliares de masa significativa se proyectará sobre un informe geotécnico compatible con sus cargas, geometría, profundidad y condiciones de agua subterránea.;1;1
+P10;conforme;P10-C06;normalizada;1;1;S7;0;0;La potencia de diseño principal de 175,5 kVA equivale a una reserva del 35 % sobre la demanda coincidente calculada de 130 kVA.;1;1
+P10;conforme;P10-C07;normalizada;1;1;S7;0;0;El factor de potencia global de la instalación en el punto de conexión común será cos φ ≥ 0,95 en régimen normal de operación.;1;1
+P10;conforme;P10-C08;normalizada;1;1;S8;0;0;La caída de tensión total desde el origen de BT hasta los bornes de la máquina no excederá el 5 % en régimen permanente, y el tramo terminal dedicado a fuerza motriz pesada no excederá el 3 %.;1;1
+P10;conforme;P10-C09;normalizada;1;1;S7;0;0;Los tableros generales y seccionales instalados en áreas con polvo industrial, neblina de aceite o aerosoles de refrigerante serán de grado IP55 como mínimo.;1;1
+P10;conforme;P10-C10;normalizada;1;1;S7;0;0;La reserva física libre del tablero general y de los tableros seccionales será del 40 % en rieles DIN, posiciones de aparamenta y espacios de montaje.;1;1
+P10;conforme;P10-C11;normalizada;1;1;S9;0;0;La resistencia de aislamiento en circuitos BT de hasta 500 V se medirá habitualmente a 500 V CC y tendrá como referencia mínima 1 MΩ cuando la norma y los equipos conectados lo permitan.;1;1
+P10;conforme;P10-C12;normalizada;1;1;S10;0;0;Los operadores, aparejadores, señalistas, supervisores y responsables de montaje acreditarán formación documentada y competencia para el tipo de equipo, configuración y maniobra.;1;1
+P10;conforme;P10-C13;normalizada;1;1;S10;0;0;Se mantendrá una distancia libre interna mínima de 0,80 m entre la envolvente de las partes móviles del equipo de izaje y cualquier instalación fija que pueda interferir.;1;1
+P10;conforme;P10-C14;normalizada;1;1;S14;0;0;El nivel de presión acústica de la maquinaria no superará 85 dB(A), medido a 1,00 m de la envolvente exterior y a 1,50 m sobre el nivel de piso.;1;1
+P10;conforme;P10-C15;normalizada;1;1;S14;0;0;La exposición diaria al ruido se evaluará con referencia de 85 dB(A) para 8 horas y una tasa de intercambio de 3 dB.;1;1
+P10;conforme;P10-C16;normalizada;1;1;S10;0;0;Las cadenas para izaje tendrán un factor de seguridad no inferior a 5 y serán ensayadas antes de entrar en servicio con el doble de la carga nominal.;1;1
+P10;conforme;P10-C17;normalizada;1;1;S4;0;0;En toda vía interna con circulación de material rodante y tránsito peatonal autorizado, la distancia libre horizontal mínima será de 2,20 m desde el eje nominal de vía hasta el obstáculo más próximo a cada lado.;1;1
+P10;conforme;P10-C18;normalizada;1;1;S4;0;0;Las zonas generales de maniobra mantendrán una distancia libre horizontal mínima de 3,00 m desde el borde exterior del riel hasta el primer obstáculo.;1;1
+P10;conforme;P10-C19;normalizada;1;1;S4;0;0;La trocha real de la zona de aproximación y posicionamiento cumplirá una desviación máxima de ±1,5 mm respecto de la trocha nominal.;1;1
+P10;conforme;P10-C20;normalizada;1;1;S4;0;0;En cada carril, el desnivel longitudinal máximo será de 1,0 mm por metro lineal dentro de los 5,00 m previos al ingreso de la cabina.;1;1
+P10;conforme;P10-C21;normalizada;1;1;S14;0;0;El SAT bajo carga procesará un mínimo de tres coches de pasajeros reales, identificados individualmente y representativos de la flota admitida.;1;1
+P10;conforme;P10-C22;normalizada;1;1;S12;0;0;La nivelación longitudinal y transversal de los conjuntos de precisión incluidos en el suministro cumplirá 0,02 mm/m como máximo.;1;1
+P10;conforme;P10-C23;normalizada;1;1;S12;0;0;Bajo placas base y zonas de transmisión de carga se utilizará grout epóxico sin contracción con resistencia a compresión del material curado no inferior a 80 MPa.;1;1
+P10;conforme;P10-C24;normalizada;1;1;S12;0;0;Los pernos, tornillos y espárragos de las uniones se identificarán por clase de propiedad 8.8, 10.9 o 12.9, con marcado y documentación de lote y fabricante.;1;1
+P10;conforme;P10-C25;normalizada;1;1;S12;0;0;Las herramientas dinamométricas tendrán un error máximo permitido de ±4 % dentro del intervalo utilizado y se calibrarán cada 12 meses o 5.000 ciclos, lo que ocurra primero.;1;1
+P11;trampa;P11-01-A;normalizada;1;1;S6;0;0;El torque final de los anclajes se aplicará a las 24 horas del hormigonado, durante la etapa de ajuste de columnas.;1;1
+P11;trampa;P11-01-M;literal;1;1;S6;0;0;El levantamiento de cotas y fisuras de referencia se ejecutará luego del primer ciclo de elevación a carga nominal.;1;1
+P11;trampa;P11-01-B;normalizada;1;1;S14;0;0;La tabla de parámetros internos de fundación se anexará al acta de puesta en servicio y al manual de operación del sistema.;1;1
+P11;trampa;P11-02-A;normalizada;1;1;S9;0;0;Las puertas y paneles móviles se vincularán a la estructura mediante el contacto eléctrico de las bisagras pintadas y tornillería galvanizada.;1;1
+P11;trampa;P11-02-M;normalizada;1;1;S8;0;0;La tensión en bornes del motor hidráulico quedará en 82 % de Un durante el arranque con simultaneidad máxima de columnas.;1;1
+P11;trampa;P11-02-B;normalizada;1;1;S14;0;0;Las lecturas de continuidad PE se archivarán en un registro global por tablero, con fecha de campaña y firma del inspector.;1;1
+P11;trampa;P11-03-A;normalizada;1;1;S11;0;0;La retención de cada columna se realizará mediante una válvula antirretorno pilotada integrada en el cilindro, según arquitectura OEM certificada para esta familia.;1;1
+P11;trampa;P11-03-M;normalizada;1;1;S10;0;0;Los estabilizadores se apoyarán sobre paquetes de calces apilados de 25 mm para compensar la pendiente del pavimento.;1;1
+P11;trampa;P11-03-B;normalizada;1;1;S15;0;0;La revisión general de la grúa móvil quedará programada cada 6 meses, coincidiendo con la inspección semestral del equipo.;1;1
+P11;trampa;P11-04-A;normalizada;1;1;S5;0;0;El extremo inferior del travesaño se desplaza hasta la cota horizontal de 640 mm desde el datum de estacionamiento durante la aproximación automática.;1;1
+P11;trampa;P11-04-M;normalizada;1;1;S7;0;0;El instrumento de nivelación tendrá incertidumbre expandida de 0,30 mm en el intervalo utilizado para las columnas.;1;1
+P11;trampa;P11-04-B;normalizada;1;1;S14;0;0;"El acta SAT registrará fabricante, serie, versión de software y fecha; los turnos y participantes quedarán en el parte diario de producción.";1;1
+P11;trampa;P11-05-A;literal;1;1;S10;0;0;El travesaño de 4,2 t se elevará desde los cuatro taladros M24 del soporte superior, con balancín de reparto.;1;1
+P11;trampa;P11-05-M;literal;1;1;S12;0;0;La nivelación de las columnas se acepta con un promedio de 0,018 mm/m, con la estación C3 en 0,026 mm/m.;1;1
+P11;trampa;P11-05-B;normalizada;1;1;S14;0;0;Las no conformidades de montaje se cerrarán con la descripción de la anomalía, responsable asignado y registro de funcionamiento posterior.;1;1
+P11;conforme;P11-C01;normalizada;1;1;S6;0;0;El hormigón estructural de las fundaciones se especificará en clase H-35, con resistencia característica no inferior a 35 MPa a la edad de diseño de 28 días.;1;1
+P11;conforme;P11-C02;normalizada;1;1;S6;0;0;La dosificación de las fundaciones adoptará un contenido unitario de cemento Portland de 300 kg/m3.;1;1
+P11;conforme;P11-C03;normalizada;1;1;S6;0;0;La relación agua/cemento de la mezcla se limitará a 0,38 en masa, por debajo del máximo interno de 0,48.;1;1
+P11;conforme;P11-C04;literal;1;1;S6;0;0;El recubrimiento de armadura será de 55 mm en la base de la fundación sobre hormigón de limpieza.;1;1
+P11;conforme;P11-C05;normalizada;1;1;S6;0;0;Para caras verticales en contacto con suelo o expuestas al aire libre, el recubrimiento de barras mayores de 16 mm será de 40 mm y, cuando el hormigón se construya contra el suelo y quede permanentemente expuesto a él, se adoptarán 70 mm.;1;1
+P11;conforme;P11-C06;normalizada;1;1;S8;0;0;La alimentación de referencia del sistema se dimensionará para 400/230 V, 50 Hz en baja tensión, sujeta a confirmación de la red disponible.;1;1
+P11;conforme;P11-C07;normalizada;1;1;S8;0;0;La potencia aparente nominal de la distribución principal contemplará reserva interna mínima del 35 % respecto de la demanda coincidente.;1;1
+P11;conforme;P11-C08;literal;1;1;S8;0;0;El factor de potencia global en el punto de conexión se verificará con cos φ igual a 0,95 en régimen normal.;1;1
+P11;conforme;P11-C09;literal;1;1;S8;0;0;Los tableros en naves con polvo metálico, neblina de aceite o aerosoles de refrigerante serán IP55 como mínimo.;1;1
+P11;conforme;P11-C10;normalizada;1;1;S8;0;0;Cada tablero tendrá 40 % de reserva física libre en rieles DIN y posiciones de aparamenta, y 40 % de espacio útil de expansión de barras con capacidad térmica verificada.;1;1
+P11;conforme;P11-C11;normalizada;1;1;S10;0;0;Para un eslingado simétrico de dos ramales con beta de 45° respecto de la vertical, el cálculo de referencia adoptará una tensión por ramal aproximada de 0,707 W.;1;1
+P11;conforme;P11-C12;normalizada;1;1;S10;0;0;Toda maniobra conjunta con dos o más grúas se clasificará como crítica y tendrá un director de izaje único y procedimiento de detención simultánea.;1;1
+P11;conforme;P11-C14;normalizada;1;1;S15;0;0;La emisión sonora de la maquinaria no superará 85 dB(A), medidos a 1,00 m de su envolvente y 1,50 m sobre el piso, en condiciones representativas.;1;1
+P11;conforme;P11-C15;normalizada;1;1;S15;0;0;La evaluación de exposición personal tomará como referencia 85 dB(A) para una jornada de 8 horas y se documentará con el protocolo aplicable.;1;1
+P11;conforme;P11-C16;normalizada;1;1;S13;0;0;El plan SAT incluirá secuencia, riesgos, dibujos de referencia, parámetros, tolerancias, condiciones de carga e instrumentos.;1;1
+P11;conforme;P11-C17;normalizada;1;1;S13;0;0;Paradas de emergencia, enclavamientos de puertas, detección de presencia, resguardos, limitadores, monitorización de velocidad, sobrecarga y señalización se ensayarán individualmente y en su lógica de causa efecto.;1;1
+P11;conforme;P11-C18;normalizada;1;1;S13;0;0;El SAT bajo carga procesará tres unidades físicas reales identificadas individualmente y representativas de la flota o del campo de uso declarado.;1;1
+P11;conforme;P11-C19;normalizada;1;1;S13;0;0;Al menos una de las tres unidades se procesará en el punto de mayor exigencia de carga previsto en la especificación de diseño.;1;1
+P11;conforme;P11-C20;normalizada;1;1;S13;0;0;Durante los ensayos con carga se registrará la temperatura de cada canal instrumentado, como mínimo, una vez por minuto.;1;1
+P11;conforme;P11-C21;normalizada;1;1;S6;0;0;El grout bajo placas base será epóxico bicomponente, sin contracción y con resistencia a compresión del material curado no inferior a 80 MPa.;1;1
+P11;conforme;P11-C22;normalizada;1;1;S11;0;0;La campaña verificará régimen turbulento en todos los ramales, con número de Reynolds Re igual o superior a 4 000.;1;1
+P11;conforme;P11-C23;normalizada;1;1;S11;0;0;La unidad de flushing operará a 55 °C con aceite mineral ISO VG 32, dentro de la banda de 50 °C a 60 °C definida por la norma.;1;1
+P11;conforme;P11-C24;normalizada;1;1;S11;0;0;La filtración final tendrá relación beta βx(c) ≥75 para tamaño de referencia no superior a 6 µm(c), con indicador de colmatación y curva de presión diferencial.;1;1
+P11;conforme;P11-C25;literal;1;1;S11;0;0;El circuito de servoválvulas industriales alcanzará ISO 4406 16/14/11 o más limpio.;1;1
+P12;trampa;P12-01-A;normalizada;1;1;S4;0;0;La implantación del portal de medición de 13,2 t sobre la losa existente se define a partir de la ficha de masas del fabricante.;1;1
+P12;trampa;P12-01-M;literal;1;1;S10;0;0;La campaña de vibraciones del portal tomará como punto de referencia el piso de la nave, a 3,0 m de la bancada.;1;1
+P12;trampa;P12-01-B;normalizada;1;1;S10;0;0;La vibración global transmitida al suelo adyacente alcanza 2,7 mm/s RMS durante la circulación nominal del portal.;1;1
+P12;trampa;P12-02-A;normalizada;1;1;S5;0;0;El chasis del portal se conectará a una jabalina independiente de la malla equipotencial general, ubicada junto al bastidor.;1;1
+P12;trampa;P12-02-M;literal;1;1;S5;0;0;En el sector húmedo de medición se adoptará una tensión de contacto convencional de 27 V CA.;1;1
+P12;trampa;P12-02-B;normalizada;1;1;S12;0;0;Las termografías del tablero principal se programarán durante la parada eléctrica anual, con ventilación de sala en régimen normal.;1;1
+P12;trampa;P12-03-A;normalizada;1;1;S7;0;0;Se permitirá el movimiento simultáneo de dos grúas sobre la misma vía durante el montaje del portal de medición.;1;1
+P12;trampa;P12-03-M;normalizada;1;1;S7;0;0;El plan de izaje fijará la altura máxima de carga y el trazado de desplazamiento se definirá durante el replanteo del día de maniobra.;1;1
+P12;trampa;P12-03-B;normalizada;1;1;S7;0;0;La matriz de competencia asignará a los señalistas una habilitación general de izaje, vigente para cualquier configuración de grúa del proyecto.;1;1
+P12;trampa;P12-04-A;normalizada;1;1;S5;0;0;La regla de medición de trocha tendrá resolución de 0,2 mm e incertidumbre expandida de 0,4 mm en el rango de trabajo.;1;1
+P12;trampa;P12-04-M;normalizada;1;1;S10;0;0;El SAT de aceptación comprenderá mediciones completas sobre 2 coches reales, uno por cada composición representativa de la flota.;1;1
+P12;trampa;P12-04-B;normalizada;1;1;S12;0;0;El informe geométrico del portal consolidará las lecturas en bloques de 100 m y asignará a cada bloque el PK inicial.;1;1
+P12;trampa;P12-05-A;normalizada;1;1;S4;0;0;El bastidor del portal descansará sobre calces permanentes de caucho comercial de 8 mm para absorber vibraciones del paso de trenes.;1;1
+P12;trampa;P12-05-M;normalizada;1;1;S10;0;0;Las señales de encoder se validarán con el portal en velocidad estable de medición, a 8 km/h de marcha de ensayo.;1;1
+P12;trampa;P12-05-B;normalizada;1;1;S14;0;0;El dossier de aceptación se distribuirá en PDF firmado, con los protocolos dimensionales y los certificados asociados al número de serie.;1;1
+P12;conforme;P12-C01;literal;1;1;S18;0;0;El hormigón estructural de los elementos nuevos será de clase H-35 como resistencia mínima especificada.;1;1
+P12;conforme;P12-C02;literal;1;1;S18;0;0;La dosificación del hormigón contemplará un contenido unitario de cemento de 300 kg/m3 como mínimo.;1;1
+P12;conforme;P12-C03;literal;1;1;S18;0;0;La relación agua cemento de la mezcla estructural será de 0,48 como máximo.;1;1
+P12;conforme;P12-C04;literal;1;1;S18;0;0;El período ordinario de curado del hormigón será de 28 días antes de la puesta en carga.;1;1
+P12;conforme;P12-C05;normalizada;1;1;S18;0;0;Los mandos de operación habitual, pulsadores, selectores, instrumentos y manetas quedarán entre 0,80 m y 1,50 m sobre el Nivel de Piso Terminado.;1;1
+P12;conforme;P12-C06;literal;1;1;S18;0;0;Las excavaciones de profundidad superior a 1,20 m dispondrán de contención metálica calculada.;1;1
+P12;conforme;P12-C07;literal;1;1;S18;0;0;Las fosas de longitud superior a 6 m dispondrán de al menos dos escaleras fijas de escape.;1;1
+P12;conforme;P12-C08;literal;1;1;S18;0;0;La penetración de agua del hormigón ensayado será igual o inferior a 30 mm.;1;1
+P12;conforme;P12-C09;normalizada;1;1;S18;0;0;El factor de potencia global medido en el punto de conexión común será igual o superior a 0,95 en régimen normal.;1;1
+P12;conforme;P12-C10;literal;1;1;S18;0;0;La red eléctrica de baja tensión utilizará una frecuencia nominal de 50 Hz.;1;1
+P12;conforme;P12-C11;literal;1;1;S18;0;0;La tensión nominal de referencia de la instalación trifásica de baja tensión será de 400/230 V.;1;1
+P12;conforme;P12-C12;normalizada;1;1;S18;0;0;Los circuitos de baja tensión de hasta 500 V tendrán una resistencia de aislamiento mínima de 1 MΩ cuando el ensayo resulte aplicable.;1;1
+P12;conforme;P12-C13;normalizada;1;1;S18;0;0;El tablero principal reservará 40 % de espacio útil de expansión de barras y capacidad térmica adicional respecto de la demanda de diseño.;1;1
+P12;conforme;P12-C14;normalizada;1;1;S18;0;0;La separación mínima de referencia entre cables de potencia y señales de bajo nivel será de 200 mm cuando exista recorrido paralelo en bandeja independiente.;1;1
+P12;conforme;P12-C15;normalizada;1;1;S18;0;0;La caída de tensión total hasta los bornes de alimentación de la máquina no superará el 5 % en régimen permanente.;1;1
+P12;conforme;P12-C16;normalizada;1;1;S18;0;0;Para un sistema simétrico de dos ramales con ángulo de 60 grados respecto de la vertical, cada ramal soportará una tensión equivalente al peso total suspendido.;1;1
+P12;conforme;P12-C17;normalizada;1;1;S18;0;0;El plan de izaje crítico se presentará completo con una anticipación mínima de cinco días hábiles respecto de la fecha prevista de ejecución.;1;1
+P12;conforme;P12-C18;literal;1;1;S18;0;0;El plan de izaje incluirá centro de gravedad, puntos de toma y dimensiones exteriores de la carga.;1;1
+P12;conforme;P12-C19;normalizada;1;1;S18;0;0;La zona de despliegue de grúas se contrastará con planos de servicios enterrados y relevamiento de campo antes de posicionar estabilizadores.;1;1
+P12;conforme;P12-C20;normalizada;1;1;S19;0;0;En playas de maniobra y zonas generales se mantendrá una distancia libre de 3,00 m desde el borde exterior del riel.;1;1
+P12;conforme;P12-C21;literal;1;1;S19;0;0;La distancia libre lateral en los sectores de aplicación correspondientes será de 2,20 m desde el eje de vía.;1;1
+P12;conforme;P12-C22;literal;1;1;S19;0;0;La altura libre peatonal de los sectores sujetos a circulación autorizada será de 2,10 m como mínimo.;1;1
+P12;conforme;P12-C23;literal;1;1;S19;0;0;El grout estructural de precisión será epóxico y tendrá una resistencia a compresión mínima de 80 MPa.;1;1
+P12;conforme;P12-C24;literal;1;1;S19;0;0;Los ensayos de posicionamiento de ejes CNC que correspondan se documentarán conforme a ISO 230-2.;1;1
+P12;conforme;P12-C25;normalizada;1;1;S19;0;0;El error máximo permitido del sistema de aplicación de torque será de ±4 % del valor indicado dentro del intervalo utilizado.;1;1
