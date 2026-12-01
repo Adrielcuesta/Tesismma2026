@@ -1,0 +1,10 @@
+NORMA DE PRUEBA PARA TALLERES DE MANTENIMIENTO
+Texto inventado para los tests; no reproduce ninguna norma real.
+Art. 1.1. APOYOS DE IZAJE
+Cada vehículo intervenido se apoya sobre un mínimo de 2 unidades de apoyo de izaje. Cada apoyo de izaje cuenta con certificado de carga vigente.
+Art. 1.2. INFORMES DE ENSAYO
+El informe de ensayo se entrega firmado por el responsable técnico dentro de los cinco días hábiles posteriores a la intervención.
+Art. 1.3. PLAZOS DE ENTREGA
+El plazo de entrega de un vehículo reparado no supera los 45 días corridos desde su ingreso al taller.
+Art. 2.1. ILUMINACIÓN DE LA NAVE
+La nave del taller cuenta con iluminación general de al menos 300 lux en el plano de trabajo.

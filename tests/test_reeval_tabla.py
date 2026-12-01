@@ -1,4 +1,5 @@
 """Fase 3: comparabilidad de la recuperación, embudo de la reevaluación, antes/después, diferencia contra v1 y gráficos de criticidad y confusión (sin red ni modelos)."""
+import copy
 import json
 import os
 
@@ -450,3 +451,14 @@ def test_con_una_sola_configuracion_no_se_genera_el_grafico_c(monkeypatch, tmp_p
     assert "c" not in r["rutas"] and not (tmp_path / "grafico_c_recall_costo_tiempo.png").exists()
     err = capsys.readouterr().err
     assert err.count("grafico_c_recall_costo_tiempo.png") == 1 and "una sola configuración" in err
+
+
+def test_errores_por_criticidad_con_ids_sin_sufijo_de_sutileza_no_falla(monkeypatch, tmp_path):
+    """P5 numera las trampas P5-01-IF (sin -A/-M/-B): el panel de sutileza queda vacío y la leyenda sale del panel por clase."""
+    figuras = _figuras_guardadas(monkeypatch)
+    sin_sufijo = copy.deepcopy(A)
+    for t in sin_sufijo["trampas"]:
+        t["id"] = t["id"].rsplit("-", 1)[0] + "-IF"
+    assert tc.grafico_errores_por_criticidad({"elegida": {"P9": sin_sufijo}}, ["P9"], ["elegida"], str(tmp_path / "d.png"), "P9 solo")
+    assert (tmp_path / "d.png").stat().st_size > 1000
+    assert [t.get_text() for t in figuras[0].legends[0].get_texts()] == ["elegida"] and _etiquetas_repetidas(figuras) == []

@@ -1,10 +1,19 @@
 # app.py
+"""MVP web del analizador de riesgos.
+
+Modo normal:  python app.py            -> http://127.0.0.1:8080  (analiza una oferta con el perfil de recuperación elegido)
+Modo demo:    python app.py --demo     -> http://127.0.0.1:8080/demo  (muestra resultados ya guardados en datos/Resultados; no llama a ningún modelo,
+              no descarga el modelo de embeddings y deshabilita /analyze). También con la variable de entorno MVP_DEMO=1 (por ejemplo, con gunicorn)."""
 import os
+import re
 import sys
+import glob
+import json
 import logging
+import tempfile
 import traceback
 import datetime
-from flask import Flask, render_template_string, send_file, url_for, redirect, flash, request
+from flask import Flask, render_template_string, send_file, url_for, redirect, flash, request, abort
 from werkzeug.utils import secure_filename
 from pydantic import ValidationError
 
@@ -15,18 +24,21 @@ if PROJECT_ROOT not in sys.path:
 
 try:
     from scripts.main import run_analysis, AnalisisError
-    from scripts import config, recuperar
+    from scripts import config, recuperar, dashboard_generator
     from scripts.descargar_modelo import descargar_modelo
 except ImportError as e:
     logging.basicConfig(level=logging.ERROR)
     logging.error(f"Error crítico al importar módulos necesarios: {e}")
-    run_analysis, AnalisisError, config, descargar_modelo, recuperar = None, Exception, None, None, None
+    run_analysis, AnalisisError, config, descargar_modelo, recuperar, dashboard_generator = None, Exception, None, None, None, None
+
+# Modo demo: solo lectura de resultados guardados (sin modelos ni red)
+MODO_DEMO = "--demo" in sys.argv or os.environ.get("MVP_DEMO", "").strip().lower() in ("1", "true", "yes")
 
 # --- Creación y Configuración de la App Flask ---
 app = Flask(__name__)
 app.secret_key = os.environ.get('FLASK_SECRET_KEY', os.urandom(24))
 
-if descargar_modelo and config:
+if descargar_modelo and config and not MODO_DEMO:
     logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(name)s - %(message)s')
     logger_startup = logging.getLogger(__name__)
 
@@ -178,6 +190,7 @@ HOME_PAGE_HTML = """
             </div>
             <div class="button-container">
                 <button type="submit" id="analyzeButton" class="button">Iniciar Análisis</button>
+                <p><a href="{{ url_for('demo_route') }}">Ver resultados ya guardados (modo demo, sin llamar a ningún modelo)</a></p>
             </div>
         </form>
         <div id="loader" class="loader"></div>
@@ -214,6 +227,8 @@ HOME_PAGE_HTML = """
 @app.route('/')
 def home():
     app.logger.info("Acceso a la ruta de inicio ('/').")
+    if MODO_DEMO:
+        return redirect(url_for('demo_route'))
     if run_analysis is None or config is None:
         flash("Error crítico: La aplicación no está configurada correctamente. Revise los logs del servidor.", "error")
 
@@ -225,6 +240,9 @@ def home():
 def analyze_route():
     app.logger.info("Solicitud POST a /analyze recibida.")
 
+    if MODO_DEMO:
+        flash("Modo demo: el análisis está deshabilitado; se muestran resultados ya guardados.", "info")
+        return redirect(url_for('demo_route'))
     if run_analysis is None or config is None:
         flash("Error del servidor: La función de análisis o configuración no está cargada.", "error")
         return redirect(url_for('home'))
@@ -324,8 +342,164 @@ def analyze_route():
 
     return redirect(url_for('home'))
 
+
+# --- Modo demo: resultados ya guardados, sin llamar a ningún modelo ---
+
+def jsons_guardados(base: str = None) -> list:
+    """Rutas (relativas a datos/Resultados, con «/») de los JSON de análisis guardados: por oferta (P1, P2, … P12) y, dentro de cada oferta, primero los del
+    perfil de recuperación del MVP, entre ellos los del modelo del MVP, y después los más recientes."""
+    base = base or config.DIRECTORIO_RESULTADOS_BASE
+    perfil = f"-{config.PERFIL_APP_DEFECTO}"
+    modelo = config.MODELO_APP_DEFECTO.split("/")[-1].lower()       # «gpt-oss-120b»: la corrida de producción va primero (la fecha del archivo no sirve tras un clone)
+
+    def clave(ruta):
+        carpeta, nombre = os.path.basename(os.path.dirname(ruta)), os.path.basename(ruta)
+        m = re.match(r"P(\d+)", carpeta)
+        return (int(m.group(1)) if m else 10**6, carpeta, perfil not in nombre, modelo not in nombre.lower(), -os.path.getmtime(ruta))
+    rutas = sorted(glob.glob(os.path.join(base, "*", "analisis_riesgos_*.json")), key=clave)
+    return [os.path.relpath(r, base).replace(os.sep, "/") for r in rutas]
+
+
+def ruta_json_demo(relativa: str, base: str = None):
+    """Ruta absoluta de un JSON dentro de datos/Resultados, o None si no existe o queda fuera de esa carpeta."""
+    base = os.path.realpath(base or config.DIRECTORIO_RESULTADOS_BASE)
+    ruta = os.path.realpath(os.path.join(base, relativa or ""))
+    if not relativa or os.path.commonpath([base, ruta]) != base or not ruta.endswith(".json") or not os.path.isfile(ruta):
+        return None
+    return ruta
+
+
+def riesgos_priorizados(datos: dict) -> list:
+    """Riesgos agrupados del JSON, ordenados como el dashboard (nivel Alto, Medio, Bajo; después clase e impacto), con la cita de la oferta, los artículos,
+    la clase, el nivel, el responsable y lo que se pide al oferente. Solo lee lo que ya calculó el pipeline."""
+    solicitudes = {}
+    for s in datos.get("solicitudes") or []:
+        solicitudes.setdefault(s.get("riesgo"), []).append(s)
+    brechas = {b.get("id"): b for b in datos.get("registro_brechas") or []}
+    orden_nivel = {n: i for i, (n, _) in enumerate(dashboard_generator.SECCIONES_NIVEL)}
+    orden_clase = {c: i for i, c in enumerate(list((datos.get("resumen_ejecutivo") or {}).get("por_clase") or {}) or dashboard_generator.CLASES)}
+    filas = []
+    for r in datos.get("riesgos") or []:
+        sols = solicitudes.get(r.get("id"), [])
+        citas = [s.get("cita_oferta") for s in sols if s.get("cita_oferta")] or [brechas[i].get("cita") for i in r.get("brechas", []) if brechas.get(i, {}).get("cita")]
+        filas.append({"id": r.get("id"), "nivel": r.get("nivel"), "clase": r.get("clase"), "titulo": r.get("titulo"), "impacto": r.get("impacto"),
+                      "probabilidad": r.get("probabilidad"), "responsable": r.get("responsable"),
+                      "cita": " / ".join(dict.fromkeys(citas)),
+                      "articulos": "; ".join(f"{c.get('norma')} Art. {c.get('articulo')}" for c in r.get("citas") or []),
+                      "solicitud": "\n".join(dict.fromkeys(s.get("pedido") for s in sols if s.get("pedido"))),
+                      "tipo_solicitud": "; ".join(dict.fromkeys(s.get("tipo") for s in sols if s.get("tipo"))),
+                      "plazo": "; ".join(dict.fromkeys(s.get("plazo") for s in sols if s.get("plazo")))})
+    return sorted(filas, key=lambda f: (orden_nivel.get(f["nivel"], 99), orden_clase.get(f["clase"], 99), -(f["impacto"] or 0), -(f["probabilidad"] or 0)))
+
+
+DEMO_HTML = """
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modo demo - Análisis de Riesgos</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 20px; background-color: #f0f2f5; color: #333; }
+        .main-container { background-color: #fff; padding: 25px 35px; border-radius: 12px; box-shadow: 0 6px 20px rgba(0,0,0,0.1); max-width: 1400px; margin: 0 auto; }
+        h1 { font-size: 1.5em; margin: 0 0 6px 0; color: #1a2533; }
+        .nota { color: #555; font-size: 0.95em; }
+        form { margin: 15px 0; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+        select { padding: 8px; border: 1px solid #ccc; border-radius: 4px; max-width: 100%; }
+        .button { background-color: #007bff; color: #fff; padding: 9px 22px; border: none; border-radius: 5px; cursor: pointer; text-decoration: none; font-size: 1em; }
+        .resumen { display: flex; gap: 25px; flex-wrap: wrap; margin: 15px 0; padding: 12px 16px; background: #f8f9fa; border: 1px solid #e0e0e0; border-radius: 8px; }
+        table { border-collapse: collapse; width: 100%; font-size: 0.9em; }
+        th, td { border: 1px solid #dee2e6; padding: 6px 8px; vertical-align: top; text-align: left; }
+        th { background: #f1f3f5; position: sticky; top: 0; }
+        td.pre { white-space: pre-line; }
+        .Alto { color: #b02a37; font-weight: 600; } .Medio { color: #b8860b; font-weight: 600; } .Bajo { color: #2f7d32; font-weight: 600; }
+        .flash-messages { list-style-type: none; padding: 0; } .flash-messages li { padding: 10px 14px; border-radius: 5px; background: #d1ecf1; color: #0c5460; }
+    </style>
+</head>
+<body>
+<div class="main-container">
+    <h1>Modo demo: resultados ya guardados</h1>
+    <p class="nota">No se llama a ningún modelo: se lee un JSON de <code>datos/Resultados</code> generado por el pipeline. ★ = perfil de recuperación «{{ perfil }}» (el del MVP).</p>
+    {% with messages = get_flashed_messages(with_categories=true) %}{% if messages %}<ul class="flash-messages">{% for c, m in messages %}<li>{{ m }}</li>{% endfor %}</ul>{% endif %}{% endwith %}
+    {% if not jsons %}
+        <p>No hay JSON de análisis en <code>datos/Resultados/&lt;oferta&gt;/</code>.</p>
+    {% else %}
+    <form method="get" action="{{ url_for('demo_route') }}">
+        <label for="json">Resultado:</label>
+        <select id="json" name="json">
+            {% for grupo, rutas in grupos %}<optgroup label="{{ grupo }}">
+                {% for r in rutas %}<option value="{{ r }}" {% if r == elegido %}selected{% endif %}>{% if ('-' ~ perfil) in r %}★ {% endif %}{{ r.split('/')[-1] }}</option>{% endfor %}
+            </optgroup>{% endfor %}
+        </select>
+        <button class="button" type="submit">Mostrar</button>
+        {% if elegido %}<a class="button" href="{{ url_for('demo_dashboard_route', json=elegido) }}" target="_blank">Ver dashboard completo</a>{% endif %}
+    </form>
+    {% endif %}
+    {% if datos %}
+        <div class="resumen">
+            <div><b>Proyecto:</b> {{ datos.get('nombre_proyecto_analizado', 'N/D') }}</div>
+            <div><b>Modelo:</b> {{ (datos.get('configuracion_analisis') or {}).get('modelo_llm_usado', 'N/D') }}</div>
+            <div><b>Decisión de aceptabilidad:</b> {{ (datos.get('resumen_ejecutivo') or {}).get('decision', 'N/D') }}</div>
+            <div><b>Riesgos:</b> {{ riesgos|length }} · <b>Solicitudes:</b> {{ (datos.get('solicitudes') or [])|length }} · <b>Alertas:</b> {{ (datos.get('alertas') or [])|length }}</div>
+        </div>
+        {% if riesgos %}
+        <h2>Riesgos priorizados</h2>
+        <table>
+            <tr><th>#</th><th>Nivel</th><th>Clase</th><th>Riesgo</th><th>Cita de la oferta</th><th>Norma y artículo</th><th>Responsable</th><th>Solicitud al oferente</th><th>Plazo</th></tr>
+            {% for f in riesgos %}
+            <tr><td>{{ loop.index }}</td><td class="{{ f.nivel }}">{{ f.nivel }}</td><td>{{ f.clase }}</td><td>{{ f.titulo }}</td><td>{{ f.cita }}</td>
+                <td>{{ f.articulos }}</td><td>{{ f.responsable }}</td><td class="pre">{% if f.tipo_solicitud %}<i>{{ f.tipo_solicitud }}</i>
+{% endif %}{{ f.solicitud }}</td><td>{{ f.plazo }}</td></tr>
+            {% endfor %}
+        </table>
+        {% else %}
+        <p>Este resultado no tiene riesgos clasificados (modo lista o sin hallazgos); el dashboard completo muestra su contenido.</p>
+        {% endif %}
+    {% endif %}
+</div>
+</body>
+</html>
+"""
+
+
+@app.route('/demo')
+def demo_route():
+    """Lista priorizada de riesgos de un JSON guardado (sin modelos)."""
+    if config is None or dashboard_generator is None:
+        abort(500)
+    jsons = jsons_guardados()
+    grupos = {}
+    for r in jsons:
+        grupos.setdefault(r.split("/")[0], []).append(r)
+    elegido = request.args.get("json") or (jsons[0] if jsons else None)
+    datos, riesgos = None, []
+    if elegido:
+        ruta = ruta_json_demo(elegido)
+        if ruta is None:
+            abort(404)
+        with open(ruta, encoding="utf-8") as f:
+            datos = json.load(f)
+        riesgos = riesgos_priorizados(datos)
+    return render_template_string(DEMO_HTML, jsons=jsons, grupos=list(grupos.items()), elegido=elegido, datos=datos, riesgos=riesgos,
+                                  perfil=config.PERFIL_APP_DEFECTO)
+
+
+@app.route('/demo/dashboard')
+def demo_dashboard_route():
+    """Dashboard completo de un JSON guardado: se genera con el mismo dashboard_generator del pipeline en una carpeta temporal (no escribe en datos/)."""
+    ruta = ruta_json_demo(request.args.get("json"))
+    if ruta is None or dashboard_generator is None:
+        abort(404)
+    destino = os.path.join(tempfile.gettempdir(), "tesis_demo", os.path.splitext(os.path.basename(ruta))[0] + ".html")
+    dashboard_generator.generar_dashboard_html(ruta, destino, getattr(config, "INFO_TESIS", {}))
+    if not os.path.isfile(destino):
+        abort(500)
+    return send_file(destino)
+
+
 if __name__ == '__main__':
     app.logger.info("Iniciando servidor Flask de desarrollo...")
+    if MODO_DEMO:
+        app.logger.info("Modo demo: abrí /demo (no se llama a ningún modelo).")
     port = int(os.environ.get("PORT", 8080))
     host = os.environ.get("HOST", "127.0.0.1")
     debug = os.environ.get("FLASK_DEBUG", "0").strip().lower() in ("1", "true", "yes")

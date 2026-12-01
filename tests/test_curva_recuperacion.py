@@ -5,8 +5,8 @@ import numpy as np
 import pytest
 from langchain_core.documents import Document
 
-from scripts import curva_recuperacion as cv
-from scripts import diagnostico_recuperacion as dr
+from experimentos import curva_recuperacion as cv
+from experimentos import diagnostico_recuperacion as dr
 
 N = "N1"
 

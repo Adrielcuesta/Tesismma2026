@@ -6,7 +6,8 @@ import warnings
 import pytest
 
 RAIZ = os.path.join(os.path.dirname(__file__), os.pardir)
-ARCHIVOS = sorted(p for carpeta in ("scripts", "evaluacion") for p in glob.glob(os.path.join(RAIZ, carpeta, "**", "*.py"), recursive=True))
+ARCHIVOS = sorted([p for carpeta in ("scripts", "evaluacion", "experimentos") for p in glob.glob(os.path.join(RAIZ, carpeta, "**", "*.py"), recursive=True)]
+                  + [os.path.join(RAIZ, "app.py")])
 
 
 def test_hay_archivos_para_compilar():

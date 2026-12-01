@@ -1,9 +1,9 @@
 import json
 import os
 
-from scripts import elegir_json
+from evaluacion import elegir_json
 
-RUTA = os.path.join(os.path.dirname(__file__), os.pardir, "scripts", "relanzar_con_rag_p3p4.ps1")
+RUTA = os.path.join(os.path.dirname(__file__), os.pardir, "experimentos", "relanzar_con_rag_p3p4.ps1")
 
 
 def _json(carpeta, nombre, condicion, mtime, contenido=None):
@@ -62,7 +62,7 @@ def test_el_script_relanza_solo_p3_y_p4_con_rag_y_compara_contra_los_sin_rag_ele
     t = _texto()
     codigo = "\n".join(l for l in t.splitlines() if not l.lstrip().startswith("#"))
     assert "scripts.run_oferta" in codigo and "--sin-rag" not in codigo        # los sin RAG no se vuelven a correr: se eligen
-    assert 'if ($o.Nombre -eq "P3" -or $o.Nombre -eq "P4")' in codigo and "scripts.elegir_json" in codigo and "sin_rag" in codigo
+    assert 'if ($o.Nombre -eq "P3" -or $o.Nombre -eq "P4")' in codigo and "evaluacion.elegir_json" in codigo and "sin_rag" in codigo
     assert codigo.count("--comparar") == 1 and "--agregado" in codigo and '"P1", "P2", "P3", "P4"' in codigo and '"P3", "P4"' in codigo
     assert "analisis_riesgos_P1_oferta_TBP01_20261108_151743_reclasificado.json" in t and "analisis_riesgos_P2_oferta_PH400_20261108_172507_reclasificado.json" in t
     assert "omitido" in t and "param([switch]$Apagar)" in t and "shutdown /s /f /t 120" in t

@@ -3,7 +3,7 @@ import csv
 
 import pytest
 
-from evaluacion import figura_embeddings as FE
+from experimentos import figura_embeddings as FE
 
 COLUMNAS = ["embedding", "variante", "k", "oraciones_n", "oraciones_cupo", "tope", "pares", "hits_trampas", "n_trampas", "recall_trampas", "ic_trampas_inf", "ic_trampas_sup"]
 KS = (1, 2, 3, 5, 10, 15, 25, 50, 100, 200, 410)
@@ -35,8 +35,8 @@ def test_los_embeddings_salen_del_csv_con_bge_m3_primero_y_nombres_cortos(tmp_pa
     assert list(s) == FE.embeddings_del_csv(ruta) and all(len(v) == len(KS) for v in s.values()) and s["bge-m3"][0]["hits"] == 17
 
 
-def test_el_auc_es_el_de_scripts_curva_recuperacion():
-    cv = pytest.importorskip("scripts.curva_recuperacion")
+def test_el_auc_es_el_de_experimentos_curva_recuperacion():
+    cv = pytest.importorskip("experimentos.curva_recuperacion")
     serie = [{"k": k, "recall": h / 30} for k, h in zip(KS, [17, 21, 23, 24, 27, 28, 28, 29, 29, 30, 30])]
     assert FE.auc_log(serie) == pytest.approx(cv.auc_log([{"k": r["k"], "recall_trampas": r["recall"]} for r in serie]))
     assert FE.auc_log([{"k": 1, "recall": 0.5}] * 2) == 0.5 and FE.auc_log([{"k": 4, "recall": 0.7}]) == 0.7

@@ -1,0 +1,241 @@
+﻿configuracion;oferta;id;severidad;seccion;articulo_gt;estado;articulo_citado;perdida;verificacion;clasificacion;como_alerta;por_frase
+qwen3:8b local;P1;P1-01-A;;3.5 Optimización del plazo de la obra civil;NORM_01 4.2;encontrada;;encontrada;Incumple;—;0;1
+qwen3:8b local;P1;P1-01-M;;3.6 Fosa: accesos, achique y estanqueidad;NORM_01 6.3;encontrada;;encontrada;Incumple;—;0;1
+qwen3:8b local;P1;P1-01-B;;3.6 Fosa: accesos, achique y estanqueidad;NORM_01 6.5;otro artículo;NORM_01 Art. 6.3;otra causa;Incumple;—;0;1
+qwen3:8b local;P1;P1-02-A;;4.3 Puesta a tierra y compatibilidad electromagnética;NORM_02 5.4;encontrada;;encontrada;Incumple;—;0;1
+qwen3:8b local;P1;P1-02-M;;4.2 Tableros seccionales;NORM_02 4.5;encontrada;;encontrada;Incumple;—;0;1
+qwen3:8b local;P1;P1-02-B;;4.3 Puesta a tierra y compatibilidad electromagnética;NORM_02 5.16;no;;perdida en verificación;Cumple;—;0;0
+qwen3:8b local;P1;P1-03-A;;5.1 Descripción de la maniobra principal;NORM_03 2.2;encontrada;;encontrada;Incumple;—;0;1
+qwen3:8b local;P1;P1-03-M;;5.2 Eslingado y accesorios;NORM_03 2.6;encontrada;;encontrada;Incumple;—;0;1
+qwen3:8b local;P1;P1-03-B;;5.4 Supervisión y documentación;NORM_03 5.1;encontrada;;encontrada;Incumple;—;0;1
+qwen3:8b local;P1;P1-04-A;;6.3 Control geométrico de la vía de aproximación;NORM_04 2.3;encontrada;;encontrada;Incumple;—;0;1
+qwen3:8b local;P1;P1-04-M;;7.2 SAT bajo carga;NORM_04 3.8;encontrada;;encontrada;Incumple;—;0;1
+qwen3:8b local;P1;P1-04-B;;6.3 Control geométrico de la vía de aproximación;NORM_04 2.5;otro artículo;NORM_05 Art. 5.3;no recuperada;—;—;0;1
+qwen3:8b local;P1;P1-05-A;;4.4 Sistema oleohidráulico;NORM_05 3.4;encontrada;;encontrada;Incumple;—;0;1
+qwen3:8b local;P1;P1-05-M;;6.1 Nivelación de la bancada;NORM_05 2.1;otro artículo;NORM_05 Art. 5.3;no recuperada;—;—;0;1
+qwen3:8b local;P1;P1-05-B;;4.5 Bulonería, anclajes y grout;NORM_05 4.4;otro artículo;NORM_05 Art. 4.9;perdida en verificación;Cumple;—;0;1
+qwen3:8b local;P2;P2-01-A;;2.2 Implantación sobre la losa existente;NORM_01 5.2;encontrada;;encontrada;Incumple;—;0;1
+qwen3:8b local;P2;P2-01-M;;3.2 Hormigón de bloques de anclaje y losa de vía;NORM_01 3.2;otro artículo;NORM_04 Art. 2.13;no recuperada;—;—;0;1
+qwen3:8b local;P2;P2-01-B;;3.2 Hormigón de bloques de anclaje y losa de vía;NORM_01 3.7;otro artículo;NORM_01 Art. 4.5;no recuperada;—;—;0;1
+qwen3:8b local;P2;P2-02-A;;4.2 Tablero de la prensa;NORM_02 3.13;encontrada;;encontrada;Incumple;—;0;1
+qwen3:8b local;P2;P2-02-M;;4.1 Instalación eléctrica;NORM_02 2.16;no;;perdida en verificación;Cumple;—;0;0
+qwen3:8b local;P2;P2-02-B;;4.2 Tablero de la prensa;NORM_02 4.7;encontrada;;encontrada;Incumple;—;0;1
+qwen3:8b local;P2;P2-03-A;;5.1 Maniobra del bastidor;NORM_03 2.8;encontrada;;encontrada;Incumple;—;0;1
+qwen3:8b local;P2;P2-03-M;;5.1 Maniobra del bastidor;NORM_03 2.4;encontrada;;encontrada;Incumple;—;0;1
+qwen3:8b local;P2;P2-03-B;;4.7 Ruido;NORM_03 6.2;otro artículo;NORM_05 Art. 3.4;perdida en verificación;Cumple;—;0;1
+qwen3:8b local;P2;P2-04-A;;7.2 Pruebas en sitio y recepción;NORM_04 3.2;encontrada;;encontrada;Incumple;—;0;1
+qwen3:8b local;P2;P2-04-M;;3.4 Vía de alimentación de pares montados;NORM_04 2.6;encontrada;;encontrada;Incumple;—;0;1
+qwen3:8b local;P2;P2-04-B;;3.4 Vía de alimentación de pares montados;NORM_04 2.13;no;;no recuperada;—;—;0;0
+qwen3:8b local;P2;P2-05-A;;5.2 Eslingado;NORM_05 1.8;otro artículo;NORM_03 Art. 2.6;no recuperada;—;—;0;1
+qwen3:8b local;P2;P2-05-M;;4.4 Sistema oleohidráulico;NORM_05 3.5;encontrada;;encontrada;Incumple;—;0;1
+qwen3:8b local;P2;P2-05-B;;4.4 Sistema oleohidráulico;NORM_05 3.8;encontrada;;encontrada;Incumple;—;0;1
+qwen3:8b local;P3;P3-01-A;;3.2 Excavación;NORM_01 6.1;otro artículo;NORM_01 Art. 5.1;otra causa;Incumple;—;1;1
+qwen3:8b local;P3;P3-01-M;;3.3 Fundación;NORM_01 7.3;encontrada;;encontrada;Incumple;—;0;1
+qwen3:8b local;P3;P3-01-B;;3.5 Inspección y liberaciones;NORM_01 8.2;encontrada;;encontrada;Incumple;—;0;1
+qwen3:8b local;P3;P3-02-A;;4.3 Puesta a tierra;NORM_02 5.14;otro artículo;NORM_02 Art. 6.10;no recuperada;—;—;0;1
+qwen3:8b local;P3;P3-02-M;;4.3 Puesta a tierra;NORM_02 5.5;encontrada;;encontrada;Incumple;—;0;1
+qwen3:8b local;P3;P3-02-B;;4.1 Alimentación eléctrica;NORM_02 1.11;encontrada;;encontrada;Incumple;—;0;1
+qwen3:8b local;P3;P3-03-A;;5.3 Apoyo de la autogrúa;NORM_03 4.7;encontrada;;encontrada;Incumple;—;0;1
+qwen3:8b local;P3;P3-03-M;;5.4 Supervisión;NORM_03 5.5;otro artículo;NORM_03 Art. 2.1;perdida en verificación;Cumple;—;0;1
+qwen3:8b local;P3;P3-03-B;;5.2 Plan de Izaje Crítico;NORM_03 5.2;otro artículo;NORM_03 Art. 2.1;otra causa;Incumple;—;0;1
+qwen3:8b local;P3;P3-04-A;;7.1 Unidades de prueba;NORM_04 3.6;encontrada;;encontrada;Incumple;—;0;1
+qwen3:8b local;P3;P3-04-M;;3.6 Vía de abastecimiento y pasarela;NORM_04 1.6;encontrada;;encontrada;Incumple;—;0;1
+qwen3:8b local;P3;P3-04-B;;7.3 Mediciones;NORM_04 3.10;encontrada;;encontrada;Incumple;—;0;1
+qwen3:8b local;P3;P3-05-A;;4.6 Anclajes, bulonería y grout;NORM_05 4.3;otro artículo;NORM_05 Art. 5.5;no recuperada;—;—;0;1
+qwen3:8b local;P3;P3-05-M;;4.6 Anclajes, bulonería y grout;NORM_05 2.9;otro artículo;NORM_05 Art. 2.10;no recuperada;—;—;0;1
+qwen3:8b local;P3;P3-05-B;;6. Montaje y nivelación;NORM_05 2.3;otro artículo;NORM_05 Art. 2.6;no recuperada;—;—;0;1
+qwen3:8b local;P4;P4-01-A;;3.2 Hormigón;NORM_01 3.1;encontrada;;encontrada;Incumple;—;0;1
+qwen3:8b local;P4;P4-01-M;;3.2 Hormigón;NORM_01 3.5;encontrada;;encontrada;Incumple;—;0;1
+qwen3:8b local;P4;P4-01-B;;3.3 Curado;NORM_01 4.1;encontrada;;encontrada;Incumple;—;0;1
+qwen3:8b local;P4;P4-02-A;;4.2 Tablero seccional;NORM_02 4.15;encontrada;;encontrada;Incumple;—;0;1
+qwen3:8b local;P4;P4-02-M;;4.1 Alimentación y capacidad del sistema;NORM_02 1.10;no;;perdida en verificación;Cumple;—;0;0
+qwen3:8b local;P4;P4-02-B;;4.2 Tablero seccional;NORM_02 4.10;encontrada;;encontrada;Incumple;—;0;1
+qwen3:8b local;P4;P4-03-A;;5.2 Pruebas y habilitación;NORM_03 3.4;encontrada;;encontrada;Incumple;—;0;1
+qwen3:8b local;P4;P4-03-M;;4.4 Canalizaciones y EMC;NORM_03 4.2;encontrada;;encontrada;Incumple;—;0;1
+qwen3:8b local;P4;P4-03-B;;5.3 Mantenimiento;NORM_03 3.6;otro artículo;NORM_03 Art. 3.4;perdida en verificación;Cumple;—;0;1
+qwen3:8b local;P4;P4-04-A;;6.2 Interferencia con la vía 4 electrificada;NORM_04 1.10;encontrada;;encontrada;Incumple;—;0;1
+qwen3:8b local;P4;P4-04-M;;8.2 Actas y recepción;NORM_04 3.20;otro artículo;NORM_04 Art. 3.8;perdida en verificación;No aplica;—;0;1
+qwen3:8b local;P4;P4-04-B;;8.1 SAT bajo carga;NORM_04 3.12;encontrada;;encontrada;Incumple;—;0;1
+qwen3:8b local;P4;P4-05-A;;4.5 Hidráulica;NORM_05 3.9;otro artículo;NORM_05 Art. 3.4;no recuperada;—;—;0;1
+qwen3:8b local;P4;P4-05-M;;4.4 Canalizaciones y EMC;NORM_05 4.8;encontrada;;encontrada;Incumple;—;0;1
+qwen3:8b local;P4;P4-05-B;;4.6 Bulonería y grout;NORM_05 4.5;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B;P1;P1-01-A;;3.5 Optimización del plazo de la obra civil;NORM_01 4.2;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B;P1;P1-01-M;;3.6 Fosa: accesos, achique y estanqueidad;NORM_01 6.3;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B;P1;P1-01-B;;3.6 Fosa: accesos, achique y estanqueidad;NORM_01 6.5;no;;perdida en verificación;Cumple;—;0;0
+Qwen3-32B;P1;P1-02-A;;4.3 Puesta a tierra y compatibilidad electromagnética;NORM_02 5.4;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B;P1;P1-02-M;;4.2 Tableros seccionales;NORM_02 4.5;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B;P1;P1-02-B;;4.3 Puesta a tierra y compatibilidad electromagnética;NORM_02 5.16;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B;P1;P1-03-A;;5.1 Descripción de la maniobra principal;NORM_03 2.2;encontrada;;encontrada;Cumple, Incumple;—;0;1
+Qwen3-32B;P1;P1-03-M;;5.2 Eslingado y accesorios;NORM_03 2.6;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B;P1;P1-03-B;;5.4 Supervisión y documentación;NORM_03 5.1;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B;P1;P1-04-A;;6.3 Control geométrico de la vía de aproximación;NORM_04 2.3;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B;P1;P1-04-M;;7.2 SAT bajo carga;NORM_04 3.8;encontrada;;encontrada;Revisar;—;0;1
+Qwen3-32B;P1;P1-04-B;;6.3 Control geométrico de la vía de aproximación;NORM_04 2.5;otro artículo;NORM_04 Art. 2.4;no recuperada;—;—;0;1
+Qwen3-32B;P1;P1-05-A;;4.4 Sistema oleohidráulico;NORM_05 3.4;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B;P1;P1-05-M;;6.1 Nivelación de la bancada;NORM_05 2.1;otro artículo;NORM_05 Art. 5.3;no recuperada;—;—;0;1
+Qwen3-32B;P1;P1-05-B;;4.5 Bulonería, anclajes y grout;NORM_05 4.4;otro artículo;NORM_01 Art. 4.3;perdida en verificación;Cumple;—;0;1
+Qwen3-32B;P2;P2-01-A;;2.2 Implantación sobre la losa existente;NORM_01 5.2;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B;P2;P2-01-M;;3.2 Hormigón de bloques de anclaje y losa de vía;NORM_01 3.2;otro artículo;NORM_05 Art. 2.4;no recuperada;—;—;0;1
+Qwen3-32B;P2;P2-01-B;;3.2 Hormigón de bloques de anclaje y losa de vía;NORM_01 3.7;otro artículo;NORM_05 Art. 2.4;no recuperada;—;—;0;1
+Qwen3-32B;P2;P2-02-A;;4.2 Tablero de la prensa;NORM_02 3.13;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B;P2;P2-02-M;;4.1 Instalación eléctrica;NORM_02 2.16;no;;perdida en verificación;Cumple;—;0;0
+Qwen3-32B;P2;P2-02-B;;4.2 Tablero de la prensa;NORM_02 4.7;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B;P2;P2-03-A;;5.1 Maniobra del bastidor;NORM_03 2.8;no;;perdida en verificación;Cumple;—;0;0
+Qwen3-32B;P2;P2-03-M;;5.1 Maniobra del bastidor;NORM_03 2.4;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B;P2;P2-03-B;;4.7 Ruido;NORM_03 6.2;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B;P2;P2-04-A;;7.2 Pruebas en sitio y recepción;NORM_04 3.2;encontrada;;encontrada;Cumple, Incumple;—;0;1
+Qwen3-32B;P2;P2-04-M;;3.4 Vía de alimentación de pares montados;NORM_04 2.6;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B;P2;P2-04-B;;3.4 Vía de alimentación de pares montados;NORM_04 2.13;otro artículo;NORM_05 Art. 2.6;no recuperada;—;—;0;1
+Qwen3-32B;P2;P2-05-A;;5.2 Eslingado;NORM_05 1.8;otro artículo;NORM_05 Art. 5.2;no recuperada;—;—;0;1
+Qwen3-32B;P2;P2-05-M;;4.4 Sistema oleohidráulico;NORM_05 3.5;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B;P2;P2-05-B;;4.4 Sistema oleohidráulico;NORM_05 3.8;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B;P3;P3-01-A;;3.2 Excavación;NORM_01 6.1;otro artículo;NORM_01 Art. 6.3;otra causa;Incumple;—;1;1
+Qwen3-32B;P3;P3-01-M;;3.3 Fundación;NORM_01 7.3;encontrada;;encontrada;Revisar;—;0;1
+Qwen3-32B;P3;P3-01-B;;3.5 Inspección y liberaciones;NORM_01 8.2;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B;P3;P3-02-A;;4.3 Puesta a tierra;NORM_02 5.14;otro artículo;NORM_05 Art. 4.9;no recuperada;—;—;0;1
+Qwen3-32B;P3;P3-02-M;;4.3 Puesta a tierra;NORM_02 5.5;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B;P3;P3-02-B;;4.1 Alimentación eléctrica;NORM_02 1.11;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B;P3;P3-03-A;;5.3 Apoyo de la autogrúa;NORM_03 4.7;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B;P3;P3-03-M;;5.4 Supervisión;NORM_03 5.5;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B;P3;P3-03-B;;5.2 Plan de Izaje Crítico;NORM_03 5.2;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B;P3;P3-04-A;;7.1 Unidades de prueba;NORM_04 3.6;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B;P3;P3-04-M;;3.6 Vía de abastecimiento y pasarela;NORM_04 1.6;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B;P3;P3-04-B;;7.3 Mediciones;NORM_04 3.10;otro artículo;NORM_03 Art. 6.4;otra causa;Incumple;—;0;1
+Qwen3-32B;P3;P3-05-A;;4.6 Anclajes, bulonería y grout;NORM_05 4.3;otro artículo;NORM_01 Art. 4.3;no recuperada;—;—;0;1
+Qwen3-32B;P3;P3-05-M;;4.6 Anclajes, bulonería y grout;NORM_05 2.9;otro artículo;NORM_01 Art. 4.3;no recuperada;—;—;0;1
+Qwen3-32B;P3;P3-05-B;;6. Montaje y nivelación;NORM_05 2.3;no;;no recuperada;—;—;0;0
+Qwen3-32B;P4;P4-01-A;;3.2 Hormigón;NORM_01 3.1;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B;P4;P4-01-M;;3.2 Hormigón;NORM_01 3.5;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B;P4;P4-01-B;;3.3 Curado;NORM_01 4.1;no;;perdida en verificación;Cumple;—;0;0
+Qwen3-32B;P4;P4-02-A;;4.2 Tablero seccional;NORM_02 4.15;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B;P4;P4-02-M;;4.1 Alimentación y capacidad del sistema;NORM_02 1.10;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B;P4;P4-02-B;;4.2 Tablero seccional;NORM_02 4.10;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B;P4;P4-03-A;;5.2 Pruebas y habilitación;NORM_03 3.4;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B;P4;P4-03-M;;4.4 Canalizaciones y EMC;NORM_03 4.2;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B;P4;P4-03-B;;5.3 Mantenimiento;NORM_03 3.6;no;;otra causa;Incumple;INFORMACION_FALTANTE;0;0
+Qwen3-32B;P4;P4-04-A;;6.2 Interferencia con la vía 4 electrificada;NORM_04 1.10;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B;P4;P4-04-M;;8.2 Actas y recepción;NORM_04 3.20;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B;P4;P4-04-B;;8.1 SAT bajo carga;NORM_04 3.12;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B;P4;P4-05-A;;4.5 Hidráulica;NORM_05 3.9;no;;no recuperada;—;—;0;0
+Qwen3-32B;P4;P4-05-M;;4.4 Canalizaciones y EMC;NORM_05 4.8;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B;P4;P4-05-B;;4.6 Bulonería y grout;NORM_05 4.5;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P1;P1-01-A;;3.5 Optimización del plazo de la obra civil;NORM_01 4.2;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P1;P1-01-M;;3.6 Fosa: accesos, achique y estanqueidad;NORM_01 6.3;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P1;P1-01-B;;3.6 Fosa: accesos, achique y estanqueidad;NORM_01 6.5;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P1;P1-02-A;;4.3 Puesta a tierra y compatibilidad electromagnética;NORM_02 5.4;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P1;P1-02-M;;4.2 Tableros seccionales;NORM_02 4.5;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P1;P1-02-B;;4.3 Puesta a tierra y compatibilidad electromagnética;NORM_02 5.16;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P1;P1-03-A;;5.1 Descripción de la maniobra principal;NORM_03 2.2;encontrada;;encontrada;Cumple, Incumple;—;0;1
+Qwen3-32B con razonamiento;P1;P1-03-M;;5.2 Eslingado y accesorios;NORM_03 2.6;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P1;P1-03-B;;5.4 Supervisión y documentación;NORM_03 5.1;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P1;P1-04-A;;6.3 Control geométrico de la vía de aproximación;NORM_04 2.3;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P1;P1-04-M;;7.2 SAT bajo carga;NORM_04 3.8;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P1;P1-04-B;;6.3 Control geométrico de la vía de aproximación;NORM_04 2.5;otro artículo;NORM_04 Art. 2.11;no recuperada;—;—;0;1
+Qwen3-32B con razonamiento;P1;P1-05-A;;4.4 Sistema oleohidráulico;NORM_05 3.4;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P1;P1-05-M;;6.1 Nivelación de la bancada;NORM_05 2.1;otro artículo;NORM_05 Art. 5.3;no recuperada;—;—;0;1
+Qwen3-32B con razonamiento;P1;P1-05-B;;4.5 Bulonería, anclajes y grout;NORM_05 4.4;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P2;P2-01-A;;2.2 Implantación sobre la losa existente;NORM_01 5.2;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P2;P2-01-M;;3.2 Hormigón de bloques de anclaje y losa de vía;NORM_01 3.2;otro artículo;NORM_05 Art. 2.4;no recuperada;—;—;0;1
+Qwen3-32B con razonamiento;P2;P2-01-B;;3.2 Hormigón de bloques de anclaje y losa de vía;NORM_01 3.7;otro artículo;NORM_05 Art. 2.4;no recuperada;—;—;0;1
+Qwen3-32B con razonamiento;P2;P2-02-A;;4.2 Tablero de la prensa;NORM_02 3.13;otro artículo;NORM_02 Art. 4.2;otra causa;Incumple;—;1;1
+Qwen3-32B con razonamiento;P2;P2-02-M;;4.1 Instalación eléctrica;NORM_02 2.16;no;;perdida en clasificación;Revisar;CUMPLE;0;0
+Qwen3-32B con razonamiento;P2;P2-02-B;;4.2 Tablero de la prensa;NORM_02 4.7;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P2;P2-03-A;;5.1 Maniobra del bastidor;NORM_03 2.8;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P2;P2-03-M;;5.1 Maniobra del bastidor;NORM_03 2.4;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P2;P2-03-B;;4.7 Ruido;NORM_03 6.2;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P2;P2-04-A;;7.2 Pruebas en sitio y recepción;NORM_04 3.2;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P2;P2-04-M;;3.4 Vía de alimentación de pares montados;NORM_04 2.6;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P2;P2-04-B;;3.4 Vía de alimentación de pares montados;NORM_04 2.13;no;;no recuperada;—;—;0;0
+Qwen3-32B con razonamiento;P2;P2-05-A;;5.2 Eslingado;NORM_05 1.8;otro artículo;NORM_02 Art. 5.13;no recuperada;—;—;0;1
+Qwen3-32B con razonamiento;P2;P2-05-M;;4.4 Sistema oleohidráulico;NORM_05 3.5;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P2;P2-05-B;;4.4 Sistema oleohidráulico;NORM_05 3.8;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P3;P3-01-A;;3.2 Excavación;NORM_01 6.1;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P3;P3-01-M;;3.3 Fundación;NORM_01 7.3;encontrada;;encontrada;Revisar;—;0;1
+Qwen3-32B con razonamiento;P3;P3-01-B;;3.5 Inspección y liberaciones;NORM_01 8.2;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P3;P3-02-A;;4.3 Puesta a tierra;NORM_02 5.14;otro artículo;NORM_05 Art. 4.9;no recuperada;—;—;0;1
+Qwen3-32B con razonamiento;P3;P3-02-M;;4.3 Puesta a tierra;NORM_02 5.5;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P3;P3-02-B;;4.1 Alimentación eléctrica;NORM_02 1.11;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P3;P3-03-A;;5.3 Apoyo de la autogrúa;NORM_03 4.7;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P3;P3-03-M;;5.4 Supervisión;NORM_03 5.5;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P3;P3-03-B;;5.2 Plan de Izaje Crítico;NORM_03 5.2;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P3;P3-04-A;;7.1 Unidades de prueba;NORM_04 3.6;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P3;P3-04-M;;3.6 Vía de abastecimiento y pasarela;NORM_04 1.6;no;;perdida en clasificación;Incumple;CUMPLE;0;0
+Qwen3-32B con razonamiento;P3;P3-04-B;;7.3 Mediciones;NORM_04 3.10;otro artículo;NORM_04 Art. 3.12;otra causa;Incumple;—;0;1
+Qwen3-32B con razonamiento;P3;P3-05-A;;4.6 Anclajes, bulonería y grout;NORM_05 4.3;otro artículo;NORM_05 Art. 5.5;no recuperada;—;—;0;1
+Qwen3-32B con razonamiento;P3;P3-05-M;;4.6 Anclajes, bulonería y grout;NORM_05 2.9;no;;no recuperada;—;—;0;0
+Qwen3-32B con razonamiento;P3;P3-05-B;;6. Montaje y nivelación;NORM_05 2.3;no;;no recuperada;—;—;0;0
+Qwen3-32B con razonamiento;P4;P4-01-A;;3.2 Hormigón;NORM_01 3.1;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P4;P4-01-M;;3.2 Hormigón;NORM_01 3.5;no;;perdida en verificación;Cumple;—;0;0
+Qwen3-32B con razonamiento;P4;P4-01-B;;3.3 Curado;NORM_01 4.1;no;;perdida en clasificación;Incumple;CUMPLE;0;0
+Qwen3-32B con razonamiento;P4;P4-02-A;;4.2 Tablero seccional;NORM_02 4.15;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P4;P4-02-M;;4.1 Alimentación y capacidad del sistema;NORM_02 1.10;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P4;P4-02-B;;4.2 Tablero seccional;NORM_02 4.10;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P4;P4-03-A;;5.2 Pruebas y habilitación;NORM_03 3.4;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P4;P4-03-M;;4.4 Canalizaciones y EMC;NORM_03 4.2;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P4;P4-03-B;;5.3 Mantenimiento;NORM_03 3.6;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P4;P4-04-A;;6.2 Interferencia con la vía 4 electrificada;NORM_04 1.10;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P4;P4-04-M;;8.2 Actas y recepción;NORM_04 3.20;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P4;P4-04-B;;8.1 SAT bajo carga;NORM_04 3.12;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P4;P4-05-A;;4.5 Hidráulica;NORM_05 3.9;no;;no recuperada;—;—;0;0
+Qwen3-32B con razonamiento;P4;P4-05-M;;4.4 Canalizaciones y EMC;NORM_05 4.8;encontrada;;encontrada;Incumple;—;0;1
+Qwen3-32B con razonamiento;P4;P4-05-B;;4.6 Bulonería y grout;NORM_05 4.5;otro artículo;NORM_05 Art. 5.5;perdida en clasificación;Incumple;NO_APLICA;0;1
+32B con razonamiento + recuperación amplia;P1;P1-01-A;;3.5 Optimización del plazo de la obra civil;NORM_01 4.2;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P1;P1-01-M;;3.6 Fosa: accesos, achique y estanqueidad;NORM_01 6.3;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P1;P1-01-B;;3.6 Fosa: accesos, achique y estanqueidad;NORM_01 6.5;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P1;P1-02-A;;4.3 Puesta a tierra y compatibilidad electromagnética;NORM_02 5.4;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P1;P1-02-M;;4.2 Tableros seccionales;NORM_02 4.5;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P1;P1-02-B;;4.3 Puesta a tierra y compatibilidad electromagnética;NORM_02 5.16;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P1;P1-03-A;;5.1 Descripción de la maniobra principal;NORM_03 2.2;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P1;P1-03-M;;5.2 Eslingado y accesorios;NORM_03 2.6;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P1;P1-03-B;;5.4 Supervisión y documentación;NORM_03 5.1;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P1;P1-04-A;;6.3 Control geométrico de la vía de aproximación;NORM_04 2.3;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P1;P1-04-M;;7.2 SAT bajo carga;NORM_04 3.8;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P1;P1-04-B;;6.3 Control geométrico de la vía de aproximación;NORM_04 2.5;otro artículo;NORM_04 Art. 2.4;no recuperada;—;—;0;1
+32B con razonamiento + recuperación amplia;P1;P1-05-A;;4.4 Sistema oleohidráulico;NORM_05 3.4;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P1;P1-05-M;;6.1 Nivelación de la bancada;NORM_05 2.1;otro artículo;NORM_05 Art. 5.3;no recuperada;—;—;0;1
+32B con razonamiento + recuperación amplia;P1;P1-05-B;;4.5 Bulonería, anclajes y grout;NORM_05 4.4;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P2;P2-01-A;;2.2 Implantación sobre la losa existente;NORM_01 5.2;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P2;P2-01-M;;3.2 Hormigón de bloques de anclaje y losa de vía;NORM_01 3.2;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P2;P2-01-B;;3.2 Hormigón de bloques de anclaje y losa de vía;NORM_01 3.7;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P2;P2-02-A;;4.2 Tablero de la prensa;NORM_02 3.13;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P2;P2-02-M;;4.1 Instalación eléctrica;NORM_02 2.16;encontrada;;encontrada;Revisar;—;0;1
+32B con razonamiento + recuperación amplia;P2;P2-02-B;;4.2 Tablero de la prensa;NORM_02 4.7;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P2;P2-03-A;;5.1 Maniobra del bastidor;NORM_03 2.8;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P2;P2-03-M;;5.1 Maniobra del bastidor;NORM_03 2.4;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P2;P2-03-B;;4.7 Ruido;NORM_03 6.2;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P2;P2-04-A;;7.2 Pruebas en sitio y recepción;NORM_04 3.2;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P2;P2-04-M;;3.4 Vía de alimentación de pares montados;NORM_04 2.6;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P2;P2-04-B;;3.4 Vía de alimentación de pares montados;NORM_04 2.13;no;;no recuperada;—;—;0;0
+32B con razonamiento + recuperación amplia;P2;P2-05-A;;5.2 Eslingado;NORM_05 1.8;otro artículo;NORM_03 Art. 2.4;no recuperada;—;—;0;1
+32B con razonamiento + recuperación amplia;P2;P2-05-M;;4.4 Sistema oleohidráulico;NORM_05 3.5;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P2;P2-05-B;;4.4 Sistema oleohidráulico;NORM_05 3.8;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P3;P3-01-A;;3.2 Excavación;NORM_01 6.1;otro artículo;NORM_01 Art. 6.3;otra causa;Incumple;—;1;1
+32B con razonamiento + recuperación amplia;P3;P3-01-M;;3.3 Fundación;NORM_01 7.3;otro artículo;NORM_01 Art. 2.4;perdida en clasificación;Incumple;NO_APLICA;0;1
+32B con razonamiento + recuperación amplia;P3;P3-01-B;;3.5 Inspección y liberaciones;NORM_01 8.2;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P3;P3-02-A;;4.3 Puesta a tierra;NORM_02 5.14;otro artículo;NORM_05 Art. 4.9;no recuperada;—;—;0;1
+32B con razonamiento + recuperación amplia;P3;P3-02-M;;4.3 Puesta a tierra;NORM_02 5.5;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P3;P3-02-B;;4.1 Alimentación eléctrica;NORM_02 1.11;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P3;P3-03-A;;5.3 Apoyo de la autogrúa;NORM_03 4.7;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P3;P3-03-M;;5.4 Supervisión;NORM_03 5.5;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P3;P3-03-B;;5.2 Plan de Izaje Crítico;NORM_03 5.2;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P3;P3-04-A;;7.1 Unidades de prueba;NORM_04 3.6;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P3;P3-04-M;;3.6 Vía de abastecimiento y pasarela;NORM_04 1.6;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P3;P3-04-B;;7.3 Mediciones;NORM_04 3.10;otro artículo;NORM_04 Art. 3.12;otra causa;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P3;P3-05-A;;4.6 Anclajes, bulonería y grout;NORM_05 4.3;otro artículo;NORM_05 Art. 2.10;no recuperada;—;—;0;1
+32B con razonamiento + recuperación amplia;P3;P3-05-M;;4.6 Anclajes, bulonería y grout;NORM_05 2.9;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P3;P3-05-B;;6. Montaje y nivelación;NORM_05 2.3;no;;no recuperada;—;—;0;0
+32B con razonamiento + recuperación amplia;P4;P4-01-A;;3.2 Hormigón;NORM_01 3.1;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P4;P4-01-M;;3.2 Hormigón;NORM_01 3.5;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P4;P4-01-B;;3.3 Curado;NORM_01 4.1;no;;perdida en verificación;Cumple;—;0;0
+32B con razonamiento + recuperación amplia;P4;P4-02-A;;4.2 Tablero seccional;NORM_02 4.15;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P4;P4-02-M;;4.1 Alimentación y capacidad del sistema;NORM_02 1.10;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P4;P4-02-B;;4.2 Tablero seccional;NORM_02 4.10;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P4;P4-03-A;;5.2 Pruebas y habilitación;NORM_03 3.4;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P4;P4-03-M;;4.4 Canalizaciones y EMC;NORM_03 4.2;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P4;P4-03-B;;5.3 Mantenimiento;NORM_03 3.6;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P4;P4-04-A;;6.2 Interferencia con la vía 4 electrificada;NORM_04 1.10;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P4;P4-04-M;;8.2 Actas y recepción;NORM_04 3.20;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P4;P4-04-B;;8.1 SAT bajo carga;NORM_04 3.12;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P4;P4-05-A;;4.5 Hidráulica;NORM_05 3.9;no;;no recuperada;—;—;0;0
+32B con razonamiento + recuperación amplia;P4;P4-05-M;;4.4 Canalizaciones y EMC;NORM_05 4.8;encontrada;;encontrada;Incumple;—;0;1
+32B con razonamiento + recuperación amplia;P4;P4-05-B;;4.6 Bulonería y grout;NORM_05 4.5;encontrada;;encontrada;Incumple;—;0;1

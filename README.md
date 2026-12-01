@@ -13,232 +13,172 @@
 
 Repositorio: [https://github.com/Adrielcuesta/tesismma2026](https://github.com/Adrielcuesta/tesismma2026)
 
-## Descripción del Proyecto
+## Qué problema resuelve
 
-Este proyecto implementa un sistema de **Generación Aumentada por Recuperación (RAG)** enfocado en el análisis de riesgos para proyectos de instalación de maquinaria industrial. El usuario carga un PDF con la descripción del proyecto o un pliego completo y el sistema identifica, evalúa y detalla riesgos potenciales a partir de una Base de Conocimiento documental, incluyendo responsables de mitigación, una acción concreta y un umbral de alerta medible para cada riesgo.
+Antes de adjudicar la compra e instalación de maquinaria para talleres ferroviarios, un experto revisa la oferta técnica de cada oferente contra la normativa interna (cinco reglamentos técnicos) y clasifica cada desvío según el método de evaluación de riesgos de la empresa. Este sistema hace una primera pasada: divide la oferta en secciones y oraciones, recupera los artículos de la normativa que aplican a cada sección, pide a un modelo de lenguaje que verifique cada par (sección, artículo) y que clasifique los incumplimientos con los criterios de la empresa, y calcula por código la clase, el nivel, el responsable y la solicitud al oferente. El resultado es un registro de riesgos priorizado, en el que cada riesgo trae la cita textual de la oferta y el artículo que la respalda, para que el experto lo verifique.
 
-La interacción principal se realiza a través de una **aplicación web desarrollada con Flask**. El sistema permite **seleccionar dinámicamente entre múltiples Modelos de Lenguaje Grandes (LLMs)**, tanto en la nube (Google Gemini, Groq/Llama, Mistral) como **modelos locales ejecutados enteramente en la máquina del usuario vía Ollama** (Qwen3 8B) — esto último permite correr el sistema y su evaluación completa sin ningún costo de API y sin que los datos salgan de la máquina local.
+## Arquitectura
 
-Para garantizar la precisión, el sistema incorpora un **módulo de re-ranking multilingüe** (`BAAI/bge-reranker-v2-m3`) que optimiza la relevancia del contexto recuperado, en conjunto con un modelo de **embeddings multilingüe** (`BAAI/bge-m3`), elegido específicamente porque toda la Base de Conocimiento y las consultas están en español. Antes de generar el análisis, un **evaluador de evidencia (CRAG-lite)** clasifica si el contexto recuperado es específico, genérico o irrelevante para el proyecto, evitando forzar un análisis sobre evidencia insuficiente. La salida del LLM es validada estrictamente mediante **esquemas Pydantic** (9 campos por riesgo).
+```mermaid
+flowchart LR
+    A[Oferta<br/>PDF o DOCX] --> B[Ingesta<br/>secciones y oraciones O1…]
+    K[(Normativa<br/>NORM_01–05)] --> I[Índice<br/>1 fragmento por artículo<br/>BGE-M3 + ChromaDB]
+    B --> R[Recuperación sin LLM<br/>densa por subsección<br/>+ oraciones con cifras]
+    I --> R
+    R --> V[LLM 1: verificador<br/>1 llamada por par sección-artículo<br/>Incumple / Revisar / Cumple / No aplica]
+    V -- Incumple / Revisar --> C[LLM 2: clasificador<br/>criterios de NORM_07]
+    L[(Lineamientos<br/>NORM_06 / NORM_07<br/>criterios_empresa.json)] --> C
+    C --> M[Motor de reglas NORM_07 / NORM_06<br/>clase, nivel, responsable,<br/>solicitud y plazo por código]
+    L --> M
+    M --> O[Informe<br/>JSON + dashboard HTML]
+```
 
-Al finalizar, el sistema genera:
-- Un **reporte JSON** estructurado con los hallazgos detallados.
-- Un **dashboard HTML dinámico e interactivo** con los riesgos (con su exposición = impacto × probabilidad y su respaldo en la Base de Conocimiento), la evidencia utilizada con la relevancia que le asignó el re-ranker, y un aviso visible cuando la evidencia recuperada es genérica o insuficiente.
+- **El LLM juzga, el código calcula.** El modelo decide el veredicto, extrae datos y redacta; la clase, la probabilidad, el nivel, la estrategia, el responsable, la categoría RBS, el umbral, la solicitud y el plazo los calcula `scripts/motor_riesgos.py` con los parámetros de `criterios_empresa.json`. Cambiar de empresa es cambiar la carpeta `Lineamientos/`, sin tocar código.
+- **Auditabilidad.** El modelo devuelve IDs de oraciones y de artículos, no copia texto; al informe solo llegan riesgos y alertas con cita de la oferta y artículo de la normativa.
+- **Separación de fuentes.** Solo la normativa se indexa. Los lineamientos nunca se indexan ni van completos en un prompt, y la carpeta `evaluacion/` (ground truth) nunca entra al índice ni a un prompt.
+- **Configuración de producción:** recuperación con el perfil `elegido` y `openai/gpt-oss-120b` (DeepInfra, esfuerzo de razonamiento bajo) para verificar y clasificar. El mismo pipeline corre 100 % local con `qwen3:8b` en Ollama.
 
-El proyecto incluye un **arnés de evaluación con Ragas** que permite medir de forma cuantitativa y reproducible la calidad del pipeline RAG, comparando el desempeño entre distintos LLMs (locales y en la nube), con y sin recuperación de contexto (ablation), bajo la misma configuración.
+El detalle de cada etapa (módulo, entrada, salida, formato y parámetros congelados) está en [docs/PIPELINE.md](docs/PIPELINE.md); los datos, en [docs/DATOS.md](docs/DATOS.md).
 
-## Características Principales
-
-- **Interfaz Web con Flask:** Gestión de documentos y configuración del análisis.
-- **Selección Dinámica de LLMs:** Gemini, Llama 3.3 (vía Groq), Mistral Large, y el modelo 100% local `qwen3:8b` vía Ollama.
-- **Pipeline RAG Avanzado (LangChain 1.x / `langchain-classic`):**
-  - **Embeddings multilingües:** `BAAI/bge-m3`, elegido por el idioma español de todo el corpus.
-  - **Re-ranking de Contexto:** Cross-Encoder multilingüe (`BAAI/bge-reranker-v2-m3`) sobre los `K` fragmentos recuperados antes de pasarlos al LLM.
-  - **Evaluador de Evidencia (CRAG-lite):** clasifica la evidencia recuperada como CORRECTO / AMBIGUO / INSUFICIENTE antes de generar el análisis (adaptado de Yan et al., 2024, *Corrective Retrieval Augmented Generation*, sin el componente de búsqueda web del paper original, para mantener el sistema 100% local y auditable). Corre siempre en un modelo local fijo, independiente del modelo elegido para el análisis, para no consumir cuota de ninguna API paga.
-- **Validación Estructurada de Salida:** Pydantic garantiza que cada riesgo tenga descripción, tipo, impacto, probabilidad, responsables, una acción de mitigación concreta y un umbral de alerta medible.
-- **Reportes Completos y Trazables:** JSON y dashboard HTML interactivo, con evidencia y aviso de calidad de evidencia cuando corresponde.
-- **Dos indicadores por riesgo, deliberadamente separados:** (1) **exposición** = impacto × probabilidad, escala 1-2-3 por eje (1 a 9; 1-2 baja, 3-4 media, 6-9 alta), una convención de matriz de riesgo cuyo impacto y probabilidad estima el LLM; (2) **respaldo en la Base de Conocimiento** = mejor score (0-100%) del re-ranker entre el texto del riesgo y los fragmentos recuperados, calculado localmente sin llamadas extra a ninguna API. El respaldo mide cuánto se apoya el riesgo en la bibliografía de referencia. Como el LLM genera los riesgos a partir de esos mismos fragmentos, un valor alto indica fidelidad al contexto recuperado, no una validación independiente; un valor bajo no implica que el riesgo sea falso (puede surgir de datos específicos del proyecto) ni uno alto que sea correcto. La decisión final sobre cada riesgo es siempre del usuario.
-- **Framework de Evaluación Integrado (Ragas):**
-  - Mide `faithfulness`, `answer_relevancy`, `context_precision` y `context_recall`.
-  - **Ablation automático RAG vs. sin RAG:** cada modelo se evalúa con y sin acceso a la Base de Conocimiento, en la misma ejecución.
-  - **Métricas propias adicionales**, deterministas y sin costo: tasa de cumplimiento de esquema, coherencia interna entre la descripción del riesgo y su acción/umbral, y distribución del evaluador de evidencia.
-  - **No requiere ninguna API de pago para evaluar**: tanto el juez de Ragas como el evaluador de evidencia corren en un modelo local vía Ollama.
-  - Guardado incremental (no se pierde una ejecución larga si un modelo puntual falla) y log completo de cada ejecución en un archivo `.txt`, además de la consola.
-- **Dockerizable:** Incluye `Dockerfile` para creación de imágenes y despliegue.
-
-## Arquitectura Tecnológica
-
-| Componente | Tecnología/Librería Utilizada | Propósito |
-| :--- | :--- | :--- |
-| **Aplicación Web** | `Flask` | Servidor web, gestión de rutas e interfaz de usuario. |
-| **Orquestación de IA** | `LangChain 1.x` + `langchain-classic` | Encadenamiento de componentes RAG, prompts y LLMs. |
-| **Modelos de Lenguaje (nube)** | `Google Generative AI`, `Groq API`, `Mistral API` | Gemini, Llama 3.3 (Groq), Mistral Large. |
-| **Modelos de Lenguaje (local)** | `Ollama` (`langchain-ollama`) | Qwen3 8B (`num_ctx=16384`, thinking desactivado) — sin costo ni límite de cuota. |
-| **Base de Datos Vectorial** | `ChromaDB` | Almacenamiento y búsqueda de similitud de embeddings. |
-| **Embeddings** | `sentence-transformers` (`BAAI/bge-m3`) | Representaciones vectoriales multilingües del texto. |
-| **Re-ranking** | `langchain-classic` + `HuggingFaceCrossEncoder` (`BAAI/bge-reranker-v2-m3`) | Reclasificación multilingüe de fragmentos recuperados. |
-| **Evaluación de Evidencia** | Cadena propia (CRAG-lite) sobre modelo local fijo | Clasifica la suficiencia del contexto antes de generar el análisis. |
-| **Validación de Datos** | `Pydantic` | Definición y validación de esquemas para la salida del LLM. |
-| **Evaluación RAG** | `Ragas` (juez local, sin OpenAI) | Medición cuantitativa del rendimiento del pipeline, con ablation RAG/sin RAG. |
-| **Procesamiento de PDF** | `PyMuPDF` (`fitz`) | Lectura y extracción de texto de documentos PDF. |
-
-## Requisitos Previos
-
-- **Python:** Versión 3.10, 3.11 o 3.12.
-- **Git:** Para clonar el repositorio.
-- **[Ollama](https://ollama.com/download):** Requerido para los modelos locales, para el juez de Ragas y para el evaluador de evidencia (todos corren en local por diseño, incluso si se elige un modelo en la nube para el análisis). Tras instalarlo, bajar al menos:
-  ```bash
-  ollama pull qwen3:8b
-  ```
-  Arrancar el servidor con `OLLAMA_KV_CACHE_TYPE=q8_0` y `OLLAMA_FLASH_ATTENTION=1`. Ollama debe estar corriendo en segundo plano (`http://localhost:11434`, configurable con `OLLAMA_BASE_URL`) antes de usar la app o el script de evaluación.
-- **Docker:** Opcional, si se desea ejecutar la versión dockerizada.
-- **API Keys (opcionales):** Solo necesarias si se quiere usar algún modelo en la nube (Gemini, Groq, Mistral). Los modelos locales vía Ollama no requieren ninguna clave real. La lista de modelos disponibles está en `scripts/config.py` y todos aparecen en el desplegable de la aplicación; un modelo cuya clave no esté en el `.env` no funciona (el resto sí), y el script de evaluación lo saltea.
-- **Microsoft C++ Build Tools (Windows):** Recomendado para dependencias que requieren compilación (`numpy`, `onnxruntime`). Ver [Visual Studio Downloads](https://visualstudio.microsoft.com/es/downloads/) ("Herramientas de compilación para Visual Studio", carga de trabajo "Desarrollo para el escritorio con C++").
-
-## ⚠️ Nota sobre la Base de Conocimiento
-
-La carpeta `datos/BaseConocimiento/` incluye únicamente documentos de libre distribución.
-
-## Estructura del Proyecto
+## Estructura del repositorio
 
 ```plaintext
 tesismma2026/
-├── app.py                      # Aplicación principal Flask
-├── Dockerfile                  # Instrucciones para construir la imagen Docker
-├── datos/
-│   ├── BaseConocimiento/       # PDFs para la base de conocimiento
-│   ├── ProyectoAnalizar/       # PDF del proyecto a analizar
-│   ├── ChromaDB_V1/            # (Generado) Base de datos vectorial
-│   ├── Resultados/
-│   │   └── evaluaciones_rag/   # (Generado) CSVs, respaldos JSON y logs de cada ejecución de evaluación
-│   └── eval_dataset.jsonl      # Dataset para la evaluación con Ragas (descripciones de proyecto + riesgos esperados)
-├── scripts/
-│   ├── __init__.py
-│   ├── config.py               # Configuración central (rutas, API keys, modelos, embeddings, reranker)
-│   ├── schemas.py              # Esquemas Pydantic (incluye RiskItem de 9 campos y clasificación de evidencia)
-│   ├── document_utils.py       # Utilidades para procesar PDFs
-│   ├── vector_db_manager.py    # Gestión de ChromaDB y embeddings
-│   ├── rag_components.py       # Cadena RAG, cadena sin RAG (ablation) y evaluador de evidencia (CRAG-lite)
-│   ├── report_utils.py         # Formateo del reporte final
-│   ├── dashboard_generator.py  # Generación del dashboard HTML (incluye aviso de calidad de evidencia)
-│   ├── main.py                 # Orquestador del flujo de análisis
-│   ├── descargar_modelo.py     # Utilitario para pre-descargar el modelo de embeddings
-│   └── evaluate_rag.py         # Script de evaluación con Ragas (ablation, métricas propias, guardado incremental)
-├── static/
-│   └── images/                 # Logos e imágenes para la UI
-├── .env.example                # Plantilla para las variables de entorno
-├── requirements.txt            # Dependencias de Python (versiones fijadas)
-└── README.md                   # Este archivo
+├── README.md
+├── app.py                  # MVP web (Flask); --demo muestra resultados guardados sin llamar a modelos
+├── requirements.txt, requirements-experimentos.txt, Dockerfile, .dockerignore, .env.example, .gitignore
+├── scripts/                # EL PIPELINE
+│   ├── config.py           # parámetros, rutas, perfiles de recuperación y modelos
+│   ├── document_utils.py   # ingesta: texto, secciones, oraciones, chunker por artículo
+│   ├── vector_db_manager.py, embeddings.py      # índice ChromaDB y embeddings
+│   ├── recuperar.py, rag_components.py, huella_recuperacion.py   # recuperación, prompts y cadenas
+│   ├── main.py             # orquestador (verificación por sección, guardado)
+│   ├── nube.py             # verificación y clasificación con un modelo en la nube
+│   ├── run_oferta.py       # corrida local desde consola
+│   ├── schemas.py, lineamientos.py, clasificacion.py, motor_riesgos.py, comentario.py
+│   ├── report_utils.py, dashboard_generator.py, costo.py, descargar_modelo.py
+│   └── correr_final_*.ps1, correr_reeval_*.ps1  # corridas de v1 y de la recuperación elegida
+├── evaluacion/             # EVALUACIÓN
+│   ├── evaluar.py, externas.py, p5.py           # evaluación determinista contra el ground truth
+│   ├── tabla_comparativa.py, generalizacion.py, elegir_json.py
+│   ├── preparar_extras.py, aplicar_etiquetas.py, estabilidad.py
+│   ├── diagnostico_sin_clasificacion.py, verificar_gt_literal.py, diff_trampas.py, oferta_texto.py
+│   ├── verificar_reproduccion.py, cerrar_evaluacion.ps1, build_gt_v3.py
+│   ├── config_*.json       # qué JSON de resultados entra en cada tabla
+│   ├── ground_truth_v3.csv, espejos_conformes.csv, *_P5.*, P6–P12_{trampas,conformes}_v2.csv
+│   ├── diagnosticos/       # etiquetas de los extras y diagnósticos vigentes
+│   └── resultados_finales/, resultados_reeval/, resultados_p5/, resultados_p6p12/   # tablas y gráficos
+├── experimentos/           # lo que se usó para decidir y no es pipeline (ver su README)
+├── tests/                  # pytest (incluye test_punta_a_punta.py, sin modelos)
+├── docs/                   # PIPELINE.md, DATOS.md, INVENTARIO.md, VERIFICACION.md, prompts/
+├── static/images/          # imágenes del MVP y del dashboard
+└── datos/                  # normativa, lineamientos, ofertas P1–P12 y solo las corridas oficiales (ver docs/DATOS.md)
 ```
 
-## Configuración y Ejecución Local
+## Instalación
 
-1. **Clonar el Repositorio:**
-   ```bash
-   git clone https://github.com/Adrielcuesta/tesismma2026.git
-   cd tesismma2026
-   ```
+Requisitos: Python 3.12 (el que usan el entorno de desarrollo y el `Dockerfile`) y Git. En Windows, si `pip` falla al compilar, instalar las Microsoft C++ Build Tools.
 
-2. **Instalar y arrancar Ollama** (ver Requisitos Previos), y bajar los modelos locales que se quieran usar.
-
-3. **Crear y Activar Entorno Virtual:**
-   ```bash
-   py -3.12 -m venv venv
-   # Windows PowerShell:
-   .\venv\Scripts\Activate.ps1
-   # Windows CMD:
-   # venv\Scripts\activate
-   # Linux/macOS:
-   # source venv/bin/activate
-   ```
-
-4. **Instalar Dependencias:**
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-5. **Configurar Variables de Entorno:**
-   * Copiá `.env.example` y renombralo a `.env`.
-   * Cargá al menos una clave de API si querés usar modelos en la nube (no es obligatorio si solo vas a usar los modelos locales vía Ollama):
-     ```dotenv
-     GEMINI_API_KEY="TU_API_KEY_DE_GEMINI"
-     GROQ_API_KEY="TU_API_KEY_DE_GROQ"
-     MISTRAL_API_KEY="TU_API_KEY_DE_MISTRAL"
-     OLLAMA_API_KEY="ollama-local"   # cualquier valor no vacío, Ollama no lo valida
-     ```
-     Claves gratuitas: [GEMINI](https://aistudio.google.com/app/apikey) · [GROQ](https://console.groq.com/keys)
-
-6. **Ejecutar la Aplicación Web:**
-   ```bash
-   python app.py
-   ```
-   Servidor disponible usualmente en `http://127.0.0.1:8080`.
-
-7. **Usar la Aplicación:** seleccioná el modelo LLM, cargá los PDFs de Base de Conocimiento y del proyecto a analizar, e iniciá el análisis.
-
-## Evaluación del Pipeline con Ragas
-
-1. **Preparar el Dataset de Evaluación:** `datos/eval_dataset.jsonl` contiene descripciones de proyecto realistas (no preguntas de definición) junto con el perfil de riesgos esperado como `ground_truth` — esto refleja la tarea real del sistema (identificación de riesgos a partir de una descripción de proyecto, no respuesta a preguntas de examen).
-
-2. **Ejecutar el Script de Evaluación:**
-   ```bash
-   python -m scripts.evaluate_rag
-   ```
-   El script itera sobre todos los modelos activos en `config.py` (comentá los que no quieras evaluar), y por cada uno evalúa **con y sin RAG** (ablation automático), calculando `faithfulness`, `answer_relevancy`, `context_precision` y `context_recall` (estas tres últimas solo aplican al modo con RAG) usando un modelo local (vía Ollama) como juez — **no se necesita ninguna clave de OpenAI para evaluar**.
-
-3. **Resultados:** por cada ejecución se generan, en `datos/Resultados/evaluaciones_rag/`:
-   * `ragas_eval_TODOS_<timestamp>.csv` — se actualiza incrementalmente después de cada modelo/modo, no solo al final.
-   * `metricas_propias_<timestamp>.csv` — cumplimiento de esquema, coherencia interna acción/umbral, y distribución del evaluador de evidencia (CORRECTO/AMBIGUO/INSUFICIENTE), por modelo.
-   * `respuestas_crudas_<modelo>_<timestamp>.json` — respaldo de las respuestas generadas por cada modelo, antes de puntuarlas.
-   * `log_ejecucion_<timestamp>.txt` — log completo de la ejecución.
-
-   **Historial de análisis:** cada ejecución desde la app guarda sus resultados en `datos/Resultados/<nombre-del-proyecto>/` con una marca de fecha y hora en el nombre (`analisis_riesgos_<proyecto>_<AAAAMMDD_HHMMSS>.json`, `dashboard_<proyecto>_<AAAAMMDD_HHMMSS>.html` y `log_analisis_<AAAAMMDD_HHMMSS>.txt`, los tres con la misma marca), de modo que un análisis nuevo nunca pisa a los anteriores.
-   **Logs de la aplicación web:** el `log_analisis_<timestamp>.txt` incluye el modelo usado, el resultado del evaluador de evidencia y cualquier error. Estas carpetas no se suben a GitHub (están en `.gitignore`): quedan en la máquina donde se ejecuta.
-
-## Configuración de Referencia y Pruebas Exploratorias
-
-**Configuración usada en los resultados de evaluación (Ragas y análisis de referencia)**, definida en `scripts/config.py`:
-
-| Parámetro | Valor | Qué controla |
-| :--- | :--- | :--- |
-| Tamaño / solapamiento de fragmento | 1000 / 100 caracteres | Segmentación de la Base de Conocimiento (206 fragmentos). |
-| `K_RETRIEVED_DOCS_BEFORE_RERANK` | 50 | Fragmentos recuperados por similitud antes del re-ranking. |
-| `RERANKER_TOP_N` | 4 | Fragmentos que el re-ranker entrega al LLM. |
-| `MAX_CHARS_CONSULTA_RECUPERACION` | 15.000 | Largo del texto del proyecto usado como consulta de recuperación. |
-| `MAX_CHARS_PROYECTO` | 15.000 | Largo del texto del proyecto que recibe el LLM. |
-| Temperatura del LLM | 0,2 | Generación del análisis. |
-
-**Pruebas exploratorias de ampliación de contexto.** Se probaron otras configuraciones sobre un único proyecto de ejemplo y una única base de conocimiento genérica (PMBOK), con una ejecución por configuración. Son pruebas exploratorias, sin pretensión de significancia estadística, y el LLM no es determinista.
-
-| Configuración | Modelo | Riesgos | Observación |
-| :--- | :--- | :---: | :--- |
-| Consulta de 1.500 caracteres | Gemini 3.5 Flash | 4 | ~2 min; relevancia de la evidencia ~11 % |
-| Consulta de 15.000 caracteres (referencia) | Gemini 3.5 Flash | 4 | ~12,5 min en CPU; relevancia ~89 %. |
-| `RERANKER_TOP_N = 6` | Gemini 3.5 Flash | 5 | No incrementó la cantidad de riesgos de forma proporcional a los fragmentos. |
-| `MAX_CHARS_PROYECTO = 60.000` (documento completo, 56.458 caracteres) | Gemini 3.5 Flash | 5 | No aumentó la cantidad de riesgos; cambió su composición. |
-| `MAX_CHARS_PROYECTO = 60.000` | Gemma 2 9B (local) | 2 | Riesgos genéricos, respaldo 0 % y 10 %, y un error 500 de Ollama con reintento. |
-
-**Decisión:** se mantienen `MAX_CHARS_PROYECTO = 15.000` y `RERANKER_TOP_N = 4`. Con modelos locales, la ventana de contexto limitada y los recursos de cómputo disponibles degradan la salida cuando se amplía el texto; con el modelo en la nube, ampliarlo no aumentó la cantidad de riesgos detectados. Con un modelo en la nube y un pliego largo puede subirse `MAX_CHARS_PROYECTO` a mano en `scripts/config.py`. Todas las pruebas usaron un proyecto genérico y una base de conocimiento genérica, y no hay una lista de riesgos de referencia elaborada por un experto, por lo que no se midió precisión ni recall.
-
-## Ejecución con Docker (Opcional)
-
-```bash
-docker build -t mi-analizador-riesgos .
-docker run -p 8080:8080 --rm mi-analizador-riesgos
+```powershell
+git clone https://github.com/Adrielcuesta/tesismma2026.git
+cd tesismma2026
+py -3.12 -m venv venv
+.\venv\Scripts\Activate.ps1          # Linux/macOS: source venv/bin/activate
+pip install -r requirements.txt
+copy .env.example .env               # completar solo las claves que se vayan a usar; .env no se versiona
 ```
-Accedé a `http://localhost:8080`. Verificá que tu `.env` tenga las claves necesarias antes de construir la imagen.
 
-## Solución de Problemas Comunes
+`requirements.txt` fija todas las versiones, incluidas las dependencias transitivas, y alcanza para el pipeline, la evaluación, el MVP y los tests. Ragas y `datasets` solo los usa `experimentos/evaluate_rag.py` (legado): para correrlo, `pip install -r requirements-experimentos.txt`.
 
-* **Error de `metadata-generation-failed` durante `pip install` en Windows:** instalá las Microsoft C++ Build Tools (ver Requisitos Previos) y reiniciá la PC.
+- **Local (sin costo de API):** instalar [Ollama](https://ollama.com/download), bajar el modelo con `ollama pull qwen3:8b` y arrancar el servidor con `OLLAMA_KV_CACHE_TYPE=q8_0` y `OLLAMA_FLASH_ATTENTION=1`. En `.env` alcanza con `OLLAMA_API_KEY="ollama-local"` (Ollama no valida la clave).
+- **Nube (configuración de producción):** cargar `DEEPINFRA_API_KEY` en `.env`. Cada corrida tiene un tope de gasto (`PRESUPUESTO_USD` en `scripts/config.py`).
+- **Embeddings:** BGE-M3 se descarga de Hugging Face la primera vez, o se toma de `modelos_locales/bge-m3` si existe (`python -m scripts.descargar_modelo` lo descarga ahí).
 
-* **`ModuleNotFoundError: No module named 'langchain_classic'`:** falta esa dependencia en el entorno — confirmá que está en `requirements.txt` y corré `pip install -r requirements.txt` de nuevo.
+## Uso rápido
 
-* **`ModuleNotFoundError: No module named 'langchain_community.chat_models.vertexai'` al correr `evaluate_rag.py`:** es un bug conocido de la versión de `ragas` usada, no relacionado con este proyecto — `evaluate_rag.py` ya incluye un workaround al principio del archivo que lo evita; no debería aparecer si no se modificó esa sección.
+```powershell
+# 1. Indexar la normativa (una vez)
+python -m scripts.vector_db_manager --indexar
 
-* **`Rate limit` / `RESOURCE_EXHAUSTED` al evaluar con modelos en la nube:** cada proveedor (Gemini, Groq, Mistral) tiene cuotas gratuitas distintas y bastante ajustadas. Comentá en `config.py` el modelo que se quedó sin cuota y seguí con el resto — el script salta automáticamente los modelos sin API key o los que fallan, y guarda lo que sí se completó.
+# 2. Correr una oferta: recuperación (sin LLM) + verificación y clasificación en la nube
+python -m scripts.recuperar datos\ProyectoAnalizar\P1_oferta_TBP01.pdf --perfil-recuperacion elegido
+python -m scripts.nube --reusar-recuperacion <json_de_recuperacion> --pdf datos\ProyectoAnalizar\P1_oferta_TBP01.pdf --modelo openai/gpt-oss-120b --estimar   # pares y costo, sin API
+python -m scripts.nube --reusar-recuperacion <json_de_recuperacion> --pdf datos\ProyectoAnalizar\P1_oferta_TBP01.pdf --modelo openai/gpt-oss-120b
+#    (en local, con qwen3:8b y los mismos pares: python -m scripts.run_oferta <oferta> --reusar-recuperacion <json_de_recuperacion>)
 
-* **Un modelo de la nube falla siempre, con el mismo error, en cualquier pregunta:** revisá el mensaje de error específico en el log (`log_ejecucion_<timestamp>.txt`) — puede ser una clave inválida, un modelo dado de baja por el proveedor (verificar el nombre exacto vigente en su documentación), o una restricción del nivel de suscripción de la cuenta.
+# 3. Evaluar (sin API)
+python -m evaluacion.evaluar --resultado <json_de_resultados> --oferta P1
+python -m evaluacion.tabla_comparativa --config evaluacion\config_p6p12.json
+python -m evaluacion.generalizacion
+python -m evaluacion.verificar_reproduccion      # todas las tablas frente al histórico
 
-* **`API Key not found` al usar un LLM en la nube:** verificá que `.env` exista y que el nombre de la variable coincida exactamente con lo esperado en `scripts/config.py`.
+# 4. MVP
+python app.py              # http://127.0.0.1:8080  (necesita el índice, BGE-M3 y la clave de DeepInfra u Ollama)
+python app.py --demo       # http://127.0.0.1:8080/demo  (resultados guardados; no llama a ningún modelo ni a la red)
 
-* **La primera consulta tarda muchos minutos (en CPU):** el re-ranker (`bge-reranker-v2-m3`) es un modelo grande y su costo crece con el largo del texto consultado. En una CPU sin GPU, la búsqueda con la descripción completa (15.000 caracteres) tarda ~11 minutos y el análisis completo ~12,5 minutos. Si priorizás la velocidad, bajá `MAX_CHARS_CONSULTA_RECUPERACION` en `scripts/config.py` (con 1.500 caracteres el análisis completo tarda ~2 minutos, pero la evidencia recuperada resulta mucho menos relevante: ~11 % frente a ~89 % según el re-ranker). Con GPU es mucho más rápido.
+# Tests
+python -m pytest tests/
+```
 
-* **Un modelo local devuelve pocos riesgos, genéricos, o falla con `500 Internal Server Error` al analizar un pliego largo:** los modelos locales tienen una ventana de contexto limitada (Gemma 2 9B: 8K tokens; Ollama usa por defecto un contexto chico) y en CPU hay poca memoria disponible. Con `MAX_CHARS_PROYECTO = 60000`, Gemma 2 9B devolvió 2 riesgos genéricos y un error 500 con reintento. Dejá `MAX_CHARS_PROYECTO = 15000` para modelos locales y reservá valores mayores para modelos en la nube. La causa exacta del error 500 no fue confirmada.
+**MVP en modo normal.** Analiza una oferta con el perfil de recuperación `elegido` (`config.PERFIL_APP_DEFECTO`) y ofrece dos modelos: gpt-oss-120b (por defecto, requiere `DEEPINFRA_API_KEY`) y `qwen3:8b` local (requiere Ollama). Necesita el índice construido (paso 1) y el modelo BGE-M3: si no está en `modelos_locales/`, la app lo descarga al arrancar.
 
-* **Los modelos locales no responden / error de conexión a `localhost:11434`:** confirmá que Ollama esté corriendo (abrí `http://localhost:11434` en el navegador, debería decir "Ollama is running") y que el modelo esté descargado (`ollama list`). Esto aplica también si se eligió un modelo en la nube para el análisis: el evaluador de evidencia (CRAG-lite) y el juez de Ragas siempre requieren Ollama activo.
+**MVP en modo demo.** Lista los JSON de análisis guardados en `datos/Resultados/<oferta>/` (★ marca los del perfil `elegido`), muestra la decisión de aceptabilidad y la lista de riesgos priorizada (nivel, clase, cita de la oferta, norma y artículo, responsable, solicitud al oferente y plazo) y abre el dashboard completo, generado en una carpeta temporal. No descarga el modelo de embeddings y deshabilita el análisis. También se activa con `MVP_DEMO=1` (por ejemplo, con gunicorn).
 
-* **`ModuleNotFoundError` al ejecutar un script desde la terminal:** los scripts usan importaciones relativas. Ejecutalos como módulo desde la carpeta raíz: `python -m scripts.evaluate_rag` (no `python evaluate_rag.py` desde adentro de `scripts/`).
+**Docker.** `docker build -t analizador-riesgos .` y `docker run -p 8080:8080 --env-file .env analizador-riesgos`. Para el modo demo dentro del contenedor, agregar `-e MVP_DEMO=1`. La imagen no incluye `datos/Resultados/` (ver `.dockerignore`): para el demo hay que montarla como volumen.
 
-## Pasos Futuros y Escalabilidad
+## Resultados principales
 
-1. **Migración de la Base de Datos Vectorial** a una solución gestionada en la nube (Pinecone, Weaviate, Vertex AI Vector Search) para mejorar escalabilidad y concurrencia.
-2. **Descomposición de consultas:** dividir descripciones de proyecto que abarcan múltiples áreas de riesgo en sub-consultas específicas (usando un modelo local orquestador), recuperar y re-rankear por cada una, y combinar los resultados deduplicados — para no limitar la cobertura a un único conjunto de K fragmentos sobre toda la descripción a la vez.
-3. **Búsqueda sistemática de hiperparámetros de recuperación** (tamaño de fragmento, overlap, K, top_n) sobre el corpus específico de este proyecto; la literatura reciente sugiere un tamaño de fragmento mayor al actual como punto de partida a validar.
-4. **Ajuste fino (fine-tuning)** de los modelos locales mediante técnicas eficientes en parámetros (LoRA/QLoRA), condicionado a construir un dataset de entrenamiento etiquetado.
-5. **Extensión del evaluador de evidencia (CRAG-lite)** hacia un enfoque tipo T-RAG (Fatehkia et al., 2024): un árbol de categorías de riesgo (basado en una Estructura de Desglose de Riesgos) como contexto adicional fijo, complementario a la recuperación semántica.
-6. **Caché de Embeddings** (ej. Redis) para evitar recalcular embeddings de documentos sin cambios.
-7. **Soporte Multiusuario y Persistencia Histórica** con base de datos relacional/NoSQL y autenticación.
-8. **Esquema de MLOps Continuo:** integración con LangSmith u otra herramienta de observabilidad para trazabilidad de costos, latencias y feedback humano sobre los reportes generados.
-9. **Consulta de recuperación más representativa:** hoy la búsqueda y el re-ranking usan hasta `MAX_CHARS_CONSULTA_RECUPERACION` caracteres del proyecto (15.000 por defecto, lo que cuesta ~11 minutos en CPU) porque un recorte a 1.500 caracteres recuperó evidencia mucho menos relevante. Evaluar alternativas: resumir el proyecto con el modelo local, o consultar por secciones (relacionado con la descomposición de consultas del punto 2).
-10. **Validar el respaldo en la Base de Conocimiento:** los valores del re-ranker y sus umbrales no están calibrados contra criterio humano. Comparar contra una lista de riesgos de referencia elaborada por un experto (precisión y recall) para saber si el indicador discrimina.
+La evaluación tiene tres etapas:
+- **Ajuste** (P1–P2): con estas ofertas se ajustaron prompts, recuperación y reglas.
+- **Validación** (P3–P4): con estas se eligió la configuración y el modelo.
+- **Prueba** (P5, prueba ciega, y P6–P12, prueba externa escrita por otro generador de ofertas): una sola corrida con la configuración congelada.
+
+Configuración elegida (perfil `elegido` + gpt-oss-120b, esfuerzo de razonamiento bajo), la misma en las cuatro filas. Las cifras son las de [evaluacion/resultados_p6p12/generalizacion.md](evaluacion/resultados_p6p12/generalizacion.md), que genera `python -m evaluacion.generalizacion` con `evaluar()` sobre los JSON de `evaluacion/config_reeval.json` (P1–P4), `config_p5.json` (P5) y `config_p6p12.json` (P6–P12). Coinciden con las filas «gpt-oss-120b esfuerzo bajo (elegida)» de los `tabla_comparativa.csv` de cada conjunto.
+
+| Etapa | Recall estricto (IC 95 %) | Falsas alarmas sobre casos conformes (IC 95 %) | Precisión (IC 95 %) |
+|---|---|---|---|
+| Ajuste, P1–P2 | 24/30 (80 %; 63 %–90 %) | 3/60 (5 %; 2 %–14 %) | 45/110 (41 %; 32 %–50 %) |
+| Validación, P3–P4 | 23/30 (77 %; 59 %–88 %) | 3/60 (5 %; 2 %–14 %) | 32/76 (42 %; 32 %–53 %) |
+| Prueba ciega, P5 | 8/11 (73 %; 43 %–90 %) | 1/13 (8 %; 1 %–33 %) | 20/50 (40 %; 28 %–54 %) |
+| Prueba externa, P6–P12 | 55/105 (52 %; 43 %–62 %) | 19/166 (11 %; 7 %–17 %) | 120/376 (32 %; 27 %–37 %) |
+
+P1–P2 se usaron para ajustar y P3–P4 para elegir la configuración; sus cifras son optimistas por construcción. Recall estricto: la trampa cuenta si una brecha cita su frase y su artículo (o uno equivalente). Precisión (columna «Precisión humana» de las tablas): (trampas encontradas + extras etiquetados como válidos) / brechas. Los extras se etiquetaron con asistencia de un LLM, con criterios definidos por el autor; en P6–P12 la cifra usa el criterio estricto (DUDOSA = no válida; con el amplio, como sensibilidad, sería 177/376, 47 %). En P1–P5 no quedó registro separado de los casos dudosos (la columna `valido` tiene solo sí/no), así que su precisión no se puede desagregar en estricta y amplia ni se compara directamente con la de P6–P12. Detalle en [docs/DATOS.md](docs/DATOS.md#etiquetado-de-los-extras-precisión).
+
+<p align="center"><img src="evaluacion/resultados_p6p12/grafico_g_generalizacion.png" alt="Generalización de la configuración elegida" width="800"/></p>
+
+Tablas completas (se regeneran con `python -m evaluacion.tabla_comparativa --config <config>`):
+- Primera versión (v1), P1–P4, por modelo y frente a la línea de base sin RAG: [evaluacion/resultados_finales/tabla_comparativa.md](evaluacion/resultados_finales/tabla_comparativa.md) y [comparacion_sin_rag.md](evaluacion/resultados_finales/comparacion_sin_rag.md) (`config_final.json`).
+- Reevaluación con la recuperación elegida, P1–P4, todos los modelos sobre los mismos pares: [evaluacion/resultados_reeval/tabla_comparativa.md](evaluacion/resultados_reeval/tabla_comparativa.md) (`config_reeval.json`).
+- Prueba ciega P5: [evaluacion/resultados_p5/tabla_comparativa.md](evaluacion/resultados_p5/tabla_comparativa.md) (`config_p5.json`).
+- Prueba externa P6–P12: [evaluacion/resultados_p6p12/tabla_comparativa.md](evaluacion/resultados_p6p12/tabla_comparativa.md) (`config_p6p12.json`).
+- Experimentos de diseño (curva de recuperación, embeddings, juez LLM, v2 descartada): [experimentos/README.md](experimentos/README.md).
+
+**Reproducción.** `python -m evaluacion.verificar_reproduccion` regenera todas las tablas a partir de los JSON de `datos/Resultados/` y las compara con las guardadas en el histórico; el resultado está en [docs/VERIFICACION.md](docs/VERIFICACION.md). No llama a ningún modelo.
+
+## Limitaciones
+
+- Ofertas y ground truth sintéticos: el recall mide trampas sembradas, no incumplimientos reales de ofertas de mercado.
+- El recall cae con ofertas de otro generador (P6–P12 frente a P1–P5) y la precisión se apoya en un etiquetado asistido por un LLM, revisado por el autor solo sobre una muestra.
+- No se hizo la prueba de sensibilidad con una base de conocimiento contrafactual.
+
+## Histórico
+
+Este repositorio contiene el pipeline, la evaluación y solo las corridas oficiales con las que se calculan las tablas. El histórico completo (todas las corridas de P1–P12, pruebas de humo, dashboards, registros de consola y diagnósticos intermedios) está en la rama `kb-ferroviaria`, tag `v1-historico-completo`:
+
+```powershell
+git fetch origin --tags
+git checkout v1-historico-completo
+```
+
+El inventario de qué se movió, qué se sacó y por qué está en [docs/INVENTARIO.md](docs/INVENTARIO.md).
+
+## Solución de problemas
+
+- **`ModuleNotFoundError` al correr un script:** correrlo como módulo desde la raíz (`python -m scripts.nube …`, `python -m evaluacion.evaluar …`), no con la ruta del archivo.
+- **Los modelos locales no responden / error de conexión a `localhost:11434`:** confirmar que Ollama esté corriendo (`http://localhost:11434` debe responder «Ollama is running») y que el modelo esté descargado (`ollama list`).
+- **`DEEPINFRA_API_KEY` no encontrada:** revisar que `.env` exista en la raíz y que el nombre de la variable coincida.
+- **El análisis se detiene por presupuesto:** `scripts.nube` guarda lo hecho al alcanzar `PRESUPUESTO_USD`; `--reintentar-fallidas` vuelve a llamar solo a los pares sin respuesta válida.
+
+## Licencia
+
+El repositorio no incluye un archivo de licencia.

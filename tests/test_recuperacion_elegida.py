@@ -4,7 +4,8 @@ import os
 
 import pytest
 
-from scripts import config, elegir_json, embeddings, huella_recuperacion, recuperar, run_oferta, vector_db_manager
+from evaluacion import elegir_json
+from scripts import config, embeddings, huella_recuperacion, recuperar, run_oferta, vector_db_manager
 
 
 @pytest.fixture

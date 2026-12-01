@@ -93,17 +93,17 @@ RECUPERACION_POR_SUBSECCION = True
 SUBSECTION_QUERY_MAX_CHARS = 800
 K_SUBSECCION = 10
 # Recuperación de candidatos: "densa" (embeddings) o "hibrida" (densa + BM25 fusionadas con Reciprocal Rank Fusion). Se adopta la
-# híbrida solo si el diagnóstico (scripts.diagnostico_recuperacion hibrida) cumple la regla fijada de antemano: mejora el Recall@artículo
+# híbrida solo si el diagnóstico (experimentos.diagnostico_recuperacion hibrida) cumple la regla fijada de antemano: mejora el Recall@artículo
 # sumado de P1 y P2 sin perder ninguna trampa que la densa recuperaba.
 RECUPERACION = "densa"
 RRF_K = 60   # constante estándar de la literatura; sin pesos que ajustar
 TOP_N_SUBSECCION = 5
 # Modo verificación: además del top TOP_N_SUBSECCION del reranker, cada subsección conserva los TOP_DENSA_SUBSECCION primeros de la densa
-# (el reranker baja de puesto artículos que la densa tenía entre los primeros). Unión medida con scripts.diagnostico_recuperacion recorte.
+# (el reranker baja de puesto artículos que la densa tenía entre los primeros). Unión medida con experimentos.diagnostico_recuperacion recorte.
 TOP_DENSA_SUBSECCION = 5
 # Consultas por oración (modo verificación), ENCENDIDAS para la prueba B5: cada oración con algún dígito de la subsección (segmentada con numerar_oraciones) se busca
 # sola en la densa, sin reranker, y sus ORACIONES_N primeros artículos se suman detrás de los de la base, por puesto y sin repetir los de la base, con un
-# cupo propio de ORACIONES_CUPO artículos por sección. Solo texto de la oferta. Misma función que usa scripts.diagnostico_recuperacion recorte.
+# cupo propio de ORACIONES_CUPO artículos por sección. Solo texto de la oferta. Misma función que usa experimentos.diagnostico_recuperacion recorte.
 ORACIONES_CIFRAS = True
 ORACIONES_N = 2
 ORACIONES_CUPO = 8
@@ -117,7 +117,7 @@ MODO_GENERACION = "verificacion"
 # Máximo de fragmentos que se verifican por sección (sin preámbulos)
 VERIFICAR_TOPE = 25
 # Perfiles de recuperación del modo verificación (scripts.recuperar --perfil-recuperacion). "local" es la configuración de arriba (la del pipeline, sin cambios);
-# "amplio" es union_k20_oraciones_cifras_N2 del diagnóstico (scripts.diagnostico_recuperacion recorte): K=20, 5 de la densa + 8 del reranker, tope 30, oraciones
+# "amplio" es union_k20_oraciones_cifras_N2 del diagnóstico (experimentos.diagnostico_recuperacion recorte): K=20, 5 de la densa + 8 del reranker, tope 30, oraciones
 # con cifras N=2 y cupo 10. Experimento "sin límite de hardware": solo se usa para generar la recuperación que luego se verifica en la nube.
 PERFIL_RECUPERACION_DEFECTO = "local"
 PERFILES_RECUPERACION = {
@@ -125,7 +125,7 @@ PERFILES_RECUPERACION = {
               "ORACIONES_CIFRAS": ORACIONES_CIFRAS, "ORACIONES_N": ORACIONES_N, "ORACIONES_CUPO": ORACIONES_CUPO},
     "amplio": {"K_SUBSECCION": 20, "TOP_DENSA_SUBSECCION": 5, "TOP_N_SUBSECCION": 8, "VERIFICAR_TOPE": 30,
                "ORACIONES_CIFRAS": True, "ORACIONES_N": 2, "ORACIONES_CUPO": 10},
-    # «elegido»: la recuperación que sale de la curva (scripts.diagnostico_recuperacion curva, 2026-11-14); la comparten todos los LLM de la reevaluación.
+    # «elegido»: la recuperación que sale de la curva (experimentos.diagnostico_recuperacion curva, 2026-11-14); la comparten todos los LLM de la reevaluación.
     # Solo denso (BGE-M3, K=10, sin reranker en la selección) + oraciones N=2 con cupo 15, sin tope: 28/30 trampas y 721 pares sobre P1+P2 (v1: 24/30 y 516).
     # VERIFICAR_TOPE = 39, el mayor tamaño de la base de una sección en ese punto: el pipeline reproduce exactamente lo medido en la curva.
     "elegido": {"EMBEDDING_BACKEND": "bge-m3", "K_SUBSECCION": 10, "TOP_DENSA_SUBSECCION": 10, "TOP_N_SUBSECCION": 0, "VERIFICAR_TOPE": 39,

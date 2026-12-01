@@ -4,7 +4,7 @@ import csv
 import numpy as np
 import pytest
 
-from evaluacion import figura_curva_final as F
+from experimentos import figura_curva_final as F
 
 COLUMNAS = ["embedding", "variante", "k", "oraciones_n", "oraciones_cupo", "tope", "pares", "hits_trampas", "n_trampas", "recall_trampas", "ic_trampas_inf", "ic_trampas_sup"]
 

@@ -2,7 +2,8 @@ import copy
 import json
 import os
 
-from scripts import clasificacion, comentario, reclasificar as rc
+from experimentos import reclasificar as rc
+from scripts import clasificacion, comentario
 from scripts.schemas import ClasificacionRiesgo
 
 with open(os.path.join(os.path.dirname(__file__), "fixtures", "criterios_empresa.json"), encoding="utf-8") as f:

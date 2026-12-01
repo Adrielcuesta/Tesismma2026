@@ -1,0 +1,12 @@
+﻿configuracion;oferta;id;severidad;seccion;articulo_gt;estado;articulo_citado;perdida;verificacion;clasificacion;como_alerta;por_frase
+gpt-oss-120b esfuerzo bajo (elegida);P5;P5-01-IF;;3.3 Hormigón de la bancada;NORM_01 3.2;otro artículo;NORM_01 Art. 3.1;no recuperada;—;—;0;1
+gpt-oss-120b esfuerzo bajo (elegida);P5;P5-02-IF;;4.3 Puesta a tierra;NORM_02 5.5;encontrada;;encontrada;Incumple;INFORMACION_FALTANTE;0;1
+gpt-oss-120b esfuerzo bajo (elegida);P5;P5-03-IF;;5.2 Maniobras;NORM_03 2.2;otro artículo;NORM_03 Art. 5.3;perdida en clasificación;Cumple, Incumple;CUMPLE;0;1
+gpt-oss-120b esfuerzo bajo (elegida);P5;P5-05-IF;;4.6 Anclajes, bulonería y grout;NORM_05 2.9;encontrada;;encontrada;Incumple;—;0;1
+gpt-oss-120b esfuerzo bajo (elegida);P5;P5-02-EX;;4.3 Puesta a tierra;NORM_02 5.7;encontrada;;encontrada;Incumple;—;0;1
+gpt-oss-120b esfuerzo bajo (elegida);P5;P5-02-D1;;4.3 Puesta a tierra;NORM_02 5.16;encontrada;;encontrada;Incumple;—;0;1
+gpt-oss-120b esfuerzo bajo (elegida);P5;P5-02-D2;;4.1 Alimentación eléctrica;NORM_02 2.6;otro artículo;NORM_02 Art. 2.1;perdida en clasificación;Incumple;NO_APLICA;0;1
+gpt-oss-120b esfuerzo bajo (elegida);P5;P5-04-D;;4.2 Tablero de la máquina;NORM_04 1.2;encontrada;;encontrada;Incumple;—;0;1
+gpt-oss-120b esfuerzo bajo (elegida);P5;P5-03-D;;5.3 Accesorios de izaje;NORM_03 3.7;encontrada;;encontrada;Incumple;—;0;1
+gpt-oss-120b esfuerzo bajo (elegida);P5;P5-01-D;;3.4 Diseño dinámico de la bancada;NORM_01 7.7;encontrada;;encontrada;Incumple;—;0;1
+gpt-oss-120b esfuerzo bajo (elegida);P5;P5-05-D;;6. Montaje y nivelación;NORM_05 2.8;encontrada;;encontrada;Incumple;—;0;1

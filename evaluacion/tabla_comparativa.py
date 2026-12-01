@@ -23,8 +23,9 @@ import json
 import os
 import sys
 
-from scripts import elegir_json, huella_recuperacion
+from scripts import huella_recuperacion
 
+from . import elegir_json
 from . import evaluar as E
 from . import externas
 
@@ -57,7 +58,7 @@ def carpeta_salida(cfg: dict, salida: str = None) -> str:
 
 def resolver_ruta(valor, etiqueta: str = "") -> str:
     """Ruta del JSON de una oferta. «valor» es la ruta (cadena) o {"auto": {"carpeta": ..., "condicion": ..., "modo_generacion": ...}} (el JSON más reciente de
-    la carpeta con esa configuracion_analisis.condicion y, si se indica, ese modo_generacion; sin deepinfra, reclasificado ni parcial; scripts.elegir_json) o {"auto": {"carpeta": ..., "sufijo": ...}}
+    la carpeta con esa configuracion_analisis.condicion y, si se indica, ese modo_generacion; sin deepinfra, reclasificado ni parcial; evaluacion.elegir_json) o {"auto": {"carpeta": ..., "sufijo": ...}}
     (el más reciente *_<sufijo>.json). Devuelve "" si no hay ninguno (con aviso)."""
     if not isinstance(valor, dict) or "auto" not in valor:
         return valor or ""
@@ -847,8 +848,10 @@ def grafico_errores_por_criticidad(evaluadas: dict, ofertas: list, nombres: list
         eje.yaxis.set_major_formatter(lambda v, _: f"{v:.0%}")
         eje.grid(axis="y", color="#e5e5e5")
         eje.set_axisbelow(True)
-    manijas, rotulos = ejes[0].get_legend_handles_labels()
-    fig.legend(manijas, rotulos, frameon=False, loc="lower center", bbox_to_anchor=(0.5, 0.035 if aviso else 0), ncol=min(len(rotulos), 4), fontsize=11)      # abajo: con el eje en 100 % arriba no hay lugar
+    # la leyenda sale del primer panel con barras (sin sufijos -A/-M/-B, como en P5, el de sutileza queda vacío)
+    manijas, rotulos = next((hl for hl in (e.get_legend_handles_labels() for e in ejes) if hl[1]), ([], []))
+    if rotulos:
+        fig.legend(manijas, rotulos, frameon=False, loc="lower center", bbox_to_anchor=(0.5, 0.035 if aviso else 0), ncol=min(len(rotulos), 4), fontsize=11)      # abajo: con el eje en 100 % arriba no hay lugar
     fig.suptitle(f"Errores por criticidad ({conjunto}); en cada barra: trampas no encontradas / trampas del grupo", fontsize=13, y=0.995)
     fig.tight_layout(rect=(0, 0.14 if aviso else 0.1, 1, 0.94))
     _poner_aviso(fig, aviso)

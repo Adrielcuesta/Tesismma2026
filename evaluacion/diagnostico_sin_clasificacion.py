@@ -12,7 +12,7 @@ Clasifica cada par por la causa, según los caminos de scripts/main.py::_verific
     - clasificacion_<estado>: no_es_riesgo (CUMPLE / NO_APLICA, o reglas 2.5 / 2.7.c), descartada (clasificación incompleta), clasificacion_fallida, tiempo_agotado.
 
 Claves: (sección, norma, artículo) tomadas de los CAMPOS de cada registro, brecha y alerta (no del id «S3|NORM_01|2.5#2» de la brecha). Además compara con la clave que usaba
-datos/tmp_desacuerdos.py (id de la brecha cortado en «#») e informa si alguna difiere. Cada trampa se asocia a un par por su sección (S#) y su artículo o uno equivalente; se informa
+experimentos/historico/p6p12/tmp_desacuerdos.py (id de la brecha cortado en «#») e informa si alguna difiere. Cada trampa se asocia a un par por su sección (S#) y su artículo o uno equivalente; se informa
 también su estado final según evaluar() (una trampa puede caer en un par descartado y estar encontrada por otro par).
 
 Uso:

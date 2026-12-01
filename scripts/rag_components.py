@@ -490,7 +490,7 @@ def _sin_preambulo(docs: List[Document]) -> List[Document]:
 
 
 # --- Consultas por oración (modo verificación; apagadas por defecto: config.ORACIONES_CIFRAS) ---
-# Las usan el pipeline (recuperar_seccion) y el diagnóstico (scripts.diagnostico_recuperacion): lo que mide el diagnóstico es lo que corre el pipeline.
+# Las usan el pipeline (recuperar_seccion) y el diagnóstico (experimentos.diagnostico_recuperacion): lo que mide el diagnóstico es lo que corre el pipeline.
 
 K_ORACION = 10               # fragmentos que se piden a la densa por oración
 MAX_ARTICULOS_ORACION = 5    # artículos distintos que se conservan por oración (el pipeline usa config.ORACIONES_N)

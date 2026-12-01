@@ -2,8 +2,8 @@
 import pytest
 from langchain_core.documents import Document
 
-from evaluacion import v2_listar_no_verificables as L
-from evaluacion import v2_medir_ab as M
+from experimentos import v2_listar_no_verificables as L
+from experimentos import v2_medir_ab as M
 
 TITULOS_GENERICOS = ["OBJETO Y CARÁCTER", "Alcance funcional", "Alcance físico y funcional", "Campo de aplicación", "Ámbito de aplicación", "Orden de prevalencia",
                      "Objeto y alcance", "Alcance", "Prevalencia documental", "Art. 1.2. Alcance general", "  alcance técnico. "]

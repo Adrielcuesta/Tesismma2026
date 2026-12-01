@@ -46,10 +46,6 @@ modelos_locales/
 # Archivos de sistema operativo
 .DS_Store
 Thumbs.db
-CLAUDE.md
-.claude/progreso_b2.md
-.claude/progreso_b2b.md
-.claude/progreso_b3.md
 
 # Logs y archivos temporales específicos del proyecto (si los tuvieras)
 *.log
@@ -69,3 +65,9 @@ diagnostico_cache.json
 
 # Cache de embeddings de la curva de recuperacion (texto de la KB embebido)
 evaluacion/diagnosticos/emb_cache/
+
+# Archivos comprimidos de resultados (quedan solo en el historico)
+datos/Resultados/*.zip
+
+# Salida de la prueba minima en la nube (scripts.nube --salida-dir prueba_minima)
+prueba_minima/

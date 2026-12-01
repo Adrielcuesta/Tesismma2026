@@ -1,6 +1,6 @@
 import os
 
-RUTA = os.path.join(os.path.dirname(__file__), os.pardir, "scripts", "correr_prueba_B5.ps1")
+RUTA = os.path.join(os.path.dirname(__file__), os.pardir, "experimentos", "correr_prueba_B5.ps1")
 
 
 def _texto():

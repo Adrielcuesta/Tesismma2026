@@ -6,7 +6,8 @@ from types import SimpleNamespace
 import pytest
 
 from evaluacion import evaluar as ev
-from evaluacion import juez, muestra_validacion as mv, tabla_comparativa as tc
+from evaluacion import tabla_comparativa as tc
+from experimentos import juez, muestra_validacion as mv
 from scripts.nube import PresupuestoAgotado
 
 GT = [
@@ -361,18 +362,18 @@ def test_comparacion_con_rag_frente_a_sin_rag_con_mcnemar(tmp_path, monkeypatch)
 # --- script de cierre ---
 
 def test_script_cerrar_evaluacion_es_ascii_y_llama_a_los_modulos_en_orden():
-    ruta = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts", "cerrar_evaluacion.ps1")
+    ruta = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "evaluacion", "cerrar_evaluacion.ps1")
     with open(ruta, "rb") as f:
         crudo = f.read()
     crudo.decode("ascii")
     texto = crudo.decode("ascii")
-    assert texto.index("evaluacion.evaluar") < texto.index("evaluacion.juez") < texto.index("evaluacion.tabla_comparativa") and "--max-items" in texto and "-SoloHumo" in texto
+    assert texto.index("evaluacion.evaluar") < texto.index("experimentos.juez") < texto.index("evaluacion.tabla_comparativa") and "--max-items" in texto and "-SoloHumo" in texto
     assert "return" not in texto
-    assert texto.index("evaluacion.juez") < texto.index('"--espejos"') < texto.index("evaluacion.tabla_comparativa")      # el control corre después del juez normal
+    assert texto.index("experimentos.juez") < texto.index('"--espejos"') < texto.index("evaluacion.tabla_comparativa")      # el control corre después del juez normal
 
 
 def test_script_cerrar_evaluacion_deja_el_juez_detras_de_con_juez_apagado_por_defecto():
-    ruta = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts", "cerrar_evaluacion.ps1")
+    ruta = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "evaluacion", "cerrar_evaluacion.ps1")
     with open(ruta, encoding="ascii") as f:
         lineas = f.read().splitlines()
     texto = chr(10).join(lineas)
@@ -381,7 +382,7 @@ def test_script_cerrar_evaluacion_deja_el_juez_detras_de_con_juez_apagado_por_de
     assert "especificidad del 41 %" in texto and "etiqueta humana" in texto                                # el motivo queda escrito
     llamada = texto.index('Medir-Etapa ("juez {0}"')
     assert texto.rindex("if ($ConJuez)", 0, llamada) > texto.rindex("evaluar (1)", 0, llamada)               # la etapa del juez solo corre dentro de if ($ConJuez)
-    assert os.path.isfile(os.path.join(os.path.dirname(ruta), "..", "evaluacion", "juez.py"))              # el codigo del juez no se borra
+    assert os.path.isfile(os.path.join(os.path.dirname(ruta), "..", "experimentos", "juez.py"))            # el codigo del juez no se borra
 
 
 # --- tabla comparativa ---

@@ -1,6 +1,6 @@
 import pytest
 
-from scripts import diagnostico_recuperacion as dr
+from experimentos import diagnostico_recuperacion as dr
 
 SECCIONES = [{"id": "3", "texto": "Los tableros exteriores tendrán grado IP44 de protección."},
              {"id": "4", "texto": "El curado previo a la puesta en carga será de 14 días."}]
@@ -414,12 +414,12 @@ def test_informe_incluye_las_columnas_nuevas_y_las_notas():
     assert "límite de pares: 200" in texto
 
 
-# --- CSV en evaluacion/diagnosticos/ ---
+# --- CSV en experimentos/resultados/ ---
 
-def test_los_csv_del_diagnostico_van_por_defecto_a_evaluacion_diagnosticos():
+def test_los_csv_del_diagnostico_van_por_defecto_a_experimentos_resultados():
     import os
     ruta = dr.csv_por_defecto("diagnostico_recorte.csv")
-    assert os.path.normpath(ruta).endswith(os.path.join("evaluacion", "diagnosticos", "diagnostico_recorte.csv"))
+    assert os.path.normpath(ruta).endswith(os.path.join("experimentos", "resultados", "diagnostico_recorte.csv"))
     assert os.path.isdir(dr.DIR_DIAGNOSTICOS)
     assert os.path.isfile(os.path.join(dr.DIR_DIAGNOSTICOS, ".gitkeep"))
 

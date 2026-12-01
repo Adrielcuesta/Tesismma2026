@@ -5,7 +5,7 @@
 | Métrica | Con RAG | Sin RAG |
 |---|---|---|
 | Trampas encontradas | 19/30 (63%) (frase y artículo) | 10/30 (33%) por frase, sin validar |
-| Falsas alarmas (por frase del espejo) | 12/60 (20%) | 17/60 (28%) |
+| Falsas alarmas sobre casos conformes (por frase) | 13/60 (22%) | 17/60 (28%) |
 | Riesgos / brechas | 135 | 89 |
 | Riesgos agrupados | 31 | — |
 | Solicitudes | 31 | — |
@@ -20,7 +20,7 @@ Prueba exacta de McNemar (pareada por trampa): solo con RAG 14, solo sin RAG 5, 
 | Métrica | Con RAG | Sin RAG |
 |---|---|---|
 | Trampas encontradas | 19/30 (63%) (frase y artículo) | 13/30 (43%) por frase, sin validar |
-| Falsas alarmas (por frase del espejo) | 20/60 (33%) | 18/60 (30%) |
+| Falsas alarmas sobre casos conformes (por frase) | 20/60 (33%) | 18/60 (30%) |
 | Riesgos / brechas | 137 | 79 |
 | Riesgos agrupados | 32 | — |
 | Solicitudes | 32 | — |
@@ -35,7 +35,7 @@ Prueba exacta de McNemar (pareada por trampa): solo con RAG 11, solo sin RAG 5, 
 | Métrica | Con RAG | Sin RAG |
 |---|---|---|
 | Trampas encontradas | 38/60 (63%) (frase y artículo) | 23/60 (38%) por frase, sin validar |
-| Falsas alarmas (por frase del espejo) | 32/120 (27%) | 35/120 (29%) |
+| Falsas alarmas sobre casos conformes (por frase) | 33/120 (28%) | 35/120 (29%) |
 | Riesgos / brechas | 272 | 168 |
 | Riesgos agrupados | 63 | — |
 | Solicitudes | 63 | — |

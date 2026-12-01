@@ -1,0 +1,10 @@
+Oferta técnica de prueba para el taller de mantenimiento.
+1. Equipamiento
+1.1 Apoyos de izaje
+La oferta incluye 1 unidad de apoyo de izaje para cada vehículo intervenido en el taller. Los apoyos se entregan con su certificado de carga emitido por el fabricante y se inspeccionan antes de cada maniobra de izaje del vehículo.
+2. Documentación
+2.1 Informes de ensayo
+El taller entrega el informe de ensayo firmado por el responsable técnico dentro de los cinco días hábiles posteriores a cada intervención. El informe incluye las mediciones registradas y las observaciones del inspector de calidad.
+3. Plazos
+3.1 Plazo de entrega
+El plazo de entrega de cada vehículo reparado es de 30 días corridos contados desde su ingreso al taller. Los plazos se informan cada semana al comitente mediante un reporte de avance con el estado de cada vehículo.
