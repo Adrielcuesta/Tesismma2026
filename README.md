@@ -181,4 +181,4 @@ El inventario de qué se movió, qué se sacó y por qué está en [docs/INVENTA
 
 ## Licencia
 
-El repositorio no incluye un archivo de licencia.
+Todos los derechos reservados. El código y los datos se publican para la evaluación académica del trabajo final; para otro uso, contactar al autor.
