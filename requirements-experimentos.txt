@@ -1,0 +1,17 @@
+# Solo para experimentos/evaluate_rag.py (evaluación con Ragas, legado). El pipeline, la evaluación, el MVP y los tests no lo necesitan.
+# Instalación: pip install -r requirements-experimentos.txt
+-r requirements.txt
+
+ragas==0.4.3
+datasets==5.0.0
+
+# --- Dependencias transitivas de ragas y datasets (versiones del venv de trabajo) ---
+appdirs==1.4.4
+dill==0.4.1
+diskcache==5.6.3
+docstring-parser==0.18.0
+instructor==1.15.4
+multiprocess==0.70.19
+nest-asyncio==1.6.0
+pyarrow==25.0.1
+scikit-network==0.33.5
