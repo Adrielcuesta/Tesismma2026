@@ -105,7 +105,7 @@ En la nube no se recupera de nuevo: `scripts.nube --reusar-recuperacion <json>` 
 | Entrada | JSON de resultados + ground truth (`ground_truth_v3.csv`, `espejos_conformes.csv`, archivos de P5 y de P6–P12) |
 | Salida | Tablas `.md`/`.csv` y gráficos `.png` en `evaluacion/resultados_*`. `evaluar.py` además escribe `<json>_extras.csv` junto al JSON |
 | Métricas | Recall estricto (trampa encontrada con su frase y su artículo), falsas alarmas sobre casos conformes, IC 95 % de Wilson, precisión con el etiquetado de los extras (asistido por un LLM con criterios del autor; `docs/DATOS.md`), clase / responsable / nivel de las encontradas, estabilidad entre dos corridas |
-| Etapas | **Ajuste** (P1–P2: se ajustaron prompts, recuperación y reglas), **validación** (P3–P4: se eligió la configuración y el modelo) y **prueba** (P5, prueba ciega, y P6–P12, prueba externa escrita por otro generador: una sola corrida con la configuración congelada) |
+| Etapas | **Ajuste** (P1–P2: se ajustaron prompts, recuperación y reglas), **validación** (P3–P4: se eligió la configuración y el modelo) y **prueba** (P5, prueba ciega, y P6–P12, prueba externa con ofertas generadas con ChatGPT: una sola corrida con la configuración congelada) |
 | Aislamiento | `evaluacion/` nunca entra a la KB, al índice ni a un prompt |
 
 ## Reproducir una corrida

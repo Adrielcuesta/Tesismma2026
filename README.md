@@ -1,10 +1,7 @@
 <p align="center">
   <img src="static/images/logo_itba_rag.png" alt="Logo Proyecto RAG ITBA" width="250"/>
 </p>
-<h1 align="center">TESIS FIN DE MAESTRÍA</h1>
-<h2 align="center">Innovación en entornos empresariales</h2>
-<h3 align="center">Sistemas RAG para la Optimización de la Gestión de Proyectos y Análisis Estratégico</h3>
-<h4 align="center">ANALIZADOR DE RIESGOS CON IA</h4>
+<h1 align="center">Análizador de riesgos con IA</h1>
 <p align="center">
   <strong>ITBA - Instituto Tecnológico Buenos Aires</strong><br>
   <strong>Maestría en Management & Analytics</strong><br>
@@ -15,23 +12,35 @@ Repositorio: [https://github.com/Adrielcuesta/tesismma2026](https://github.com/A
 
 ## Qué problema resuelve
 
-Antes de adjudicar la compra e instalación de maquinaria para talleres ferroviarios, un experto revisa la oferta técnica de cada oferente contra la normativa interna (cinco reglamentos técnicos) y clasifica cada desvío según el método de evaluación de riesgos de la empresa. Este sistema hace una primera pasada: divide la oferta en secciones y oraciones, recupera los artículos de la normativa que aplican a cada sección, pide a un modelo de lenguaje que verifique cada par (sección, artículo) y que clasifique los incumplimientos con los criterios de la empresa, y calcula por código la clase, el nivel, el responsable y la solicitud al oferente. El resultado es un registro de riesgos priorizado, en el que cada riesgo trae la cita textual de la oferta y el artículo que la respalda, para que el experto lo verifique.
+La revisión e identificación de riesgos en una oferta técnica es un proceso que requiere de mucho tiempo que lo hacen pocos especialistas de manera maunal. Los asistentes de IA de uso general no sirven para esto porque no conocen la normativa de la empresa ni permiten auditar sus conclusiones. Este sistema hace una primera revisión auditable e identifica los posibles riesgos para que sean evaluados por un experto. La solución contrasta cada sección de la oferta solo con los artículos que le aplican y entrega una lista de riesgos priorizada, en la que cada riesgo trae la cita textual de la oferta y el artículo que lo respalda, con la clase, el nivel, el responsable y la solicitud al oferente calculados por reglas fijas según los criterios de la propia empresa.
 
 ## Arquitectura
 
 ```mermaid
 flowchart LR
-    A[Oferta<br/>PDF o DOCX] --> B[Ingesta<br/>secciones y oraciones O1…]
-    K[(Normativa<br/>NORM_01–05)] --> I[Índice<br/>1 fragmento por artículo<br/>BGE-M3 + ChromaDB]
-    B --> R[Recuperación sin LLM<br/>densa por subsección<br/>+ oraciones con cifras]
-    I --> R
-    R --> V[LLM 1: verificador<br/>1 llamada por par sección-artículo<br/>Incumple / Revisar / Cumple / No aplica]
-    V -- Incumple / Revisar --> C[LLM 2: clasificador<br/>criterios de NORM_07]
-    L[(Lineamientos<br/>NORM_06 / NORM_07<br/>criterios_empresa.json)] --> C
-    C --> M[Motor de reglas NORM_07 / NORM_06<br/>clase, nivel, responsable,<br/>solicitud y plazo por código]
-    L --> M
-    M --> O[Informe<br/>JSON + dashboard HTML]
+    O[Oferta<br>PDF o DOCX] --> I[Ingesta<br>secciones y oraciones O1…]
+    N[(Normativa<br>NORM_01–05)] --> X[Índice<br>388 artículos → 410 fragmentos<br>BGE-M3 + ChromaDB]
+    I --> R[Recuperación sin LLM<br>densa por subsección<br>+ oraciones con cifras]
+    X --> R
+    R --> V[LLM 1: verificador<br>1 llamada por par<br>sección-artículo]
+    V -- Cumple / No aplica --> D1[descartado]
+    V -- Incumple / Revisar --> C{¿Cita oraciones<br>válidas de la oferta?}
+    C -- no --> D2[descartado<br>sin respaldo]
+    C -- sí --> L2[LLM 2: clasificador<br>extrae hechos]
+    G[(Lineamientos<br>NORM_06 / NORM_07<br>criterios_empresa.json)] --> L2
+    L2 -- CUMPLE / NO_APLICA --> D3[descartado]
+    L2 -- desvío / excepción /<br>información faltante --> M[Motor de reglas<br>clase, nivel, responsable,<br>solicitud y plazo]
+    G --> M
+    M -- información faltante fuera del<br>Art. 2.6 o exigible después --> D3
+    L2 -- no decidible<br>ALERTA, Art. 2.9 --> A[Alertas a revisar]
+    M -- las cifras extraídas<br>no dan brecha --> A
+    V -. sin respuesta .-> A
+    L2 -. sin respuesta .-> A
+    M --> INF[Informe<br>JSON + dashboard HTML]
+    A --> INF
 ```
+
+Las flechas siguen al código: la validación de citas es `rag_components.procesar_verificacion` (descarta IDs de oración inexistentes y los Incumple / Revisar sin oraciones); los descartes y las alertas posteriores al LLM 2 salen de `clasificacion.procesar_clasificacion`, y las alertas por pares sin respuesta (tiempo agotado), de `main._verificar_seccion`. Los descartes quedan en el registro técnico del JSON, no en el informe.
 
 - **El LLM juzga, el código calcula.** El modelo decide el veredicto, extrae datos y redacta; la clase, la probabilidad, el nivel, la estrategia, el responsable, la categoría RBS, el umbral, la solicitud y el plazo los calcula `scripts/motor_riesgos.py` con los parámetros de `criterios_empresa.json`. Cambiar de empresa es cambiar la carpeta `Lineamientos/`, sin tocar código.
 - **Auditabilidad.** El modelo devuelve IDs de oraciones y de artículos, no copia texto; al informe solo llegan riesgos y alertas con cita de la oferta y artículo de la normativa.
@@ -46,7 +55,7 @@ El detalle de cada etapa (módulo, entrada, salida, formato y parámetros congel
 tesismma2026/
 ├── README.md
 ├── app.py                  # MVP web (Flask); --demo muestra resultados guardados sin llamar a modelos
-├── requirements.txt, requirements-experimentos.txt, Dockerfile, .dockerignore, .env.example, .gitignore
+├── LICENSE, requirements.txt, requirements-experimentos.txt, Dockerfile, .dockerignore, .env.example, .gitignore
 ├── scripts/                # EL PIPELINE
 │   ├── config.py           # parámetros, rutas, perfiles de recuperación y modelos
 │   ├── document_utils.py   # ingesta: texto, secciones, oraciones, chunker por artículo
@@ -90,7 +99,7 @@ copy .env.example .env               # completar solo las claves que se vayan a 
 
 `requirements.txt` fija todas las versiones, incluidas las dependencias transitivas, y alcanza para el pipeline, la evaluación, el MVP y los tests. Ragas y `datasets` solo los usa `experimentos/evaluate_rag.py` (legado): para correrlo, `pip install -r requirements-experimentos.txt`.
 
-- **Local (sin costo de API):** instalar [Ollama](https://ollama.com/download), bajar el modelo con `ollama pull qwen3:8b` y arrancar el servidor con `OLLAMA_KV_CACHE_TYPE=q8_0` y `OLLAMA_FLASH_ATTENTION=1`. En `.env` alcanza con `OLLAMA_API_KEY="ollama-local"` (Ollama no valida la clave).
+- **Local (sin costo de API):** instalar [Ollama](https://ollama.com/download), bajar el modelo con `ollama pull qwen3:8b` y arrancar el servidor con `OLLAMA_KV_CACHE_TYPE=q8_0` y `OLLAMA_FLASH_ATTENTION=1`. No hace falta ninguna clave en `.env`.
 - **Nube (configuración de producción):** cargar `DEEPINFRA_API_KEY` en `.env`. Cada corrida tiene un tope de gasto (`PRESUPUESTO_USD` en `scripts/config.py`).
 - **Embeddings:** BGE-M3 se descarga de Hugging Face la primera vez, o se toma de `modelos_locales/bge-m3` si existe (`python -m scripts.descargar_modelo` lo descarga ahí).
 
@@ -124,14 +133,14 @@ python -m pytest tests/
 
 **MVP en modo demo.** Lista los JSON de análisis guardados en `datos/Resultados/<oferta>/` (★ marca los del perfil `elegido`), muestra la decisión de aceptabilidad y la lista de riesgos priorizada (nivel, clase, cita de la oferta, norma y artículo, responsable, solicitud al oferente y plazo) y abre el dashboard completo, generado en una carpeta temporal. No descarga el modelo de embeddings y deshabilita el análisis. También se activa con `MVP_DEMO=1` (por ejemplo, con gunicorn).
 
-**Docker.** `docker build -t analizador-riesgos .` y `docker run -p 8080:8080 --env-file .env analizador-riesgos`. Para el modo demo dentro del contenedor, agregar `-e MVP_DEMO=1`. La imagen no incluye `datos/Resultados/` (ver `.dockerignore`): para el demo hay que montarla como volumen.
+**Docker.** El `Dockerfile` no se probó en esta versión. `docker build -t analizador-riesgos .` y `docker run -p 8080:8080 --env-file .env analizador-riesgos`. Para el modo demo dentro del contenedor, agregar `-e MVP_DEMO=1`. La imagen no incluye `datos/Resultados/` (ver `.dockerignore`): para el demo hay que montarla como volumen.
 
 ## Resultados principales
 
 La evaluación tiene tres etapas:
 - **Ajuste** (P1–P2): con estas ofertas se ajustaron prompts, recuperación y reglas.
 - **Validación** (P3–P4): con estas se eligió la configuración y el modelo.
-- **Prueba** (P5, prueba ciega, y P6–P12, prueba externa escrita por otro generador de ofertas): una sola corrida con la configuración congelada.
+- **Prueba** (P5, prueba ciega, y P6–P12, prueba externa con ofertas generadas con ChatGPT): una sola corrida con la configuración congelada.
 
 Configuración elegida (perfil `elegido` + gpt-oss-120b, esfuerzo de razonamiento bajo), la misma en las cuatro filas. Las cifras son las de [evaluacion/resultados_p6p12/generalizacion.md](evaluacion/resultados_p6p12/generalizacion.md), que genera `python -m evaluacion.generalizacion` con `evaluar()` sobre los JSON de `evaluacion/config_reeval.json` (P1–P4), `config_p5.json` (P5) y `config_p6p12.json` (P6–P12). Coinciden con las filas «gpt-oss-120b esfuerzo bajo (elegida)» de los `tabla_comparativa.csv` de cada conjunto.
 
@@ -158,7 +167,7 @@ Tablas completas (se regeneran con `python -m evaluacion.tabla_comparativa --con
 ## Limitaciones
 
 - Ofertas y ground truth sintéticos: el recall mide trampas sembradas, no incumplimientos reales de ofertas de mercado.
-- El recall cae con ofertas de otro generador (P6–P12 frente a P1–P5) y la precisión se apoya en un etiquetado asistido por un LLM, revisado por el autor solo sobre una muestra.
+- El recall cae con ofertas generadas con ChatGPT (P6–P12 frente a P1–P5) y la precisión se apoya en un etiquetado asistido por un LLM; la revisión del autor sobre una muestra está pendiente.
 - No se hizo la prueba de sensibilidad con una base de conocimiento contrafactual.
 
 ## Histórico
@@ -181,4 +190,4 @@ El inventario de qué se movió, qué se sacó y por qué está en [docs/INVENTA
 
 ## Licencia
 
-El repositorio no incluye un archivo de licencia.
+Licencia MIT, © 2026 Adriel J. Cuesta. Ver [LICENSE](LICENSE).

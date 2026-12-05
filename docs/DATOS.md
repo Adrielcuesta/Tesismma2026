@@ -2,7 +2,7 @@
 
 Los nombres de archivo salen de `git ls-files datos` (sin abrir los documentos). Los conteos de la base de conocimiento salen del chunker del pipeline
 (`document_utils.cargar_kb_por_articulos`) y los del ground truth, de los cargadores de `evaluacion/evaluar.py` (`cargar_gt`, `cargar_espejos`).
-Lo que el repositorio no registra queda como «a completar por el autor».
+Lo que el repositorio no registra (con qué modelo se generó cada dato y la revisión de `criterios_empresa.json` contra NORM_07) sale de la declaración del autor.
 
 ## Base de conocimiento: normativa (se indexa)
 
@@ -22,7 +22,7 @@ Carpeta `datos/BaseConocimiento/Normativa/`.
   recuperación del modo verificación los descarta. Para recalcularlo: `python -m scripts.vector_db_manager --resumen`.
 - Vectores: un vector BGE-M3 (`BAAI/bge-m3`, en CPU) por fragmento, es decir 410 vectores, en ChromaDB (`datos/ChromaDB_KB_Ferroviaria/`, colección
   `kb_ferroviaria_articulos`). El índice es un archivo generado: no se versiona y se construye con `python -m scripts.vector_db_manager --indexar`.
-- Origen y autoría de las normas: a completar por el autor.
+- Origen de las normas: generadas con ChatGPT (ver «Con qué se generó cada cosa»).
 
 ## Lineamientos de la empresa (no se indexan)
 
@@ -33,6 +33,42 @@ Carpeta `datos/BaseConocimiento/Lineamientos/`.
 | `NORM_06_Estructura Organizacional.docx` | Estructura organizacional | El modelo nunca la recibe completa. Lo que hace falta de ella (responsables por norma y artículo) está en `criterios_empresa.json` |
 | `NORM_07.docx` | Método de evaluación de riesgos | El LLM 2 recibe solo los capítulos y artículos que declara `criterios_empresa.json` (`texto_para_el_modelo`), cargados por `scripts/lineamientos.py` |
 | `criterios_empresa.json` | Todos los parámetros de la empresa: umbral de brecha, probabilidad por fuente, rango de impacto por clase, matriz de nivel, consistencia, aceptabilidad, estrategia, responsables, RBS y solicitudes | Lo aplica `scripts/motor_riesgos.py`. Copia para los tests: `tests/fixtures/criterios_empresa.json` |
+
+## Correspondencia entre `criterios_empresa.json` y NORM_07
+
+Cada bloque de `criterios_empresa.json` declara en `articulo_origen` el artículo que lo define. La columna «Contenido» sale del JSON
+(`tests/fixtures/criterios_empresa.json` es idéntico: mismo blob de git). La columna «Coincide» es la revisión del autor contra el texto de
+`NORM_07.docx` y `NORM_06_Estructura Organizacional.docx`.
+
+| Bloque del JSON | Artículo de origen | Contenido | Coincide |
+|---|---|---|---|
+| `texto_para_el_modelo` | NORM_07 cap. 2 y 3, Art. 4.3 | Capítulos 2 y 3 y Art. 4.3: lo único de NORM_07 que recibe el LLM 2 | Sí |
+| `contenido_minimo_oferta` | NORM_07 Art. 2.6 (ítems) y Art. 3.2.a | 19 ítems por disciplina, 12 con `materia_critica = true` | Sí, los 19 ítems. La marca `materia_critica` es criterio del autor (ver abajo) |
+| `probabilidad_por_fuente` | NORM_07 Art. 4.2 | DESVIO 4, EXCEPCION_NO_ACREDITADA 3, INFORMACION_FALTANTE 2 | Sí. Las probabilidades 5 y 1 no se modelan (ver abajo) |
+| `umbral_brecha_relativa` | NORM_07 Art. 3.3.a y 3.4.a | 0,25 (25 %) | Sí |
+| `rango_impacto_por_clase` | NORM_07 Art. 4.4 | Crítico 4–5, Mayor 3–4, Menor 1–2 | Sí |
+| `matriz_nivel` | NORM_07 Art. 5.1 | Matriz 5 × 5 (probabilidad × impacto) → Bajo / Medio / Alto | Sí |
+| `consistencia` | NORM_07 Art. 5.3 | Crítico, nivel mínimo Alto; Menor, nivel máximo Bajo | Sí |
+| `estrategia_por_nivel` | NORM_07 Art. 7.3 | Alto → Evitar, Medio → Mitigar, Bajo → Aceptar | Sí. «Escalar» y la excepción del Art. 7.3 no se modelan (ver abajo) |
+| `decision_aceptabilidad` | NORM_07 Art. 5.4 | No aceptable: algún Crítico de nivel Alto; Aceptable con condiciones: algún riesgo Alto o Medio; si no, Aceptable | Sí |
+| `responsables` | NORM_06 cap. 2 y NORM_07 Art. 7.4 | NORM_01 y NORM_04 (salvo cap. 3) → Infraestructura y Vías; NORM_02 → Energía e Instalaciones Electromecánicas; NORM_03 → Seguridad Operacional y Salud Ocupacional; NORM_04 cap. 3 y NORM_05 → Material Rodante y Equipamiento de Talleres | Sí |
+| `categorias_rbs` | NORM_07 Art. 6.3 | NORM_01 → RBS-1, NORM_02 → RBS-2, NORM_03 → RBS-3, NORM_04 cap. 3 → RBS-6, resto de NORM_04 → RBS-4, NORM_05 → RBS-5 | Simplificación declarada (ver abajo) |
+| `solicitudes_al_oferente` | NORM_07 Art. 8.4 | DESVIO Crítico o Mayor → solicitud de modificación, antes de la adjudicación; EXCEPCION_NO_ACREDITADA → pedido de evidencia, antes de la adjudicación; DESVIO Menor → nota aclaratoria o ajuste, antes de la firma del contrato; INFORMACION_FALTANTE → consulta técnica, antes de la firma del contrato | Sí |
+
+**Simplificaciones declaradas (RBS).** La RBS del JSON no incluye RBS-7 (documentación y gestión); la manipulación de subconjuntos de NORM_05 queda
+en RBS-5 y no en RBS-3; los ensayos de puesta en servicio de NORM_02, NORM_03 y NORM_05 quedan en la categoría de su disciplina y no en RBS-6
+(de NORM_04, el capítulo 3 sí va a RBS-6). Afecta solo la etiqueta de categoría y el agrupamiento de los riesgos Menores, no el recall, las falsas
+alarmas, las brechas ni la precisión.
+
+**Criterio del autor.** La marca `materia_critica` de los 19 ítems no es una tabla de NORM_07: aplica el Art. 3.6 (es crítica la materia cuyo dato
+faltante impide verificar la seguridad de personas o la integridad estructural o de equipos). Con ella el Art. 3.6.4 clasifica la información faltante
+como Mayor o Menor.
+
+**No modelado** (queda a cargo del evaluador, Art. 8.5): las probabilidades 5 y 1 del Art. 4.2, la estrategia «Escalar» y la excepción del Art. 7.3.
+
+**Nota pendiente.** La trampa P5-05-IF (grout sin tipo ni resistencia) figura como Menor en el ground truth de P5 (`mapa_trampas_P5.csv`), mientras
+que el JSON marca «Tipo y resistencia del grout» como materia crítica, lo que la haría Mayor por el Art. 3.6. Queda pendiente de decisión del autor;
+solo afecta el kappa de clase de P5.
 
 ## Ofertas
 
@@ -45,7 +81,7 @@ Carpeta `datos/ProyectoAnalizar/`. La etapa de cada oferta sale de `evaluacion/c
 | P3 | `P3_oferta_TV1600.pdf` | Validación: con P3–P4 se eligió la configuración y el modelo |
 | P4 | `P4_oferta_TPE800.pdf` | Validación |
 | P5 | `P5_oferta_CMP5000.pdf` y `.docx` | Prueba ciega: una sola corrida con la configuración congelada |
-| P6 | `P6_oferta_BPD.pdf` y `.docx` | Prueba externa (otro generador de ofertas): una sola corrida con la configuración congelada |
+| P6 | `P6_oferta_BPD.pdf` y `.docx` | Prueba externa (ofertas generadas con ChatGPT): una sola corrida con la configuración congelada |
 | P7 | `P7_oferta_PG25.pdf` y `.docx` | Prueba externa |
 | P8 | `P8_oferta_IND.pdf` y `.docx` | Prueba externa |
 | P9 | `P9_oferta_LAV.pdf` y `.docx` | Prueba externa |
@@ -111,9 +147,9 @@ cada «auto» tiene un solo candidato, así que el resultado no depende de la fe
 
 | Elemento | Modelo o procedimiento | Fuente |
 |---|---|---|
-| Normas NORM_01–05 y lineamientos NORM_06/07 | a completar por el autor | no figura en el repositorio |
-| Ofertas P1–P5 y su ground truth | a completar por el autor | no figura en el repositorio |
-| Ofertas P6–P12 y su ground truth | «otro generador» (así figura en `config_p6p12.json` y en las tablas); el modelo: a completar por el autor | `evaluacion/config_p6p12.json` |
+| Normas NORM_01–05 y lineamiento NORM_06 | Generados con ChatGPT | declaración del autor |
+| Lineamiento NORM_07, ofertas P1–P5 y su ground truth | Generados con Claude (Anthropic) | declaración del autor |
+| Ofertas P6–P12 y su ground truth | Generados con ChatGPT y verificados contra las normas con asistencia de un LLM (en `config_p6p12.json` y en las tablas figura como «otro generador») | declaración del autor; `evaluacion/config_p6p12.json` |
 | Clase, regla y responsable del ground truth v3 | Reglas de NORM_07 aplicadas por `evaluacion/build_gt_v3.py`, con la decisión del autor en la columna `decision_adriel` | `evaluacion/build_gt_v3.py` |
 | Resultados v1 (P1–P4) | qwen3:8b local, Qwen3-32B (DeepInfra) con y sin razonamiento, y Qwen3-32B con razonamiento y el perfil `amplio`; línea de base sin RAG con qwen3:8b | `evaluacion/config_final.json`; la línea de base, `scripts/correr_final_local.ps1` |
 | Resultados con la recuperación elegida (P1–P4) | qwen3:8b local, Qwen3-32B y gpt-oss-120b (DeepInfra, «Reasoning: low»), todos con los mismos pares | `evaluacion/config_reeval.json` |
@@ -137,5 +173,5 @@ La precisión que informan las tablas (columna «Precisión humana», nombre que
 | P6–P12 | Estricto (DUDOSA = no válida), precisión oficial: 120/376. Amplio (DUDOSA = válida), como sensibilidad: 177/376 (47 %) | Mismo procedimiento. En `extras_pendientes_gpt-oss-120b-esfuerzo-bajo-elegida_P6P7P8P9P10P11P12.csv` no hay etiquetas DUDOSA: las 57 filas cuya nota la menciona están como NO_VALIDA; la cifra amplia las cuenta como válidas (120 + 57 = 177) |
 
 Como en P1–P5 no se puede saber cómo se contaron los casos dudosos, la precisión de P1–P5 y la de P6–P12 no se comparan directamente. La revisión del autor
-sobre una muestra de las etiquetas se informa en la tesis. Las etiquetas pasan de los archivos unificados a cada `<json>_extras.csv` con `python -m evaluacion.aplicar_etiquetas`
+sobre una muestra de las etiquetas está pendiente. Las etiquetas pasan de los archivos unificados a cada `<json>_extras.csv` con `python -m evaluacion.aplicar_etiquetas`
 (`--dudosa sí|no` fija cómo cuenta DUDOSA en `valido`).

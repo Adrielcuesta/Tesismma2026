@@ -36,7 +36,7 @@ FROM python:3.12-slim-bookworm AS final
 # Establecer el directorio de trabajo para la aplicación
 WORKDIR /app
 
-# Crear un usuario y grupo no root para ejecutar la aplicación por seguridad [cite: 20, 25]
+# Crear un usuario y grupo no root para ejecutar la aplicación por seguridad
 # ARG UID=10001 # Puedes definir un UID específico si es necesario
 RUN adduser --system --group app_user # Crea app_user y su grupo app_user
 # RUN adduser --system --uid ${UID} app_user # Alternativa si quieres un UID específico
@@ -49,8 +49,7 @@ COPY --from=builder /opt/venv /opt/venv
 # Esto requiere BuildKit (habilitado por defecto en Docker más recientes)
 COPY --chown=app_user:app_user . /app/
 
-# La lógica en config.py (inicializar_directorios_datos) crea las carpetas 
-# datos/ChromaDB_V1 y datos/Resultados. 
+# config.inicializar_directorios_datos crea las carpetas de datos/ que faltan (índice, resultados, modelos).
 # Como /app ahora es propiedad de app_user, la aplicación tendrá permisos para escribir allí.
 
 # Cambiar al usuario no root
@@ -61,7 +60,7 @@ USER app_user
 ENV PATH="/opt/venv/bin:$PATH"
 
 # Exponer el puerto en el que la aplicación escuchará.
-# Cloud Run pasará la variable de entorno PORT, comúnmente 8080. [cite: 43]
+# Cloud Run pasará la variable de entorno PORT, comúnmente 8080.
 EXPOSE 8080
 
 # Comando para ejecutar la aplicación Flask usando Gunicorn.
