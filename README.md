@@ -55,7 +55,7 @@ El detalle de cada etapa (módulo, entrada, salida, formato y parámetros congel
 tesismma2026/
 ├── README.md
 ├── app.py                  # MVP web (Flask); --demo muestra resultados guardados sin llamar a modelos
-├── LICENSE, requirements.txt, requirements-experimentos.txt, Dockerfile, .dockerignore, .env.example, .gitignore
+├── requirements.txt, requirements-experimentos.txt, Dockerfile, .dockerignore, .env.example, .gitignore
 ├── scripts/                # EL PIPELINE
 │   ├── config.py           # parámetros, rutas, perfiles de recuperación y modelos
 │   ├── document_utils.py   # ingesta: texto, secciones, oraciones, chunker por artículo
@@ -190,4 +190,4 @@ El inventario de qué se movió, qué se sacó y por qué está en [docs/INVENTA
 
 ## Licencia
 
-Licencia MIT, © 2026 Adriel J. Cuesta. Ver [LICENSE](LICENSE).
+Todos los derechos reservados. El código y los datos se publican para la evaluación académica del trabajo final; para otro uso, contactar al autor.
